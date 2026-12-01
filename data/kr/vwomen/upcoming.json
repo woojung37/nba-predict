@@ -41,5 +41,48 @@
    "away": 7
   },
   "low_confidence": false
+ },
+ {
+  "id": "213423",
+  "date": "2026-12-02T10:00:00+00:00",
+  "status": "NS",
+  "home": {
+   "id": 1178,
+   "name": "Expressway Co W",
+   "ko": "한국도로공사"
+  },
+  "away": {
+   "id": 3820,
+   "name": "Daejeon JKJ W",
+   "ko": "정관장"
+  },
+  "prediction": {
+   "home_win_prob": 0.858,
+   "scores": {
+    "3-0": 0.379,
+    "0-3": 0.021,
+    "3-1": 0.314,
+    "1-3": 0.046,
+    "3-2": 0.165,
+    "2-3": 0.075
+   },
+   "set_win_prob": 0.724,
+   "expected_sets": 3.84,
+   "total": 162.9,
+   "total_range80": [
+    124.0,
+    201.8
+   ],
+   "total_sigma": 30.34,
+   "home_minus_1_5": 0.693,
+   "away_minus_1_5": 0.067,
+   "full_five_sets": 0.24,
+   "edge": 0.189
+  },
+  "data_games": {
+   "home": 7,
+   "away": 7
+  },
+  "low_confidence": false
  }
 ]
