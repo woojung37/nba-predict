@@ -6283,20 +6283,20 @@
   "date": "2026-12-01T00:30Z",
   "season": 2027,
   "season_type": 2,
-  "state": "in",
-  "completed": false,
-  "status": "STATUS_IN_PROGRESS",
+  "state": "post",
+  "completed": true,
+  "status": "STATUS_FINAL",
   "neutral": false,
   "venue": "Toyota Center (Houston)",
   "home": {
    "id": "10",
    "abbr": "HOU",
-   "score": 108
+   "score": 110
   },
   "away": {
    "id": "13",
    "abbr": "LAL",
-   "score": 101
+   "score": 105
   }
  },
  {
@@ -6304,20 +6304,20 @@
   "date": "2026-12-01T01:00Z",
   "season": 2027,
   "season_type": 2,
-  "state": "in",
-  "completed": false,
-  "status": "STATUS_IN_PROGRESS",
+  "state": "post",
+  "completed": true,
+  "status": "STATUS_FINAL",
   "neutral": false,
   "venue": "American Airlines Center",
   "home": {
    "id": "6",
    "abbr": "DAL",
-   "score": 71
+   "score": 101
   },
   "away": {
    "id": "2",
    "abbr": "BOS",
-   "score": 99
+   "score": 125
   }
  },
  {
@@ -6325,20 +6325,20 @@
   "date": "2026-12-01T01:00Z",
   "season": 2027,
   "season_type": 2,
-  "state": "in",
-  "completed": false,
-  "status": "STATUS_IN_PROGRESS",
+  "state": "post",
+  "completed": true,
+  "status": "STATUS_FINAL",
   "neutral": false,
   "venue": "Fiserv Forum",
   "home": {
    "id": "15",
    "abbr": "MIL",
-   "score": 121
+   "score": 132
   },
   "away": {
    "id": "24",
    "abbr": "SA",
-   "score": 112
+   "score": 125
   }
  },
  {
@@ -6346,26 +6346,20 @@
   "date": "2026-12-01T03:00Z",
   "season": 2027,
   "season_type": 2,
-  "state": "pre",
-  "completed": false,
-  "status": "STATUS_SCHEDULED",
+  "state": "post",
+  "completed": true,
+  "status": "STATUS_FINAL",
   "neutral": false,
   "venue": "Golden 1 Center",
   "home": {
    "id": "23",
    "abbr": "SAC",
-   "score": null
+   "score": 105
   },
   "away": {
    "id": "3",
    "abbr": "NO",
-   "score": null
-  },
-  "odds": {
-   "provider": "Draft Kings",
-   "details": "NO -1.5",
-   "spread": 1.5,
-   "over_under": 232.5
+   "score": 113
   }
  },
  {
@@ -6389,10 +6383,10 @@
    "score": null
   },
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "CLE -3.5",
    "spread": -3.5,
-   "over_under": 236.5
+   "over_under": 237.5
   }
  },
  {
@@ -6416,10 +6410,10 @@
    "score": null
   },
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "PHI -5.5",
    "spread": -5.5,
-   "over_under": 228.5
+   "over_under": 227.5
   }
  },
  {
@@ -6443,10 +6437,10 @@
    "score": null
   },
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "MIA -2.5",
    "spread": -2.5,
-   "over_under": 236.5
+   "over_under": 235.5
   }
  },
  {
@@ -6470,10 +6464,10 @@
    "score": null
   },
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "NY -7.5",
    "spread": 7.5,
-   "over_under": 220.5
+   "over_under": 219.5
   }
  },
  {
@@ -6495,6 +6489,12 @@
    "id": "28",
    "abbr": "TOR",
    "score": null
+  },
+  "odds": {
+   "provider": "DraftKings",
+   "details": "HOU -6.5",
+   "spread": -6.5,
+   "over_under": 217.5
   }
  },
  {
@@ -6518,7 +6518,7 @@
    "score": null
   },
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "PHX -6.5",
    "spread": -6.5,
    "over_under": 221.5
@@ -6545,9 +6545,9 @@
    "score": null
   },
   "odds": {
-   "provider": "Draft Kings",
-   "details": "GS -4.5",
-   "spread": -4.5,
+   "provider": "DraftKings",
+   "details": "GS -3.5",
+   "spread": -3.5,
    "over_under": 215.5
   }
  },
@@ -6572,10 +6572,10 @@
    "score": null
   },
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "POR -3.5",
    "spread": -3.5,
-   "over_under": 221.5
+   "over_under": 219.5
   }
  },
  {
@@ -6893,10 +6893,10 @@
    "score": null
   },
   "odds": {
-   "provider": "Draft Kings",
-   "details": "PHI -2.5",
-   "spread": 2.5,
-   "over_under": 228.5
+   "provider": "DraftKings",
+   "details": "PHI -1.5",
+   "spread": 1.5,
+   "over_under": 229.5
   }
  },
  {
@@ -6920,7 +6920,7 @@
    "score": null
   },
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "SA -8.5",
    "spread": 8.5,
    "over_under": 222.5
@@ -6947,7 +6947,7 @@
    "score": null
   },
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "BOS -3.5",
    "spread": 3.5,
    "over_under": 205.5
@@ -6974,9 +6974,9 @@
    "score": null
   },
   "odds": {
-   "provider": "Draft Kings",
-   "details": "POR -4.5",
-   "spread": -4.5,
+   "provider": "DraftKings",
+   "details": "POR -5.5",
+   "spread": -5.5,
    "over_under": 223.5
   }
  },
