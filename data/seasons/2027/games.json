@@ -6409,15 +6409,15 @@
   "date": "2026-12-02T00:30Z",
   "season": 2027,
   "season_type": 2,
-  "state": "in",
-  "completed": false,
-  "status": "STATUS_IN_PROGRESS",
+  "state": "post",
+  "completed": true,
+  "status": "STATUS_FINAL",
   "neutral": false,
   "venue": "Kaseya Center",
   "home": {
    "id": "14",
    "abbr": "MIA",
-   "score": 102
+   "score": 105
   },
   "away": {
    "id": "1",
@@ -6430,20 +6430,20 @@
   "date": "2026-12-02T01:00Z",
   "season": 2027,
   "season_type": 2,
-  "state": "in",
-  "completed": false,
-  "status": "STATUS_IN_PROGRESS",
+  "state": "post",
+  "completed": true,
+  "status": "STATUS_FINAL",
   "neutral": false,
   "venue": "United Center",
   "home": {
    "id": "4",
    "abbr": "CHI",
-   "score": 93
+   "score": 123
   },
   "away": {
    "id": "18",
    "abbr": "NY",
-   "score": 95
+   "score": 117
   }
  },
  {
@@ -6451,20 +6451,20 @@
   "date": "2026-12-02T01:30Z",
   "season": 2027,
   "season_type": 2,
-  "state": "in",
-  "completed": false,
-  "status": "STATUS_IN_PROGRESS",
+  "state": "post",
+  "completed": true,
+  "status": "STATUS_FINAL",
   "neutral": false,
   "venue": "Toyota Center (Houston)",
   "home": {
    "id": "10",
    "abbr": "HOU",
-   "score": 68
+   "score": 119
   },
   "away": {
    "id": "28",
    "abbr": "TOR",
-   "score": 69
+   "score": 114
   }
  },
  {
@@ -6472,20 +6472,20 @@
   "date": "2026-12-02T02:00Z",
   "season": 2027,
   "season_type": 2,
-  "state": "in",
-  "completed": false,
-  "status": "STATUS_IN_PROGRESS",
+  "state": "post",
+  "completed": true,
+  "status": "STATUS_FINAL",
   "neutral": false,
   "venue": "Mortgage Matchup Center",
   "home": {
    "id": "21",
    "abbr": "PHX",
-   "score": 44
+   "score": 94
   },
   "away": {
    "id": "12",
    "abbr": "LAC",
-   "score": 51
+   "score": 104
   }
  },
  {
@@ -6493,26 +6493,20 @@
   "date": "2026-12-02T03:00Z",
   "season": 2027,
   "season_type": 2,
-  "state": "pre",
-  "completed": false,
-  "status": "STATUS_SCHEDULED",
+  "state": "post",
+  "completed": true,
+  "status": "STATUS_FINAL",
   "neutral": false,
   "venue": "Chase Center",
   "home": {
    "id": "9",
    "abbr": "GS",
-   "score": null
+   "score": 110
   },
   "away": {
    "id": "26",
    "abbr": "UTAH",
-   "score": null
-  },
-  "odds": {
-   "provider": "Draft Kings",
-   "details": "GS -4.5",
-   "spread": -4.5,
-   "over_under": 216.5
+   "score": 114
   }
  },
  {
@@ -6520,26 +6514,20 @@
   "date": "2026-12-02T04:00Z",
   "season": 2027,
   "season_type": 2,
-  "state": "pre",
+  "state": "in",
   "completed": false,
-  "status": "STATUS_SCHEDULED",
+  "status": "STATUS_IN_PROGRESS",
   "neutral": false,
   "venue": "Moda Center",
   "home": {
    "id": "22",
    "abbr": "POR",
-   "score": null
+   "score": 86
   },
   "away": {
    "id": "16",
    "abbr": "MIN",
-   "score": null
-  },
-  "odds": {
-   "provider": "Draft Kings",
-   "details": "POR -4.5",
-   "spread": -4.5,
-   "over_under": 219.5
+   "score": 90
   }
  },
  {
@@ -6561,6 +6549,12 @@
    "id": "29",
    "abbr": "MEM",
    "score": null
+  },
+  "odds": {
+   "provider": "Draft Kings",
+   "details": "DET -7.5",
+   "spread": -7.5,
+   "over_under": 217.5
   }
  },
  {
@@ -6582,6 +6576,12 @@
    "id": "7",
    "abbr": "DEN",
    "score": null
+  },
+  "odds": {
+   "provider": "Draft Kings",
+   "details": "DEN -5.5",
+   "spread": 5.5,
+   "over_under": 224.5
   }
  },
  {
@@ -6606,9 +6606,9 @@
   },
   "odds": {
    "provider": "Draft Kings",
-   "details": "BOS -13.5",
-   "spread": -13.5,
-   "over_under": 205.5
+   "details": "BOS -12.5",
+   "spread": -12.5,
+   "over_under": 206.5
   }
  },
  {
@@ -6633,9 +6633,9 @@
   },
   "odds": {
    "provider": "Draft Kings",
-   "details": "ORL -1.5",
-   "spread": 1.5,
-   "over_under": 219.5
+   "details": "DAL -1.5",
+   "spread": -1.5,
+   "over_under": 218.5
   }
  },
  {
@@ -6657,6 +6657,12 @@
    "id": "18",
    "abbr": "NY",
    "score": null
+  },
+  "odds": {
+   "provider": "Draft Kings",
+   "details": "NY -8.5",
+   "spread": 8.5,
+   "over_under": 221.5
   }
  },
  {
@@ -6678,6 +6684,12 @@
    "id": "13",
    "abbr": "LAL",
    "score": null
+  },
+  "odds": {
+   "provider": "Draft Kings",
+   "details": "LAL -9.5",
+   "spread": 9.5,
+   "over_under": 229.5
   }
  },
  {
@@ -6726,6 +6738,12 @@
    "id": "11",
    "abbr": "IND",
    "score": null
+  },
+  "odds": {
+   "provider": "Draft Kings",
+   "details": "ATL -6.5",
+   "spread": -6.5,
+   "over_under": 230.5
   }
  },
  {
@@ -6747,6 +6765,12 @@
    "id": "28",
    "abbr": "TOR",
    "score": null
+  },
+  "odds": {
+   "provider": "Draft Kings",
+   "details": "SA -12.5",
+   "spread": -12.5,
+   "over_under": 217.5
   }
  },
  {
@@ -6768,6 +6792,12 @@
    "id": "23",
    "abbr": "SAC",
    "score": null
+  },
+  "odds": {
+   "provider": "Draft Kings",
+   "details": "PHX -10.5",
+   "spread": -10.5,
+   "over_under": 225.5
   }
  },
  {
@@ -6789,6 +6819,12 @@
    "id": "16",
    "abbr": "MIN",
    "score": null
+  },
+  "odds": {
+   "provider": "Draft Kings",
+   "details": "MIN -4.5",
+   "spread": 4.5,
+   "over_under": 216.5
   }
  },
  {
@@ -6903,9 +6939,9 @@
   },
   "odds": {
    "provider": "Draft Kings",
-   "details": "SA -7.5",
-   "spread": 7.5,
-   "over_under": 222.5
+   "details": "SA -8.5",
+   "spread": 8.5,
+   "over_under": 221.5
   }
  },
  {
