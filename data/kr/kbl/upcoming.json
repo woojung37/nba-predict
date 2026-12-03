@@ -90,5 +90,97 @@
    "away": 6
   },
   "low_confidence": false
+ },
+ {
+  "id": "512117",
+  "date": "2026-12-04T10:00:00+00:00",
+  "status": "NS",
+  "home": {
+   "id": 1105,
+   "name": "KCC Egis",
+   "ko": "KCC"
+  },
+  "away": {
+   "id": 1109,
+   "name": "Seoul Thunders",
+   "ko": "삼성"
+  },
+  "prediction": {
+   "home_points": 81.9,
+   "away_points": 80.2,
+   "home_margin": 1.7,
+   "home_win_prob": 0.552,
+   "total": 162.1,
+   "margin_range80": [
+    -15.1,
+    18.6
+   ],
+   "total_range80": [
+    141.6,
+    182.6
+   ],
+   "sigma": 13.15,
+   "total_sigma": 15.99,
+   "factors": {
+    "team_strength": 0.7,
+    "home_court": 1.0,
+    "rest": -0.0
+   },
+   "back_to_back": {
+    "home": false,
+    "away": false
+   }
+  },
+  "data_games": {
+   "home": 5,
+   "away": 5
+  },
+  "low_confidence": false
+ },
+ {
+  "id": "512118",
+  "date": "2026-12-04T10:00:00+00:00",
+  "status": "NS",
+  "home": {
+   "id": 3173,
+   "name": "Suwon KT",
+   "ko": "KT"
+  },
+  "away": {
+   "id": 1107,
+   "name": "Mobis Phoebus",
+   "ko": "현대모비스"
+  },
+  "prediction": {
+   "home_points": 81.1,
+   "away_points": 79.0,
+   "home_margin": 2.1,
+   "home_win_prob": 0.564,
+   "total": 160.1,
+   "margin_range80": [
+    -14.7,
+    19.0
+   ],
+   "total_range80": [
+    139.6,
+    180.6
+   ],
+   "sigma": 13.15,
+   "total_sigma": 15.99,
+   "factors": {
+    "team_strength": 1.1,
+    "home_court": 1.0,
+    "rest": -0.0
+   },
+   "back_to_back": {
+    "home": false,
+    "away": false
+   }
+  },
+  "data_games": {
+   "home": 5,
+   "away": 5
+  },
+  "low_confidence": false
  }
 ]
