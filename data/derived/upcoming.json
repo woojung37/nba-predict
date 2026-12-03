@@ -11,7 +11,7 @@
    "provider": "Draft Kings",
    "details": "MIA -10.5",
    "spread": -10.5,
-   "over_under": 231.5
+   "over_under": 230.5
   },
   "home": {
    "id": "14",
@@ -519,9 +519,9 @@
    },
    "vs_line": {
     "spread": -10.5,
-    "over_under": 231.5,
+    "over_under": 230.5,
     "home_cover_prob": 0.494,
-    "over_prob": 0.675,
+    "over_prob": 0.694,
     "provider": "Draft Kings"
    }
   }
@@ -536,8 +536,8 @@
   "date_kst": "2026-12-04T10:00:00+09:00",
   "odds": {
    "provider": "Draft Kings",
-   "details": "CLE -4.5",
-   "spread": 4.5,
+   "details": "CLE -3.5",
+   "spread": 3.5,
    "over_under": 238.5
   },
   "home": {
@@ -1114,9 +1114,9 @@
     }
    },
    "vs_line": {
-    "spread": 4.5,
+    "spread": 3.5,
     "over_under": 238.5,
-    "home_cover_prob": 0.631,
+    "home_cover_prob": 0.604,
     "over_prob": 0.456,
     "provider": "Draft Kings"
    }
@@ -1754,7 +1754,7 @@
    "provider": "Draft Kings",
    "details": "PHI -2.5",
    "spread": 2.5,
-   "over_under": 227.5
+   "over_under": 226.5
   },
   "home": {
    "id": "1",
@@ -2373,9 +2373,9 @@
    },
    "vs_line": {
     "spread": 2.5,
-    "over_under": 227.5,
+    "over_under": 226.5,
     "home_cover_prob": 0.664,
-    "over_prob": 0.427,
+    "over_prob": 0.448,
     "provider": "Draft Kings"
    }
   }
@@ -2447,13 +2447,25 @@
     {
      "team_id": "6",
      "team": "Dallas Mavericks",
+     "athlete_id": "4432107",
+     "name": "Marcus Sasser",
+     "position": "G",
+     "status": "Day-To-Day",
+     "injury": "Left Leg",
+     "return_date": "2026-12-04",
+     "updated": "2026-12-03T05:53Z",
+     "comment": "Sasser is out for Wednesday's game against the Magic due to left tibialis posterior tendinopathy."
+    },
+    {
+     "team_id": "6",
+     "team": "Dallas Mavericks",
      "athlete_id": "3138160",
      "name": "Caleb Martin",
      "position": "F",
-     "status": "Out",
+     "status": "Day-To-Day",
      "injury": "Left Ankle Sprain",
      "return_date": "2026-12-04",
-     "updated": "2026-12-02T23:18Z",
+     "updated": "2026-12-03T05:53Z",
      "comment": "Martin (ankle) has been ruled out for Wednesday's game against the Magic."
     },
     {
@@ -2467,18 +2479,6 @@
      "return_date": "2026-12-14",
      "updated": "2026-12-01T23:31Z",
      "comment": "Lawal (groin) won't play Wednesday versus the Magic."
-    },
-    {
-     "team_id": "6",
-     "team": "Dallas Mavericks",
-     "athlete_id": "4432107",
-     "name": "Marcus Sasser",
-     "position": "G",
-     "status": "Out",
-     "injury": "Left Leg",
-     "return_date": "2026-12-04",
-     "updated": "2026-12-01T23:29Z",
-     "comment": "Sasser is out for Wednesday's game against the Magic due to left tibialis posterior tendinopathy."
     },
     {
      "team_id": "6",
@@ -2681,10 +2681,10 @@
      "athlete_id": "4845367",
      "name": "Stephon Castle",
      "position": "G",
-     "status": "Out",
+     "status": "Day-To-Day",
      "injury": "Right Hip",
      "return_date": "2026-12-04",
-     "updated": "2026-12-01T23:16Z",
+     "updated": "2026-12-03T05:54Z",
      "comment": "Castle (hip) is listed as out for Wednesday's game against the Raptors."
     },
     {
@@ -2774,7 +2774,7 @@
      "fg_pct": 44.2,
      "fg3_pct": 39.3,
      "ft_pct": 82.3,
-     "injury_status": "Out"
+     "injury_status": "Day-To-Day"
     },
     {
      "athlete_id": "4066259",
@@ -2919,19 +2919,19 @@
    ]
   },
   "prediction": {
-   "home_points": 109.1,
-   "away_points": 114.7,
-   "home_margin": -5.6,
-   "home_win_prob": 0.346,
-   "away_win_prob": 0.654,
+   "home_points": 109.4,
+   "away_points": 116.1,
+   "home_margin": -6.7,
+   "home_win_prob": 0.317,
+   "away_win_prob": 0.683,
    "margin_range80": [
-    -23.7,
-    12.5
+    -24.9,
+    11.4
    ],
-   "total": 223.8,
+   "total": 225.5,
    "total_range80": [
-    200.1,
-    247.5
+    201.8,
+    249.2
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -2939,7 +2939,7 @@
     "team_strength": -9.4,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": 1.8
+    "injuries": 0.6
    },
    "back_to_back": {
     "home": false,
@@ -2950,16 +2950,16 @@
      {
       "athlete_id": "3138160",
       "name": "Caleb Martin",
-      "status": "Out",
-      "impact": -0.5
+      "status": "Day-To-Day",
+      "impact": -0.2
      }
     ],
     "away": [
      {
       "athlete_id": "4845367",
       "name": "Stephon Castle",
-      "status": "Out",
-      "impact": -2.2
+      "status": "Day-To-Day",
+      "impact": -0.8
      }
     ]
    },
@@ -2976,8 +2976,8 @@
    "vs_line": {
     "spread": 9.5,
     "over_under": 222.5,
-    "home_cover_prob": 0.609,
-    "over_prob": 0.527,
+    "home_cover_prob": 0.577,
+    "over_prob": 0.565,
     "provider": "Draft Kings"
    }
   }
