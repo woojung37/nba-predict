@@ -11,7 +11,7 @@
    "provider": "Draft Kings",
    "details": "BOS -5.5",
    "spread": 5.5,
-   "over_under": 207.5
+   "over_under": 206.5
   },
   "home": {
    "id": "8",
@@ -63,18 +63,6 @@
    },
    "rest_days": 2,
    "injuries": [
-    {
-     "team_id": "8",
-     "team": "Detroit Pistons",
-     "athlete_id": "5258459",
-     "name": "Ebuka Okorie",
-     "position": "G",
-     "status": "Out",
-     "injury": "Left Oblique Strain",
-     "return_date": "2026-12-05",
-     "updated": "2026-12-04T22:19Z",
-     "comment": "Okorie (oblique) is questionable for Saturday's game versus Boston."
-    },
     {
      "team_id": "8",
      "team": "Detroit Pistons",
@@ -532,9 +520,9 @@
    },
    "vs_line": {
     "spread": 5.5,
-    "over_under": 207.5,
+    "over_under": 206.5,
     "home_cover_prob": 0.604,
-    "over_prob": 0.493,
+    "over_prob": 0.515,
     "provider": "Draft Kings"
    }
   }
@@ -551,7 +539,7 @@
    "provider": "Draft Kings",
    "details": "POR -4.5",
    "spread": -4.5,
-   "over_under": 224.5
+   "over_under": 223.5
   },
   "home": {
    "id": "22",
@@ -622,8 +610,8 @@
      "name": "Robert Williams III",
      "position": "C",
      "status": "Out",
-     "injury": "Illness",
-     "return_date": "2026-12-05",
+     "injury": null,
+     "return_date": null,
      "updated": "2026-12-05T01:10Z",
      "comment": "Williams (illness) is listed as questionable for Saturday's game against the Grizzlies."
     },
@@ -635,7 +623,7 @@
      "position": "G",
      "status": "Day-To-Day",
      "injury": "Left Shoulder Soreness",
-     "return_date": "2026-12-05",
+     "return_date": "2026-12-12",
      "updated": "2026-12-05T01:09Z",
      "comment": "Holiday is questionable for Saturday's game against the Grizzlies due to left shoulder soreness."
     },
@@ -1182,9 +1170,9 @@
    },
    "vs_line": {
     "spread": -4.5,
-    "over_under": 224.5,
+    "over_under": 223.5,
     "home_cover_prob": 0.469,
-    "over_prob": 0.464,
+    "over_prob": 0.486,
     "provider": "Draft Kings"
    }
   }
@@ -1704,7 +1692,7 @@
    "provider": "Draft Kings",
    "details": "UTAH -3.5",
    "spread": -3.5,
-   "over_under": 232.5
+   "over_under": 229.5
   },
   "home": {
    "id": "26",
@@ -2233,9 +2221,9 @@
    },
    "vs_line": {
     "spread": -3.5,
-    "over_under": 232.5,
+    "over_under": 229.5,
     "home_cover_prob": 0.558,
-    "over_prob": 0.515,
+    "over_prob": 0.579,
     "provider": "Draft Kings"
    }
   }
@@ -2250,9 +2238,9 @@
   "date_kst": "2026-12-07T08:00:00+09:00",
   "odds": {
    "provider": "Draft Kings",
-   "details": "CLE -3.5",
-   "spread": -3.5,
-   "over_under": 221.5
+   "details": "CLE -2.5",
+   "spread": -2.5,
+   "over_under": 220.5
   },
   "home": {
    "id": "5",
@@ -2502,38 +2490,14 @@
     {
      "team_id": "19",
      "team": "Orlando Magic",
-     "athlete_id": "4432573",
-     "name": "Paolo Banchero",
-     "position": "F",
-     "status": "Out",
-     "injury": "Right Ankle Sprain",
-     "return_date": "2026-12-14",
-     "updated": "2026-12-04T17:10Z",
-     "comment": "Banchero (ankle) is \"progressing well\" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports."
-    },
-    {
-     "team_id": "19",
-     "team": "Orlando Magic",
      "athlete_id": "5107251",
      "name": "Izaiyah Nelson",
      "position": "F",
      "status": "Out",
      "injury": "Left Ankle Surgery",
-     "return_date": "2026-12-06",
-     "updated": "2026-11-29T18:13Z",
-     "comment": "Nelson (ankle) remains on the inactive list for Sunday's game against the Pistons."
-    },
-    {
-     "team_id": "19",
-     "team": "Orlando Magic",
-     "athlete_id": "4065654",
-     "name": "Jonathan Isaac",
-     "position": "F",
-     "status": "Out",
-     "injury": "Left Knee Not Specified",
-     "return_date": "2026-12-06",
-     "updated": "2026-11-29T18:01Z",
-     "comment": "Isaac (knee) has been ruled out for Sunday's game against the Pistons."
+     "return_date": "2026-12-14",
+     "updated": "2026-12-05T17:16Z",
+     "comment": "Nelson (ankle) has been ruled out for Sunday's game against Cleveland."
     },
     {
      "team_id": "19",
@@ -2543,9 +2507,33 @@
      "position": "F",
      "status": "Out",
      "injury": "Right Hamstring Strain",
-     "return_date": "2026-12-06",
-     "updated": "2026-11-29T18:00Z",
-     "comment": "Penda (hamstring) has been ruled out for Sunday's game against the Pistons."
+     "return_date": "2026-12-14",
+     "updated": "2026-12-05T17:15Z",
+     "comment": "Penda (hamstring) has been ruled out for Sunday's game at Cleveland."
+    },
+    {
+     "team_id": "19",
+     "team": "Orlando Magic",
+     "athlete_id": "4065654",
+     "name": "Jonathan Isaac",
+     "position": "F",
+     "status": "Out",
+     "injury": "Left Knee Not Specified",
+     "return_date": "2026-12-14",
+     "updated": "2026-12-05T17:14Z",
+     "comment": "Isaac (knee) has been ruled out for Sunday's game against the Cavaliers."
+    },
+    {
+     "team_id": "19",
+     "team": "Orlando Magic",
+     "athlete_id": "4432573",
+     "name": "Paolo Banchero",
+     "position": "F",
+     "status": "Out",
+     "injury": "Right Ankle Sprain",
+     "return_date": "2026-12-14",
+     "updated": "2026-12-04T17:10Z",
+     "comment": "Banchero (ankle) is \"progressing well\" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports."
     }
    ],
    "top_players": [
@@ -2803,10 +2791,10 @@
     }
    },
    "vs_line": {
-    "spread": -3.5,
-    "over_under": 221.5,
-    "home_cover_prob": 0.418,
-    "over_prob": 0.541,
+    "spread": -2.5,
+    "over_under": 220.5,
+    "home_cover_prob": 0.446,
+    "over_prob": 0.562,
     "provider": "Draft Kings"
    }
   }
@@ -2821,9 +2809,9 @@
   "date_kst": "2026-12-07T08:00:00+09:00",
   "odds": {
    "provider": "Draft Kings",
-   "details": "NY -12.5",
-   "spread": -12.5,
-   "over_under": 215.5
+   "details": "NY -11.5",
+   "spread": -11.5,
+   "over_under": 216.5
   },
   "home": {
    "id": "18",
@@ -2878,14 +2866,14 @@
     {
      "team_id": "18",
      "team": "New York Knicks",
-     "athlete_id": "6585",
-     "name": "Andre Drummond",
-     "position": "C",
-     "status": "Out",
-     "injury": "Concussion Not Specified",
+     "athlete_id": "2528426",
+     "name": "Jordan Clarkson",
+     "position": "G",
+     "status": "Day-To-Day",
+     "injury": "Right Foot",
      "return_date": "2026-12-06",
-     "updated": "2026-12-04T15:10Z",
-     "comment": "Drummond (concussion) was assigned to the G League's Westchester Knicks and recalled Thursday."
+     "updated": "2026-12-05T18:38Z",
+     "comment": "Clarkson (foot) didn't participate in Saturday's practice, Jared Schwartz of the New York Post reports."
     },
     {
      "team_id": "18",
@@ -2896,20 +2884,32 @@
      "status": "Day-To-Day",
      "injury": "Right Achilles Soreness",
      "return_date": "2026-12-06",
-     "updated": "2026-12-03T05:52Z",
-     "comment": "Towns (Achilles) won't play in Wednesday's game against the Bucks, Fred Katz reports."
+     "updated": "2026-12-05T18:36Z",
+     "comment": "Towns (Achilles) participated in Saturday's practice, Jared Schwartz of the New York Post reports."
     },
     {
      "team_id": "18",
      "team": "New York Knicks",
-     "athlete_id": "2528426",
-     "name": "Jordan Clarkson",
+     "athlete_id": "6585",
+     "name": "Andre Drummond",
+     "position": "C",
+     "status": "Out",
+     "injury": "Concussion Not Specified",
+     "return_date": "2026-12-06",
+     "updated": "2026-12-05T18:36Z",
+     "comment": "Drummond (concussion) practiced with the Knicks on Saturday, Jared Schwartz of the New York Post reports."
+    },
+    {
+     "team_id": "18",
+     "team": "New York Knicks",
+     "athlete_id": "4683730",
+     "name": "Jaden Akins",
      "position": "G",
      "status": "Day-To-Day",
-     "injury": "Right Foot",
+     "injury": "Right Ankle",
      "return_date": "2026-12-06",
-     "updated": "2026-12-03T05:42Z",
-     "comment": "Clarkson (foot) has been ruled out for Wednesday's game against Milwaukee."
+     "updated": "2026-12-05T16:09Z",
+     "comment": null
     }
    ],
    "top_players": [
@@ -3374,10 +3374,10 @@
     }
    },
    "vs_line": {
-    "spread": -12.5,
-    "over_under": 215.5,
-    "home_cover_prob": 0.464,
-    "over_prob": 0.627,
+    "spread": -11.5,
+    "over_under": 216.5,
+    "home_cover_prob": 0.492,
+    "over_prob": 0.606,
     "provider": "Draft Kings"
    }
   }
@@ -4044,7 +4044,7 @@
    "provider": "Draft Kings",
    "details": "LAL -2.5",
    "spread": 2.5,
-   "over_under": 223.5
+   "over_under": 224.5
   },
   "home": {
    "id": "25",
@@ -4603,9 +4603,9 @@
    },
    "vs_line": {
     "spread": 2.5,
-    "over_under": 223.5,
+    "over_under": 224.5,
     "home_cover_prob": 0.578,
-    "over_prob": 0.544,
+    "over_prob": 0.522,
     "provider": "Draft Kings"
    }
   }
@@ -5230,18 +5230,6 @@
     {
      "team_id": "11",
      "team": "Indiana Pacers",
-     "athlete_id": "5157066",
-     "name": "Johnny Furphy",
-     "position": "G",
-     "status": "Out",
-     "injury": "Right Knee Surgery",
-     "return_date": "2026-12-13",
-     "updated": "2026-12-02T15:24Z",
-     "comment": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Tuesday."
-    },
-    {
-     "team_id": "11",
-     "team": "Indiana Pacers",
      "athlete_id": "4433076",
      "name": "Ben Sheppard",
      "position": "G",
@@ -5419,8 +5407,8 @@
      "status": "Day-To-Day",
      "injury": "Right Ankle Sprain",
      "return_date": "2026-12-07",
-     "updated": "2026-12-04T02:15Z",
-     "comment": "Larsson (ankle) won't return to Thursday's game against the Wizards, Anthony Chiang of the Miami Herald reports."
+     "updated": "2026-12-05T17:41Z",
+     "comment": "Larsson (ankle) was a limited participant in Saturday's practice, Eric Nehm of The Athletic reports."
     }
    ],
    "top_players": [
@@ -5759,6 +5747,18 @@
     {
      "team_id": "28",
      "team": "Toronto Raptors",
+     "athlete_id": "4395625",
+     "name": "RJ Barrett",
+     "position": "F",
+     "status": "Out",
+     "injury": "Right Hamstring Strain",
+     "return_date": "2026-12-13",
+     "updated": "2026-12-05T17:57Z",
+     "comment": "Head coach Darko Rajakovic said Saturday that Barrett (hamstring) is progressing well in his recovery but still has a few more steps to complete before being cleared to play, Michael Grange of Sportsnet.ca reports."
+    },
+    {
+     "team_id": "28",
+     "team": "Toronto Raptors",
      "athlete_id": "6450",
      "name": "Kawhi Leonard",
      "position": "F",
@@ -5771,18 +5771,6 @@
     {
      "team_id": "28",
      "team": "Toronto Raptors",
-     "athlete_id": "5093267",
-     "name": "Collin Murray-Boyles",
-     "position": "F",
-     "status": "Day-To-Day",
-     "injury": "Lower Leg",
-     "return_date": "2026-12-07",
-     "updated": "2026-12-03T05:55Z",
-     "comment": "Murray-Boyles (shin) is out for Wednesday against the Spurs, Josh Lewenberg of TSN.ca reports."
-    },
-    {
-     "team_id": "28",
-     "team": "Toronto Raptors",
      "athlete_id": "4431684",
      "name": "Trayce Jackson-Davis",
      "position": "F",
@@ -5791,42 +5779,6 @@
      "return_date": "2026-12-07",
      "updated": "2026-12-03T05:54Z",
      "comment": "Jackson-Davis (ankle) won't return to Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports."
-    },
-    {
-     "team_id": "28",
-     "team": "Toronto Raptors",
-     "athlete_id": "4433134",
-     "name": "Scottie Barnes",
-     "position": "F",
-     "status": "Day-To-Day",
-     "injury": "Right Knee Soreness",
-     "return_date": "2026-12-07",
-     "updated": "2026-12-03T05:54Z",
-     "comment": "Barnes (knee) is listed as out for Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports."
-    },
-    {
-     "team_id": "28",
-     "team": "Toronto Raptors",
-     "athlete_id": "4395724",
-     "name": "Immanuel Quickley",
-     "position": "G",
-     "status": "Day-To-Day",
-     "injury": "Right Foot",
-     "return_date": "2026-12-07",
-     "updated": "2026-12-03T05:53Z",
-     "comment": "Quickley (foot) has been ruled out for Wednesday's game against San Antonio due to right plantar fasciitis injury management, Esfandiar Baraheni of The Athletic"
-    },
-    {
-     "team_id": "28",
-     "team": "Toronto Raptors",
-     "athlete_id": "4395625",
-     "name": "RJ Barrett",
-     "position": "F",
-     "status": "Out",
-     "injury": "Right Hamstring Strain",
-     "return_date": "2026-12-13",
-     "updated": "2026-12-02T00:20Z",
-     "comment": "Barrett (hamstring) is expected to get cleared for practice this week, Michael Grange of Sportsnet.ca reports."
     }
    ],
    "top_players": [
@@ -5849,7 +5801,7 @@
      "fg_pct": 50.6,
      "fg3_pct": 30.9,
      "ft_pct": 73.9,
-     "injury_status": "Day-To-Day"
+     "injury_status": null
     },
     {
      "athlete_id": "4395625",
@@ -5912,7 +5864,7 @@
      "fg_pct": 42.5,
      "fg3_pct": 35.8,
      "ft_pct": 80.6,
-     "injury_status": "Day-To-Day"
+     "injury_status": null
     },
     {
      "athlete_id": "4684272",
@@ -6219,19 +6171,19 @@
    ]
   },
   "prediction": {
-   "home_points": 109.7,
+   "home_points": 111.7,
    "away_points": 104.6,
-   "home_margin": 5.0,
-   "home_win_prob": 0.639,
-   "away_win_prob": 0.361,
+   "home_margin": 7.1,
+   "home_win_prob": 0.692,
+   "away_win_prob": 0.308,
    "margin_range80": [
-    -13.1,
-    23.2
+    -11.0,
+    25.2
    ],
-   "total": 214.3,
+   "total": 216.3,
    "total_range80": [
-    190.6,
-    238.0
+    192.6,
+    240.0
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -6239,7 +6191,7 @@
     "team_strength": 7.0,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": -4.0
+    "injuries": -1.9
    },
    "back_to_back": {
     "home": false,
@@ -6252,24 +6204,6 @@
       "name": "RJ Barrett",
       "status": "Out",
       "impact": -1.9
-     },
-     {
-      "athlete_id": "4433134",
-      "name": "Scottie Barnes",
-      "status": "Day-To-Day",
-      "impact": -1.1
-     },
-     {
-      "athlete_id": "4395724",
-      "name": "Immanuel Quickley",
-      "status": "Day-To-Day",
-      "impact": -0.7
-     },
-     {
-      "athlete_id": "5093267",
-      "name": "Collin Murray-Boyles",
-      "status": "Day-To-Day",
-      "impact": -0.2
      }
     ],
     "away": []
@@ -6353,8 +6287,8 @@
      "status": "Out",
      "injury": "Right Hamstring Strain",
      "return_date": "2026-12-10",
-     "updated": "2026-12-02T20:19Z",
-     "comment": "Powell (hamstring) has been ruled out for Thursday's game against the Cavaliers."
+     "updated": "2026-12-05T18:26Z",
+     "comment": "Head coach Tiago Splitter said Saturday that Powell (hamstring) has resumed participating in portions of practice but will remain out for Monday's game against the Nets, K.C. Johnson of Chicago Sports Network reports."
     },
     {
      "team_id": "4",
@@ -6882,6 +6816,18 @@
     {
      "team_id": "3",
      "team": "New Orleans Pelicans",
+     "athlete_id": "4437244",
+     "name": "Jalen Green",
+     "position": "G",
+     "status": "Day-To-Day",
+     "injury": "Illness",
+     "return_date": "2026-12-07",
+     "updated": "2026-12-05T19:31Z",
+     "comment": "Head coach Jamahl Mosley said Saturday that the plan is for Green (illness) to make his Pelicans debut in Monday's game against Golden State, Jim Eichenhofer of the Pelicans' official site reports."
+    },
+    {
+     "team_id": "3",
+     "team": "New Orleans Pelicans",
      "athlete_id": "4277813",
      "name": "Herbert Jones",
      "position": "F",
@@ -6902,18 +6848,6 @@
      "return_date": "2026-12-07",
      "updated": "2026-12-03T05:51Z",
      "comment": "Mathurin (foot) is out for Wednesday's game against the Lakers."
-    },
-    {
-     "team_id": "3",
-     "team": "New Orleans Pelicans",
-     "athlete_id": "4437244",
-     "name": "Jalen Green",
-     "position": "G",
-     "status": "Day-To-Day",
-     "injury": "Illness",
-     "return_date": "2026-12-07",
-     "updated": "2026-12-03T05:51Z",
-     "comment": "Phoenix traded Green (illness) to New Orleans on Wednesday in exchange for Dejounte Murray, a second-round pick and a second-round pick swap, Shams Charania of ESPN reports."
     },
     {
      "team_id": "3",
