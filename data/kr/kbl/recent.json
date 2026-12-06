@@ -1,5 +1,134 @@
 [
  {
+  "id": "512124",
+  "date": "2026-12-06T07:30:00+00:00",
+  "home": {
+   "id": 1111,
+   "name": "Wonju DB",
+   "ko": "DB"
+  },
+  "away": {
+   "id": 1107,
+   "name": "Mobis Phoebus",
+   "ko": "현대모비스"
+  },
+  "home_score": 79,
+  "away_score": 74,
+  "sets": null,
+  "pre_game_prediction": {
+   "home_points": 77.3,
+   "away_points": 79.3,
+   "home_margin": -2.0,
+   "home_win_prob": 0.439,
+   "total": 156.6,
+   "margin_range80": [
+    -18.9,
+    14.8
+   ],
+   "total_range80": [
+    136.1,
+    177.1
+   ],
+   "sigma": 13.15,
+   "total_sigma": 15.99,
+   "factors": {
+    "team_strength": -0.0,
+    "home_court": 1.0,
+    "rest": -3.0
+   },
+   "back_to_back": {
+    "home": true,
+    "away": false
+   }
+  }
+ },
+ {
+  "id": "512123",
+  "date": "2026-12-06T05:00:00+00:00",
+  "home": {
+   "id": 3173,
+   "name": "Suwon KT",
+   "ko": "KT"
+  },
+  "away": {
+   "id": 1105,
+   "name": "KCC Egis",
+   "ko": "KCC"
+  },
+  "home_score": 101,
+  "away_score": 102,
+  "sets": null,
+  "pre_game_prediction": {
+   "home_points": 81.9,
+   "away_points": 79.7,
+   "home_margin": 2.2,
+   "home_win_prob": 0.567,
+   "total": 161.5,
+   "margin_range80": [
+    -14.6,
+    19.1
+   ],
+   "total_range80": [
+    141.1,
+    182.0
+   ],
+   "sigma": 13.15,
+   "total_sigma": 15.99,
+   "factors": {
+    "team_strength": 1.2,
+    "home_court": 1.0,
+    "rest": -0.0
+   },
+   "back_to_back": {
+    "home": false,
+    "away": false
+   }
+  }
+ },
+ {
+  "id": "512122",
+  "date": "2026-12-06T05:00:00+00:00",
+  "home": {
+   "id": 3081,
+   "name": "KoGas",
+   "ko": "가스공사"
+  },
+  "away": {
+   "id": 1109,
+   "name": "Seoul Thunders",
+   "ko": "삼성"
+  },
+  "home_score": 82,
+  "away_score": 69,
+  "sets": null,
+  "pre_game_prediction": {
+   "home_points": 77.8,
+   "away_points": 78.4,
+   "home_margin": -0.6,
+   "home_win_prob": 0.482,
+   "total": 156.1,
+   "margin_range80": [
+    -17.4,
+    16.3
+   ],
+   "total_range80": [
+    135.6,
+    176.6
+   ],
+   "sigma": 13.15,
+   "total_sigma": 15.99,
+   "factors": {
+    "team_strength": 1.4,
+    "home_court": 1.0,
+    "rest": -3.0
+   },
+   "back_to_back": {
+    "home": true,
+    "away": false
+   }
+  }
+ },
+ {
   "id": "512121",
   "date": "2026-12-05T07:30:00+00:00",
   "home": {
@@ -1151,135 +1280,6 @@
    "total_sigma": 15.99,
    "factors": {
     "team_strength": -0.3,
-    "home_court": 1.0,
-    "rest": -0.0
-   },
-   "back_to_back": {
-    "home": false,
-    "away": false
-   }
-  }
- },
- {
-  "id": "512094",
-  "date": "2026-11-07T05:00:00+00:00",
-  "home": {
-   "id": 1111,
-   "name": "Wonju DB",
-   "ko": "DB"
-  },
-  "away": {
-   "id": 1109,
-   "name": "Seoul Thunders",
-   "ko": "삼성"
-  },
-  "home_score": 84,
-  "away_score": 76,
-  "sets": null,
-  "pre_game_prediction": {
-   "home_points": 77.6,
-   "away_points": 76.2,
-   "home_margin": 1.4,
-   "home_win_prob": 0.544,
-   "total": 153.7,
-   "margin_range80": [
-    -15.4,
-    18.3
-   ],
-   "total_range80": [
-    133.3,
-    174.2
-   ],
-   "sigma": 13.15,
-   "total_sigma": 15.99,
-   "factors": {
-    "team_strength": 0.4,
-    "home_court": 1.0,
-    "rest": -0.0
-   },
-   "back_to_back": {
-    "home": false,
-    "away": false
-   }
-  }
- },
- {
-  "id": "512093",
-  "date": "2026-11-07T05:00:00+00:00",
-  "home": {
-   "id": 1106,
-   "name": "LG Sakers",
-   "ko": "LG"
-  },
-  "away": {
-   "id": 1103,
-   "name": "Goyang Sono",
-   "ko": "소노"
-  },
-  "home_score": 86,
-  "away_score": 85,
-  "sets": null,
-  "pre_game_prediction": {
-   "home_points": 79.1,
-   "away_points": 76.8,
-   "home_margin": 2.4,
-   "home_win_prob": 0.571,
-   "total": 155.9,
-   "margin_range80": [
-    -14.5,
-    19.2
-   ],
-   "total_range80": [
-    135.4,
-    176.4
-   ],
-   "sigma": 13.15,
-   "total_sigma": 15.99,
-   "factors": {
-    "team_strength": 1.4,
-    "home_court": 1.0,
-    "rest": -0.0
-   },
-   "back_to_back": {
-    "home": false,
-    "away": false
-   }
-  }
- },
- {
-  "id": "512092",
-  "date": "2026-11-06T10:00:00+00:00",
-  "home": {
-   "id": 1102,
-   "name": "Anyang JungKwanJang",
-   "ko": "정관장"
-  },
-  "away": {
-   "id": 1108,
-   "name": "Seoul Knights",
-   "ko": "SK"
-  },
-  "home_score": 83,
-  "away_score": 79,
-  "sets": null,
-  "pre_game_prediction": {
-   "home_points": 76.6,
-   "away_points": 75.8,
-   "home_margin": 0.8,
-   "home_win_prob": 0.524,
-   "total": 152.5,
-   "margin_range80": [
-    -16.1,
-    17.6
-   ],
-   "total_range80": [
-    132.0,
-    173.0
-   ],
-   "sigma": 13.15,
-   "total_sigma": 15.99,
-   "factors": {
-    "team_strength": -0.2,
     "home_court": 1.0,
     "rest": -0.0
    },
