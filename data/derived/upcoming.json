@@ -1,477 +1,5 @@
 [
  {
-  "id": "401937102",
-  "date": "2026-12-07T02:00Z",
-  "season_type": 2,
-  "state": "in",
-  "neutral": false,
-  "venue": "Ball Arena",
-  "date_kst": "2026-12-07T11:00:00+09:00",
-  "home": {
-   "id": "7",
-   "abbr": "DEN",
-   "name": "Denver Nuggets",
-   "standing": {
-    "team_id": "7",
-    "abbr": "DEN",
-    "conference": "Western Conference",
-    "seed": 7,
-    "wins": 11,
-    "losses": 9,
-    "win_pct": 0.55,
-    "games_behind": "6",
-    "home": "4-4",
-    "road": "6-5",
-    "last10": "5-5",
-    "streak": "L3",
-    "ppg": 114.15,
-    "opp_ppg": 115.2
-   },
-   "stats": {
-    "gp": 20,
-    "record": [
-     11,
-     9
-    ],
-    "home_record": [
-     4,
-     4
-    ],
-    "away_record": [
-     7,
-     5
-    ],
-    "ppg": 114.2,
-    "opp_ppg": 115.2,
-    "avg_margin": -1.1,
-    "last10_record": [
-     5,
-     5
-    ],
-    "last10_margin": -3.3,
-    "last_game": "2026-12-03T00:00Z",
-    "pace": 101.4,
-    "ortg": 112.6,
-    "drtg": 113.6,
-    "net_rtg": -1.0
-   },
-   "rest_days": 3,
-   "injuries": [
-    {
-     "team_id": "7",
-     "team": "Denver Nuggets",
-     "athlete_id": "4592427",
-     "name": "Spencer Jones",
-     "position": "F",
-     "status": "Out",
-     "injury": "Left Thumb Sprain",
-     "return_date": "2026-12-17",
-     "updated": "2026-12-02T22:45Z",
-     "comment": "Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports."
-    }
-   ],
-   "top_players": [
-    {
-     "athlete_id": "3936299",
-     "name": "Jamal Murray",
-     "position": "G",
-     "team_id": "7",
-     "gp": 19,
-     "gs": 19,
-     "last_game": "2026-12-03",
-     "min": 36.6,
-     "pts": 26.6,
-     "reb": 4.6,
-     "ast": 5.2,
-     "stl": 1.3,
-     "blk": 0.9,
-     "tov": 2.4,
-     "plus_minus": 4.7,
-     "fg_pct": 50.6,
-     "fg3_pct": 46.3,
-     "ft_pct": 89.3,
-     "injury_status": null
-    },
-    {
-     "athlete_id": "3112335",
-     "name": "Nikola Jokic",
-     "position": "C",
-     "team_id": "7",
-     "gp": 20,
-     "gs": 20,
-     "last_game": "2026-12-03",
-     "min": 37.0,
-     "pts": 24.1,
-     "reb": 11.2,
-     "ast": 8.9,
-     "stl": 1.6,
-     "blk": 0.8,
-     "tov": 3.5,
-     "plus_minus": 2.2,
-     "fg_pct": 53.0,
-     "fg3_pct": 32.9,
-     "ft_pct": 88.5,
-     "injury_status": null
-    },
-    {
-     "athlete_id": "4431767",
-     "name": "Christian Braun",
-     "position": "G",
-     "team_id": "7",
-     "gp": 19,
-     "gs": 19,
-     "last_game": "2026-12-03",
-     "min": 33.4,
-     "pts": 13.6,
-     "reb": 4.7,
-     "ast": 2.6,
-     "stl": 1.8,
-     "blk": 0.4,
-     "tov": 1.1,
-     "plus_minus": 4.3,
-     "fg_pct": 51.0,
-     "fg3_pct": 36.8,
-     "ft_pct": 85.3,
-     "injury_status": null
-    },
-    {
-     "athlete_id": "3138196",
-     "name": "Cameron Johnson",
-     "position": "F",
-     "team_id": "7",
-     "gp": 17,
-     "gs": 17,
-     "last_game": "2026-12-03",
-     "min": 29.6,
-     "pts": 12.9,
-     "reb": 3.4,
-     "ast": 2.4,
-     "stl": 1.3,
-     "blk": 0.1,
-     "tov": 1.4,
-     "plus_minus": 2.9,
-     "fg_pct": 43.9,
-     "fg3_pct": 34.3,
-     "ft_pct": 78.8,
-     "injury_status": null
-    },
-    {
-     "athlete_id": "3064290",
-     "name": "Aaron Gordon",
-     "position": "F",
-     "team_id": "7",
-     "gp": 19,
-     "gs": 19,
-     "last_game": "2026-12-03",
-     "min": 28.7,
-     "pts": 10.8,
-     "reb": 4.8,
-     "ast": 2.2,
-     "stl": 0.8,
-     "blk": 0.4,
-     "tov": 1.1,
-     "plus_minus": 2.9,
-     "fg_pct": 42.5,
-     "fg3_pct": 26.5,
-     "ft_pct": 75.4,
-     "injury_status": null
-    }
-   ]
-  },
-  "away": {
-   "id": "23",
-   "abbr": "SAC",
-   "name": "Sacramento Kings",
-   "standing": {
-    "team_id": "23",
-    "abbr": "SAC",
-    "conference": "Western Conference",
-    "seed": 15,
-    "wins": 2,
-    "losses": 19,
-    "win_pct": 0.0952381,
-    "games_behind": "15.5",
-    "home": "1-12",
-    "road": "1-7",
-    "last10": "1-9",
-    "streak": "L5",
-    "ppg": 106.190475,
-    "opp_ppg": 119.190475
-   },
-   "stats": {
-    "gp": 21,
-    "record": [
-     2,
-     19
-    ],
-    "home_record": [
-     1,
-     12
-    ],
-    "away_record": [
-     1,
-     7
-    ],
-    "ppg": 106.2,
-    "opp_ppg": 119.2,
-    "avg_margin": -13.0,
-    "last10_record": [
-     1,
-     9
-    ],
-    "last10_margin": -13.3,
-    "last_game": "2026-12-03T02:00Z",
-    "pace": 101.8,
-    "ortg": 104.3,
-    "drtg": 117.1,
-    "net_rtg": -12.8
-   },
-   "rest_days": 3,
-   "injuries": [
-    {
-     "team_id": "23",
-     "team": "Sacramento Kings",
-     "athlete_id": "3064440",
-     "name": "Zach LaVine",
-     "position": "G",
-     "status": "Out",
-     "injury": "Right Knee Soreness",
-     "return_date": "2026-12-16",
-     "updated": "2026-12-02T22:46Z",
-     "comment": "LaVine (knee) remains sidelined for at least two more weeks after an MRI revealed patellofemoral pain, James Ham of ESPN 1320 Sacramento reports."
-    },
-    {
-     "team_id": "23",
-     "team": "Sacramento Kings",
-     "athlete_id": "3907387",
-     "name": "Ben Simmons",
-     "position": "G",
-     "status": "Out",
-     "injury": "Right Achilles Surgery",
-     "return_date": "2027-10-01",
-     "updated": "2026-10-21T04:22Z",
-     "comment": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports."
-    }
-   ],
-   "top_players": [
-    {
-     "athlete_id": "5142620",
-     "name": "Darius Acuff Jr.",
-     "position": "G",
-     "team_id": "23",
-     "gp": 21,
-     "gs": 21,
-     "last_game": "2026-12-03",
-     "min": 36.7,
-     "pts": 25.0,
-     "reb": 3.5,
-     "ast": 7.0,
-     "stl": 0.9,
-     "blk": 0.2,
-     "tov": 3.5,
-     "plus_minus": -9.7,
-     "fg_pct": 41.0,
-     "fg3_pct": 31.8,
-     "ft_pct": 84.6,
-     "injury_status": null
-    },
-    {
-     "athlete_id": "3064440",
-     "name": "Zach LaVine",
-     "position": "G",
-     "team_id": "23",
-     "gp": 16,
-     "gs": 16,
-     "last_game": "2026-11-24",
-     "min": 32.9,
-     "pts": 20.3,
-     "reb": 3.8,
-     "ast": 2.6,
-     "stl": 1.0,
-     "blk": 0.4,
-     "tov": 2.5,
-     "plus_minus": -9.0,
-     "fg_pct": 49.6,
-     "fg3_pct": 39.6,
-     "ft_pct": 84.3,
-     "injury_status": "Out"
-    },
-    {
-     "athlete_id": "3155942",
-     "name": "Domantas Sabonis",
-     "position": "F",
-     "team_id": "23",
-     "gp": 20,
-     "gs": 20,
-     "last_game": "2026-12-03",
-     "min": 32.5,
-     "pts": 15.0,
-     "reb": 13.2,
-     "ast": 5.2,
-     "stl": 0.6,
-     "blk": 0.1,
-     "tov": 3.1,
-     "plus_minus": -9.4,
-     "fg_pct": 62.5,
-     "fg3_pct": 33.3,
-     "ft_pct": 75.6,
-     "injury_status": null
-    },
-    {
-     "athlete_id": "4065732",
-     "name": "De'Andre Hunter",
-     "position": "F",
-     "team_id": "23",
-     "gp": 19,
-     "gs": 19,
-     "last_game": "2026-12-03",
-     "min": 34.1,
-     "pts": 13.9,
-     "reb": 4.4,
-     "ast": 2.1,
-     "stl": 0.6,
-     "blk": 0.2,
-     "tov": 1.5,
-     "plus_minus": -9.7,
-     "fg_pct": 42.7,
-     "fg3_pct": 37.1,
-     "ft_pct": 73.8,
-     "injury_status": null
-    },
-    {
-     "athlete_id": "4594327",
-     "name": "Keegan Murray",
-     "position": "F",
-     "team_id": "23",
-     "gp": 14,
-     "gs": 12,
-     "last_game": "2026-12-03",
-     "min": 31.1,
-     "pts": 10.8,
-     "reb": 4.5,
-     "ast": 1.6,
-     "stl": 0.9,
-     "blk": 0.6,
-     "tov": 1.3,
-     "plus_minus": -9.4,
-     "fg_pct": 40.9,
-     "fg3_pct": 23.2,
-     "ft_pct": 72.7,
-     "injury_status": null
-    }
-   ]
-  },
-  "head_to_head": {
-   "games": 12,
-   "wins": 8,
-   "losses": 4,
-   "avg_margin": 4.3,
-   "recent": [
-    {
-     "id": "401836749",
-     "date": "2025-12-12T03:00Z",
-     "season": 2026,
-     "home": "SAC",
-     "away": "DEN",
-     "home_score": 105,
-     "away_score": 136
-    },
-    {
-     "id": "401810129",
-     "date": "2025-11-23T03:00Z",
-     "season": 2026,
-     "home": "DEN",
-     "away": "SAC",
-     "home_score": 123,
-     "away_score": 128
-    },
-    {
-     "id": "401810067",
-     "date": "2025-11-12T04:00Z",
-     "season": 2026,
-     "home": "SAC",
-     "away": "DEN",
-     "home_score": 108,
-     "away_score": 122
-    },
-    {
-     "id": "401810017",
-     "date": "2025-11-04T02:00Z",
-     "season": 2026,
-     "home": "DEN",
-     "away": "SAC",
-     "home_score": 130,
-     "away_score": 124
-    },
-    {
-     "id": "401705731",
-     "date": "2025-04-10T02:00Z",
-     "season": 2025,
-     "home": "SAC",
-     "away": "DEN",
-     "home_score": 116,
-     "away_score": 124
-    },
-    {
-     "id": "401705462",
-     "date": "2025-03-06T02:00Z",
-     "season": 2025,
-     "home": "DEN",
-     "away": "SAC",
-     "home_score": 116,
-     "away_score": 110
-    },
-    {
-     "id": "401705192",
-     "date": "2025-01-24T02:00Z",
-     "season": 2025,
-     "home": "DEN",
-     "away": "SAC",
-     "home_score": 132,
-     "away_score": 123
-    },
-    {
-     "id": "401736819",
-     "date": "2024-12-17T03:00Z",
-     "season": 2025,
-     "home": "SAC",
-     "away": "DEN",
-     "home_score": 129,
-     "away_score": 130
-    },
-    {
-     "id": "401585475",
-     "date": "2024-02-29T02:00Z",
-     "season": 2024,
-     "home": "DEN",
-     "away": "SAC",
-     "home_score": 117,
-     "away_score": 96
-    },
-    {
-     "id": "401585414",
-     "date": "2024-02-15T02:00Z",
-     "season": 2024,
-     "home": "DEN",
-     "away": "SAC",
-     "home_score": 98,
-     "away_score": 102
-    }
-   ]
-  },
-  "pre_game_prediction": {
-   "home_points": 121.7,
-   "away_points": 109.0,
-   "home_margin": 12.7,
-   "home_win_prob": 0.815,
-   "margin_range80": [
-    -5.5,
-    30.8
-   ],
-   "total": 230.7
-  }
- },
- {
   "id": "401937103",
   "date": "2026-12-08T00:00Z",
   "season_type": 2,
@@ -480,7 +8,7 @@
   "venue": "Gainbridge Fieldhouse",
   "date_kst": "2026-12-08T09:00:00+09:00",
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "IND -1.5",
    "spread": -1.5,
    "over_under": 236.5
@@ -962,7 +490,7 @@
    ]
   },
   "prediction": {
-   "home_points": 119.0,
+   "home_points": 118.9,
    "away_points": 118.0,
    "home_margin": 1.0,
    "home_win_prob": 0.527,
@@ -971,10 +499,10 @@
     -17.2,
     19.1
    ],
-   "total": 237.0,
+   "total": 236.9,
    "total_range80": [
-    213.3,
-    260.7
+    213.2,
+    260.6
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -1026,8 +554,8 @@
     "spread": -1.5,
     "over_under": 236.5,
     "home_cover_prob": 0.485,
-    "over_prob": 0.511,
-    "provider": "Draft Kings"
+    "over_prob": 0.508,
+    "provider": "DraftKings"
    }
   }
  },
@@ -1040,10 +568,10 @@
   "venue": "Scotiabank Arena",
   "date_kst": "2026-12-08T09:30:00+09:00",
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "TOR -6.5",
    "spread": -6.5,
-   "over_under": 210.5
+   "over_under": 209.5
   },
   "home": {
    "id": "28",
@@ -1531,10 +1059,10 @@
     -10.6,
     25.6
    ],
-   "total": 216.0,
+   "total": 215.8,
    "total_range80": [
-    192.3,
-    239.7
+    192.1,
+    239.5
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -1578,10 +1106,10 @@
    },
    "vs_line": {
     "spread": -6.5,
-    "over_under": 210.5,
+    "over_under": 209.5,
     "home_cover_prob": 0.528,
-    "over_prob": 0.616,
-    "provider": "Draft Kings"
+    "over_prob": 0.634,
+    "provider": "DraftKings"
    }
   }
  },
@@ -1594,10 +1122,10 @@
   "venue": "United Center",
   "date_kst": "2026-12-08T10:00:00+09:00",
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "CHI -3.5",
    "spread": -3.5,
-   "over_under": 231.5
+   "over_under": 230.5
   },
   "home": {
    "id": "4",
@@ -2085,10 +1613,10 @@
     -12.1,
     24.1
    ],
-   "total": 234.2,
+   "total": 234.1,
    "total_range80": [
-    210.5,
-    257.9
+    210.4,
+    257.8
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -2138,16 +1666,16 @@
      "defense": 5.7
     },
     "away": {
-     "offense": -2.6,
+     "offense": -2.5,
      "defense": 3.9
     }
    },
    "vs_line": {
     "spread": -3.5,
-    "over_under": 231.5,
+    "over_under": 230.5,
     "home_cover_prob": 0.57,
-    "over_prob": 0.559,
-    "provider": "Draft Kings"
+    "over_prob": 0.577,
+    "provider": "DraftKings"
    }
   }
  },
@@ -2160,10 +1688,10 @@
   "venue": "Smoothie King Center",
   "date_kst": "2026-12-08T10:00:00+09:00",
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "GS -3.5",
    "spread": 3.5,
-   "over_under": 228.5
+   "over_under": 230.5
   },
   "home": {
    "id": "3",
@@ -2666,7 +2194,7 @@
    ]
   },
   "prediction": {
-   "home_points": 116.0,
+   "home_points": 115.9,
    "away_points": 113.7,
    "home_margin": 2.3,
    "home_win_prob": 0.563,
@@ -2675,10 +2203,10 @@
     -15.9,
     20.4
    ],
-   "total": 229.8,
+   "total": 229.6,
    "total_range80": [
-    206.1,
-    253.5
+    205.9,
+    253.3
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -2722,10 +2250,10 @@
    },
    "vs_line": {
     "spread": 3.5,
-    "over_under": 228.5,
+    "over_under": 230.5,
     "home_cover_prob": 0.658,
-    "over_prob": 0.527,
-    "provider": "Draft Kings"
+    "over_prob": 0.481,
+    "provider": "DraftKings"
    }
   }
  },
@@ -2738,10 +2266,10 @@
   "venue": "State Farm Arena",
   "date_kst": "2026-12-09T09:00:00+09:00",
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "BOS -3.5",
    "spread": 3.5,
-   "over_under": 214.5
+   "over_under": 215.5
   },
   "home": {
    "id": "1",
@@ -3220,7 +2748,7 @@
   },
   "prediction": {
    "home_points": 106.6,
-   "away_points": 110.5,
+   "away_points": 110.4,
    "home_margin": -3.8,
    "home_win_prob": 0.394,
    "away_win_prob": 0.606,
@@ -3228,10 +2756,10 @@
     -21.9,
     14.3
    ],
-   "total": 217.1,
+   "total": 217.0,
    "total_range80": [
-    193.4,
-    240.8
+    193.3,
+    240.7
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -3274,10 +2802,10 @@
    },
    "vs_line": {
     "spread": 3.5,
-    "over_under": 214.5,
+    "over_under": 215.5,
     "home_cover_prob": 0.491,
-    "over_prob": 0.556,
-    "provider": "Draft Kings"
+    "over_prob": 0.532,
+    "provider": "DraftKings"
    }
   }
  },
@@ -3290,10 +2818,10 @@
   "venue": "FedExForum",
   "date_kst": "2026-12-09T11:30:00+09:00",
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "SA -7.5",
    "spread": 7.5,
-   "over_under": 220.5
+   "over_under": 221.5
   },
   "home": {
    "id": "29",
@@ -3797,7 +3325,7 @@
   },
   "prediction": {
    "home_points": 110.4,
-   "away_points": 114.7,
+   "away_points": 114.6,
    "home_margin": -4.2,
    "home_win_prob": 0.382,
    "away_win_prob": 0.618,
@@ -3805,10 +3333,10 @@
     -22.4,
     13.9
    ],
-   "total": 225.1,
+   "total": 225.0,
    "total_range80": [
-    201.4,
-    248.8
+    201.3,
+    248.7
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -3851,10 +3379,10 @@
    },
    "vs_line": {
     "spread": 7.5,
-    "over_under": 220.5,
+    "over_under": 221.5,
     "home_cover_prob": 0.591,
-    "over_prob": 0.598,
-    "provider": "Draft Kings"
+    "over_prob": 0.575,
+    "provider": "DraftKings"
    }
   }
  }
