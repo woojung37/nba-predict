@@ -1,537 +1,5 @@
 [
  {
-  "id": "401937100",
-  "date": "2026-12-07T00:00Z",
-  "season_type": 2,
-  "state": "in",
-  "neutral": false,
-  "venue": "Target Center",
-  "date_kst": "2026-12-07T09:00:00+09:00",
-  "home": {
-   "id": "16",
-   "abbr": "MIN",
-   "name": "Minnesota Timberwolves",
-   "standing": {
-    "team_id": "16",
-    "abbr": "MIN",
-    "conference": "Western Conference",
-    "seed": 4,
-    "wins": 17,
-    "losses": 6,
-    "win_pct": 0.73913044,
-    "games_behind": "1.5",
-    "home": "9-4",
-    "road": "8-2",
-    "last10": "8-2",
-    "streak": "W3",
-    "ppg": 116.08696,
-    "opp_ppg": 106.434784
-   },
-   "stats": {
-    "gp": 23,
-    "record": [
-     17,
-     6
-    ],
-    "home_record": [
-     9,
-     4
-    ],
-    "away_record": [
-     8,
-     2
-    ],
-    "ppg": 116.1,
-    "opp_ppg": 106.4,
-    "avg_margin": 9.7,
-    "last10_record": [
-     8,
-     2
-    ],
-    "last10_margin": 7.2,
-    "last_game": "2026-12-03T03:30Z",
-    "pace": 103.1,
-    "ortg": 112.6,
-    "drtg": 103.3,
-    "net_rtg": 9.3
-   },
-   "rest_days": 3,
-   "injuries": [
-    {
-     "team_id": "16",
-     "team": "Minnesota Timberwolves",
-     "athlete_id": "4431671",
-     "name": "Jaden McDaniels",
-     "position": "F",
-     "status": "Out",
-     "injury": "Illness",
-     "return_date": "2026-12-10",
-     "updated": "2026-12-06T22:25Z",
-     "comment": "McDaniels (illness) has been ruled out for Sunday's game against the Clippers."
-    },
-    {
-     "team_id": "16",
-     "team": "Minnesota Timberwolves",
-     "athlete_id": "4432816",
-     "name": "LaMelo Ball",
-     "position": "G",
-     "status": "Out",
-     "injury": "Left Ankle Sprain",
-     "return_date": "2026-12-10",
-     "updated": "2026-12-05T22:10Z",
-     "comment": "Ball (ankle) has been ruled out for Sunday's game against the Clippers."
-    },
-    {
-     "team_id": "16",
-     "team": "Minnesota Timberwolves",
-     "athlete_id": "4432247",
-     "name": "Jaylen Clark",
-     "position": "G",
-     "status": "Out",
-     "injury": "Right Hamstring Strain",
-     "return_date": "2026-12-10",
-     "updated": "2026-11-29T19:07Z",
-     "comment": "Clark (hamstring) has begun individual on-court workouts and will be re-evaluated in 10 days."
-    },
-    {
-     "team_id": "16",
-     "team": "Minnesota Timberwolves",
-     "athlete_id": "3934673",
-     "name": "Donte DiVincenzo",
-     "position": "G",
-     "status": "Out",
-     "injury": "Right Achilles Surgery",
-     "return_date": "2027-01-03",
-     "updated": "2026-11-24T17:10Z",
-     "comment": "DiVincenzo (Achilles) has been cleared for team basketball activities and is targeting a return to game action in January, Jon Krawczynski of The Athletic reports."
-    },
-    {
-     "team_id": "16",
-     "team": "Minnesota Timberwolves",
-     "athlete_id": "4594268",
-     "name": "Anthony Edwards",
-     "position": "G",
-     "status": "Out",
-     "injury": "Right Knee Surgery",
-     "return_date": "2026-12-21",
-     "updated": "2026-10-29T18:33Z",
-     "comment": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced."
-    }
-   ],
-   "top_players": [
-    {
-     "athlete_id": "4594268",
-     "name": "Anthony Edwards",
-     "position": "G",
-     "team_id": "16",
-     "gp": 4,
-     "gs": 4,
-     "last_game": "2026-10-26",
-     "min": 33.8,
-     "pts": 33.2,
-     "reb": 4.8,
-     "ast": 3.5,
-     "stl": 2.0,
-     "blk": 0.8,
-     "tov": 3.5,
-     "plus_minus": 16.0,
-     "fg_pct": 48.1,
-     "fg3_pct": 40.0,
-     "ft_pct": 75.0,
-     "injury_status": "Out"
-    },
-    {
-     "athlete_id": "4397002",
-     "name": "Ayo Dosunmu",
-     "position": "G",
-     "team_id": "16",
-     "gp": 23,
-     "gs": 19,
-     "last_game": "2026-12-03",
-     "min": 32.4,
-     "pts": 18.3,
-     "reb": 4.3,
-     "ast": 3.6,
-     "stl": 1.4,
-     "blk": 0.3,
-     "tov": 2.3,
-     "plus_minus": 8.8,
-     "fg_pct": 51.1,
-     "fg3_pct": 43.6,
-     "ft_pct": 85.4,
-     "injury_status": null
-    },
-    {
-     "athlete_id": "4431671",
-     "name": "Jaden McDaniels",
-     "position": "F",
-     "team_id": "16",
-     "gp": 23,
-     "gs": 23,
-     "last_game": "2026-12-03",
-     "min": 33.7,
-     "pts": 17.9,
-     "reb": 6.6,
-     "ast": 3.7,
-     "stl": 1.3,
-     "blk": 0.9,
-     "tov": 2.3,
-     "plus_minus": 7.8,
-     "fg_pct": 53.5,
-     "fg3_pct": 38.0,
-     "ft_pct": 85.4,
-     "injury_status": "Out"
-    },
-    {
-     "athlete_id": "4432816",
-     "name": "LaMelo Ball",
-     "position": "G",
-     "team_id": "16",
-     "gp": 19,
-     "gs": 19,
-     "last_game": "2026-11-26",
-     "min": 28.5,
-     "pts": 17.3,
-     "reb": 4.4,
-     "ast": 5.7,
-     "stl": 1.6,
-     "blk": 0.2,
-     "tov": 3.3,
-     "plus_minus": 7.6,
-     "fg_pct": 40.5,
-     "fg3_pct": 35.8,
-     "ft_pct": 76.9,
-     "injury_status": "Out"
-    },
-    {
-     "athlete_id": "4433247",
-     "name": "Jonathan Kuminga",
-     "position": "F",
-     "team_id": "16",
-     "gp": 22,
-     "gs": 22,
-     "last_game": "2026-12-03",
-     "min": 31.6,
-     "pts": 13.8,
-     "reb": 5.6,
-     "ast": 2.8,
-     "stl": 1.0,
-     "blk": 0.7,
-     "tov": 1.9,
-     "plus_minus": 7.1,
-     "fg_pct": 44.7,
-     "fg3_pct": 38.2,
-     "ft_pct": 66.2,
-     "injury_status": null
-    }
-   ]
-  },
-  "away": {
-   "id": "12",
-   "abbr": "LAC",
-   "name": "LA Clippers",
-   "standing": {
-    "team_id": "12",
-    "abbr": "LAC",
-    "conference": "Western Conference",
-    "seed": 14,
-    "wins": 5,
-    "losses": 16,
-    "win_pct": 0.23809524,
-    "games_behind": "12.5",
-    "home": "4-6",
-    "road": "1-10",
-    "last10": "2-8",
-    "streak": "L1",
-    "ppg": 109.57143,
-    "opp_ppg": 115.38095
-   },
-   "stats": {
-    "gp": 21,
-    "record": [
-     5,
-     16
-    ],
-    "home_record": [
-     4,
-     6
-    ],
-    "away_record": [
-     1,
-     10
-    ],
-    "ppg": 109.6,
-    "opp_ppg": 115.4,
-    "avg_margin": -5.8,
-    "last10_record": [
-     2,
-     8
-    ],
-    "last10_margin": -6.4,
-    "last_game": "2026-12-03T03:30Z",
-    "pace": 101.3,
-    "ortg": 108.2,
-    "drtg": 113.9,
-    "net_rtg": -5.7
-   },
-   "rest_days": 3,
-   "injuries": [
-    {
-     "team_id": "12",
-     "team": "LA Clippers",
-     "athlete_id": "5108024",
-     "name": "Yanic Konan Niederhauser",
-     "position": "C",
-     "status": "Out",
-     "injury": "Right Toe Soreness",
-     "return_date": "2026-12-10",
-     "updated": "2026-12-04T20:51Z",
-     "comment": "Niederhauser (toe, illness) won't travel with the Clippers for Sunday's game in Minnesota, per Ohm Youngmisuk of ESPN.com."
-    },
-    {
-     "team_id": "12",
-     "team": "LA Clippers",
-     "athlete_id": "6580",
-     "name": "Bradley Beal",
-     "position": "G",
-     "status": "Out",
-     "injury": "Right Knee Inflammation",
-     "return_date": "2026-12-10",
-     "updated": "2026-10-15T01:03Z",
-     "comment": "Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports."
-    },
-    {
-     "team_id": "12",
-     "team": "LA Clippers",
-     "athlete_id": "4396818",
-     "name": "Jordan Miller",
-     "position": "G",
-     "status": "Out",
-     "injury": "Left Shoulder Surgery",
-     "return_date": "2027-03-02",
-     "updated": "2026-08-26T20:04Z",
-     "comment": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic."
-    }
-   ],
-   "top_players": [
-    {
-     "athlete_id": "4396907",
-     "name": "Darius Garland",
-     "position": "G",
-     "team_id": "12",
-     "gp": 21,
-     "gs": 21,
-     "last_game": "2026-12-03",
-     "min": 32.3,
-     "pts": 19.9,
-     "reb": 2.1,
-     "ast": 6.7,
-     "stl": 0.6,
-     "blk": 0.2,
-     "tov": 3.7,
-     "plus_minus": -6.7,
-     "fg_pct": 46.1,
-     "fg3_pct": 37.6,
-     "ft_pct": 86.7,
-     "injury_status": null
-    },
-    {
-     "athlete_id": "3913176",
-     "name": "Brandon Ingram",
-     "position": "F",
-     "team_id": "12",
-     "gp": 5,
-     "gs": 5,
-     "last_game": "2026-12-02",
-     "min": 29.8,
-     "pts": 15.0,
-     "reb": 6.0,
-     "ast": 4.8,
-     "stl": 1.6,
-     "blk": 0.6,
-     "tov": 2.8,
-     "plus_minus": 0.8,
-     "fg_pct": 34.6,
-     "fg3_pct": 22.2,
-     "ft_pct": 81.2,
-     "injury_status": null
-    },
-    {
-     "athlete_id": "4066648",
-     "name": "Rui Hachimura",
-     "position": "F",
-     "team_id": "12",
-     "gp": 18,
-     "gs": 18,
-     "last_game": "2026-12-02",
-     "min": 30.4,
-     "pts": 14.7,
-     "reb": 6.2,
-     "ast": 1.9,
-     "stl": 0.8,
-     "blk": 0.3,
-     "tov": 1.4,
-     "plus_minus": -4.7,
-     "fg_pct": 44.7,
-     "fg3_pct": 42.0,
-     "ft_pct": 67.4,
-     "injury_status": null
-    },
-    {
-     "athlete_id": "3448",
-     "name": "Brook Lopez",
-     "position": "C",
-     "team_id": "12",
-     "gp": 21,
-     "gs": 15,
-     "last_game": "2026-12-03",
-     "min": 24.2,
-     "pts": 14.7,
-     "reb": 5.4,
-     "ast": 1.8,
-     "stl": 0.5,
-     "blk": 0.9,
-     "tov": 1.3,
-     "plus_minus": -1.9,
-     "fg_pct": 52.8,
-     "fg3_pct": 43.2,
-     "ft_pct": 76.4,
-     "injury_status": null
-    },
-    {
-     "athlete_id": "5254165",
-     "name": "Keaton Wagler",
-     "position": "G",
-     "team_id": "12",
-     "gp": 21,
-     "gs": 0,
-     "last_game": "2026-12-03",
-     "min": 21.3,
-     "pts": 11.3,
-     "reb": 3.3,
-     "ast": 2.7,
-     "stl": 0.6,
-     "blk": 0.1,
-     "tov": 1.7,
-     "plus_minus": -2.9,
-     "fg_pct": 34.1,
-     "fg3_pct": 32.6,
-     "ft_pct": 89.2,
-     "injury_status": null
-    }
-   ]
-  },
-  "head_to_head": {
-   "games": 13,
-   "wins": 10,
-   "losses": 3,
-   "avg_margin": 5.1,
-   "recent": [
-    {
-     "id": "401910084",
-     "date": "2026-12-03T03:30Z",
-     "season": 2027,
-     "home": "LAC",
-     "away": "MIN",
-     "home_score": 122,
-     "away_score": 124
-    },
-    {
-     "id": "401909284",
-     "date": "2026-10-31T00:00Z",
-     "season": 2027,
-     "home": "MIN",
-     "away": "LAC",
-     "home_score": 127,
-     "away_score": 101
-    },
-    {
-     "id": "401810807",
-     "date": "2026-03-12T02:30Z",
-     "season": 2026,
-     "home": "LAC",
-     "away": "MIN",
-     "home_score": 153,
-     "away_score": 128
-    },
-    {
-     "id": "401810712",
-     "date": "2026-02-27T03:00Z",
-     "season": 2026,
-     "home": "LAC",
-     "away": "MIN",
-     "home_score": 88,
-     "away_score": 94
-    },
-    {
-     "id": "401810615",
-     "date": "2026-02-08T20:00Z",
-     "season": 2026,
-     "home": "MIN",
-     "away": "LAC",
-     "home_score": 96,
-     "away_score": 115
-    },
-    {
-     "id": "401810210",
-     "date": "2025-12-07T01:00Z",
-     "season": 2026,
-     "home": "MIN",
-     "away": "LAC",
-     "home_score": 109,
-     "away_score": 106
-    },
-    {
-     "id": "401705066",
-     "date": "2025-01-07T01:00Z",
-     "season": 2025,
-     "home": "MIN",
-     "away": "LAC",
-     "home_score": 108,
-     "away_score": 106
-    },
-    {
-     "id": "401704890",
-     "date": "2024-12-05T03:30Z",
-     "season": 2025,
-     "home": "LAC",
-     "away": "MIN",
-     "home_score": 80,
-     "away_score": 108
-    },
-    {
-     "id": "401703413",
-     "date": "2024-11-30T00:30Z",
-     "season": 2025,
-     "home": "MIN",
-     "away": "LAC",
-     "home_score": 93,
-     "away_score": 92
-    },
-    {
-     "id": "401585572",
-     "date": "2024-03-13T02:00Z",
-     "season": 2024,
-     "home": "LAC",
-     "away": "MIN",
-     "home_score": 100,
-     "away_score": 118
-    }
-   ]
-  },
-  "pre_game_prediction": {
-   "home_points": 115.1,
-   "away_points": 105.5,
-   "home_margin": 9.6,
-   "home_win_prob": 0.752,
-   "margin_range80": [
-    -8.5,
-    27.8
-   ],
-   "total": 220.5
-  }
- },
- {
   "id": "401937102",
   "date": "2026-12-07T02:00Z",
   "season_type": 2,
@@ -1015,7 +483,7 @@
    "provider": "Draft Kings",
    "details": "IND -1.5",
    "spread": -1.5,
-   "over_under": 237.5
+   "over_under": 236.5
   },
   "home": {
    "id": "11",
@@ -1495,7 +963,7 @@
   },
   "prediction": {
    "home_points": 119.0,
-   "away_points": 118.1,
+   "away_points": 118.0,
    "home_margin": 1.0,
    "home_win_prob": 0.527,
    "away_win_prob": 0.473,
@@ -1503,10 +971,10 @@
     -17.2,
     19.1
    ],
-   "total": 237.1,
+   "total": 237.0,
    "total_range80": [
-    213.4,
-    260.8
+    213.3,
+    260.7
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -1546,7 +1014,7 @@
    },
    "ratings": {
     "home": {
-     "offense": 1.2,
+     "offense": 1.3,
      "defense": 2.5
     },
     "away": {
@@ -1556,9 +1024,9 @@
    },
    "vs_line": {
     "spread": -1.5,
-    "over_under": 237.5,
+    "over_under": 236.5,
     "home_cover_prob": 0.485,
-    "over_prob": 0.492,
+    "over_prob": 0.511,
     "provider": "Draft Kings"
    }
   }
@@ -2054,8 +1522,8 @@
    ]
   },
   "prediction": {
-   "home_points": 111.8,
-   "away_points": 104.3,
+   "home_points": 111.7,
+   "away_points": 104.2,
    "home_margin": 7.5,
    "home_win_prob": 0.702,
    "away_win_prob": 0.298,
@@ -2063,10 +1531,10 @@
     -10.6,
     25.6
    ],
-   "total": 216.1,
+   "total": 216.0,
    "total_range80": [
-    192.4,
-    239.8
+    192.3,
+    239.7
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -2112,7 +1580,7 @@
     "spread": -6.5,
     "over_under": 210.5,
     "home_cover_prob": 0.528,
-    "over_prob": 0.618,
+    "over_prob": 0.616,
     "provider": "Draft Kings"
    }
   }
@@ -2129,7 +1597,7 @@
    "provider": "Draft Kings",
    "details": "CHI -3.5",
    "spread": -3.5,
-   "over_under": 232.5
+   "over_under": 231.5
   },
   "home": {
    "id": "4",
@@ -2608,8 +2076,8 @@
    ]
   },
   "prediction": {
-   "home_points": 120.2,
-   "away_points": 114.2,
+   "home_points": 120.1,
+   "away_points": 114.1,
    "home_margin": 6.0,
    "home_win_prob": 0.664,
    "away_win_prob": 0.336,
@@ -2617,10 +2085,10 @@
     -12.1,
     24.1
    ],
-   "total": 234.3,
+   "total": 234.2,
    "total_range80": [
-    210.7,
-    258.0
+    210.5,
+    257.9
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -2666,7 +2134,7 @@
    },
    "ratings": {
     "home": {
-     "offense": 3.2,
+     "offense": 3.3,
      "defense": 5.7
     },
     "away": {
@@ -2676,9 +2144,9 @@
    },
    "vs_line": {
     "spread": -3.5,
-    "over_under": 232.5,
+    "over_under": 231.5,
     "home_cover_prob": 0.57,
-    "over_prob": 0.54,
+    "over_prob": 0.559,
     "provider": "Draft Kings"
    }
   }
@@ -3198,8 +2666,8 @@
    ]
   },
   "prediction": {
-   "home_points": 116.1,
-   "away_points": 113.8,
+   "home_points": 116.0,
+   "away_points": 113.7,
    "home_margin": 2.3,
    "home_win_prob": 0.563,
    "away_win_prob": 0.437,
@@ -3207,10 +2675,10 @@
     -15.9,
     20.4
    ],
-   "total": 229.9,
+   "total": 229.8,
    "total_range80": [
-    206.2,
-    253.6
+    206.1,
+    253.5
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -3256,7 +2724,7 @@
     "spread": 3.5,
     "over_under": 228.5,
     "home_cover_prob": 0.658,
-    "over_prob": 0.529,
+    "over_prob": 0.527,
     "provider": "Draft Kings"
    }
   }
@@ -3751,7 +3219,7 @@
    ]
   },
   "prediction": {
-   "home_points": 106.7,
+   "home_points": 106.6,
    "away_points": 110.5,
    "home_margin": -3.8,
    "home_win_prob": 0.394,
@@ -3760,10 +3228,10 @@
     -21.9,
     14.3
    ],
-   "total": 217.2,
+   "total": 217.1,
    "total_range80": [
-    193.5,
-    240.9
+    193.4,
+    240.8
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -3797,7 +3265,7 @@
    "ratings": {
     "home": {
      "offense": 0.9,
-     "defense": -0.7
+     "defense": -0.6
     },
     "away": {
      "offense": -1.6,
@@ -3808,7 +3276,7 @@
     "spread": 3.5,
     "over_under": 214.5,
     "home_cover_prob": 0.491,
-    "over_prob": 0.558,
+    "over_prob": 0.556,
     "provider": "Draft Kings"
    }
   }
@@ -4328,7 +3796,7 @@
    ]
   },
   "prediction": {
-   "home_points": 110.5,
+   "home_points": 110.4,
    "away_points": 114.7,
    "home_margin": -4.2,
    "home_win_prob": 0.382,
@@ -4337,10 +3805,10 @@
     -22.4,
     13.9
    ],
-   "total": 225.2,
+   "total": 225.1,
    "total_range80": [
-    201.5,
-    248.9
+    201.4,
+    248.8
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -4374,7 +3842,7 @@
    "ratings": {
     "home": {
      "offense": 2.1,
-     "defense": -1.5
+     "defense": -1.4
     },
     "away": {
      "offense": 3.4,
@@ -4385,7 +3853,7 @@
     "spread": 7.5,
     "over_under": 220.5,
     "home_cover_prob": 0.591,
-    "over_prob": 0.601,
+    "over_prob": 0.598,
     "provider": "Draft Kings"
    }
   }
