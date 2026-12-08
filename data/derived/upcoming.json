@@ -561,9 +561,9 @@
   "date_kst": "2026-12-09T11:30:00+09:00",
   "odds": {
    "provider": "DraftKings",
-   "details": "SA -8.5",
-   "spread": 8.5,
-   "over_under": 218.5
+   "details": "SA -9.5",
+   "spread": 9.5,
+   "over_under": 217.5
   },
   "home": {
    "id": "29",
@@ -618,6 +618,18 @@
     {
      "team_id": "29",
      "team": "Memphis Grizzlies",
+     "athlete_id": "4065733",
+     "name": "Ty Jerome",
+     "position": "G",
+     "status": "Out",
+     "injury": "Right Hamstring Strain",
+     "return_date": "2026-12-11",
+     "updated": "2026-12-08T17:55Z",
+     "comment": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs."
+    },
+    {
+     "team_id": "29",
+     "team": "Memphis Grizzlies",
      "athlete_id": "4903027",
      "name": "Cedric Coward",
      "position": "F",
@@ -650,18 +662,6 @@
      "return_date": "2026-12-08",
      "updated": "2026-12-07T23:08Z",
      "comment": "Pippen (back) is questionable for Tuesday's game against the Spurs."
-    },
-    {
-     "team_id": "29",
-     "team": "Memphis Grizzlies",
-     "athlete_id": "4065733",
-     "name": "Ty Jerome",
-     "position": "G",
-     "status": "Day-To-Day",
-     "injury": "Hamstring",
-     "return_date": "2026-12-08",
-     "updated": "2026-12-07T23:07Z",
-     "comment": "Jerome (hamstring) is questionable for Tuesday's game against the Spurs."
     },
     {
      "team_id": "29",
@@ -720,7 +720,7 @@
      "fg_pct": 45.5,
      "fg3_pct": 33.1,
      "ft_pct": 90.7,
-     "injury_status": "Day-To-Day"
+     "injury_status": "Out"
     },
     {
      "athlete_id": "5041935",
@@ -1090,19 +1090,19 @@
    ]
   },
   "prediction": {
-   "home_points": 109.2,
+   "home_points": 108.2,
    "away_points": 114.7,
-   "home_margin": -5.4,
-   "home_win_prob": 0.351,
-   "away_win_prob": 0.649,
+   "home_margin": -6.5,
+   "home_win_prob": 0.324,
+   "away_win_prob": 0.676,
    "margin_range80": [
-    -23.5,
-    12.7
+    -24.6,
+    11.7
    ],
-   "total": 223.9,
+   "total": 222.8,
    "total_range80": [
-    200.2,
-    247.6
+    199.2,
+    246.5
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -1110,7 +1110,7 @@
     "team_strength": -3.7,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": -3.7
+    "injuries": -4.7
    },
    "back_to_back": {
     "home": false,
@@ -1127,8 +1127,8 @@
      {
       "athlete_id": "4065733",
       "name": "Ty Jerome",
-      "status": "Day-To-Day",
-      "impact": -0.6
+      "status": "Out",
+      "impact": -1.6
      },
      {
       "athlete_id": "4903027",
@@ -1156,10 +1156,10 @@
     }
    },
    "vs_line": {
-    "spread": 8.5,
-    "over_under": 218.5,
-    "home_cover_prob": 0.586,
-    "over_prob": 0.615,
+    "spread": 9.5,
+    "over_under": 217.5,
+    "home_cover_prob": 0.585,
+    "over_prob": 0.614,
     "provider": "DraftKings"
    }
   }
@@ -2885,10 +2885,10 @@
      "name": "Dean Wade",
      "position": "F",
      "status": "Out",
-     "injury": "Not Specified Illness",
+     "injury": "Not Specified Hamstring",
      "return_date": "2026-12-10",
-     "updated": "2026-12-07T17:57Z",
-     "comment": "Wade (illness) did not participate in Monday's practice, per Kyle Neubeck of AllPHLY.com"
+     "updated": "2026-12-08T17:50Z",
+     "comment": "Wade (hamstring/illness) didn't practice Tuesday, Ky Carlin of USA Today reports."
     },
     {
      "team_id": "20",
@@ -2899,8 +2899,8 @@
      "status": "Out",
      "injury": "Left Hamstring",
      "return_date": "2026-12-10",
-     "updated": "2026-12-07T17:56Z",
-     "comment": "Brown (hamstring) didn't participate in Monday's practice, Kyle Neubeck of AllPHLY.com reports."
+     "updated": "2026-12-08T17:45Z",
+     "comment": "Brown (hamstring) was a partial participant in Tuesday's practice, Ky Carlin of USA Today reports."
     },
     {
      "team_id": "20",
