@@ -7165,20 +7165,20 @@
   "date": "2026-12-09T02:30Z",
   "season": 2027,
   "season_type": 2,
-  "state": "in",
-  "completed": false,
-  "status": "STATUS_IN_PROGRESS",
+  "state": "post",
+  "completed": true,
+  "status": "STATUS_FINAL",
   "neutral": false,
   "venue": "FedExForum",
   "home": {
    "id": "29",
    "abbr": "MEM",
-   "score": 82
+   "score": 91
   },
   "away": {
    "id": "24",
    "abbr": "SA",
-   "score": 95
+   "score": 109
   }
  },
  {
@@ -7451,6 +7451,27 @@
   "away": {
    "id": "10",
    "abbr": "HOU",
+   "score": null
+  }
+ },
+ {
+  "id": "401909456",
+  "date": "2026-12-12T01:00Z",
+  "season": 2027,
+  "season_type": 2,
+  "state": "pre",
+  "completed": false,
+  "status": "STATUS_SCHEDULED",
+  "neutral": true,
+  "venue": "Hinkle Fieldhouse",
+  "home": {
+   "id": "2",
+   "abbr": "BOS",
+   "score": null
+  },
+  "away": {
+   "id": "24",
+   "abbr": "SA",
    "score": null
   }
  },
