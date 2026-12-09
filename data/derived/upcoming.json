@@ -808,26 +808,14 @@
     {
      "team_id": "4",
      "team": "Chicago Bulls",
-     "athlete_id": "2595516",
-     "name": "Norman Powell",
-     "position": "G",
-     "status": "Out",
-     "injury": "Right Hamstring Strain",
-     "return_date": "2026-12-10",
-     "updated": "2026-12-09T17:58Z",
-     "comment": "Powell (hamstring) was a full participant in Wednesday's practice, K.C. Johnson of Chicago Sports Network reports."
-    },
-    {
-     "team_id": "4",
-     "team": "Chicago Bulls",
      "athlete_id": "4871145",
      "name": "Josh Giddey",
      "position": "G",
      "status": "Day-To-Day",
      "injury": "Hamstring",
      "return_date": "2026-12-10",
-     "updated": "2026-12-09T17:54Z",
-     "comment": "Giddey (hamstring) participated in portions of Wednesday's practice, K.C. Johnson of Chicago Sports Network reports."
+     "updated": "2026-12-09T19:35Z",
+     "comment": "Giddey (hamstring) is probable for Thursday's game against Orlando."
     },
     {
      "team_id": "4",
@@ -862,7 +850,7 @@
      "fg_pct": 44.6,
      "fg3_pct": 34.1,
      "ft_pct": 76.7,
-     "injury_status": "Out"
+     "injury_status": null
     },
     {
      "athlete_id": "5095151",
@@ -1050,18 +1038,18 @@
   },
   "prediction": {
    "home_points": 117.0,
-   "away_points": 109.1,
-   "home_margin": 7.9,
-   "home_win_prob": 0.711,
-   "away_win_prob": 0.289,
+   "away_points": 110.8,
+   "home_margin": 6.2,
+   "home_win_prob": 0.669,
+   "away_win_prob": 0.331,
    "margin_range80": [
-    -10.3,
-    26.0
+    -12.0,
+    24.3
    ],
-   "total": 226.2,
+   "total": 227.9,
    "total_range80": [
-    202.5,
-    249.9
+    204.2,
+    251.5
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -1069,7 +1057,7 @@
     "team_strength": 3.7,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": 2.1
+    "injuries": 0.5
    },
    "back_to_back": {
     "home": false,
@@ -1078,12 +1066,6 @@
    "injury_impact": {
     "home": [],
     "away": [
-     {
-      "athlete_id": "2595516",
-      "name": "Norman Powell",
-      "status": "Out",
-      "impact": -1.7
-     },
      {
       "athlete_id": "4871145",
       "name": "Josh Giddey",
@@ -1105,8 +1087,8 @@
    "vs_line": {
     "spread": -8.5,
     "over_under": 221.5,
-    "home_cover_prob": 0.482,
-    "over_prob": 0.599,
+    "home_cover_prob": 0.435,
+    "over_prob": 0.634,
     "provider": "DraftKings"
    }
   }
@@ -4607,8 +4589,8 @@
      "name": "Dejounte Murray",
      "position": "G",
      "status": "Out",
-     "injury": "Not Injury Related",
-     "return_date": "2026-12-10",
+     "injury": null,
+     "return_date": null,
      "updated": "2026-12-08T21:00Z",
      "comment": "Murray (reconditioning) is trending toward making his Suns debut in Thursday's game against Oklahoma City, Duane Rankin of The Arizona Republic reports"
     },
