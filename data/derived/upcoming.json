@@ -237,6 +237,18 @@
     {
      "team_id": "18",
      "team": "New York Knicks",
+     "athlete_id": "3934719",
+     "name": "OG Anunoby",
+     "position": "F",
+     "status": "Out",
+     "injury": "Hamstring",
+     "return_date": "2026-12-12",
+     "updated": "2026-12-10T21:45Z",
+     "comment": "Anunoby (hamstring) is out for Thursday's game against Charlotte."
+    },
+    {
+     "team_id": "18",
+     "team": "New York Knicks",
      "athlete_id": "2528426",
      "name": "Jordan Clarkson",
      "position": "G",
@@ -245,18 +257,6 @@
      "return_date": "2026-12-12",
      "updated": "2026-12-09T22:10Z",
      "comment": "Clarkson (foot) has been ruled out for Thursday's game against Charlotte."
-    },
-    {
-     "team_id": "18",
-     "team": "New York Knicks",
-     "athlete_id": "3934719",
-     "name": "OG Anunoby",
-     "position": "F",
-     "status": "Day-To-Day",
-     "injury": "Right Hamstring Soreness",
-     "return_date": "2026-12-10",
-     "updated": "2026-12-09T21:52Z",
-     "comment": "Anunoby (hamstring) is doubtful for Thursday's game against the Hornets."
     },
     {
      "team_id": "18",
@@ -333,7 +333,7 @@
      "fg_pct": 40.1,
      "fg3_pct": 31.8,
      "ft_pct": 87.0,
-     "injury_status": "Day-To-Day"
+     "injury_status": "Out"
     },
     {
      "athlete_id": "3914044",
@@ -479,18 +479,18 @@
   },
   "prediction": {
    "home_points": 102.3,
-   "away_points": 106.9,
-   "home_margin": -4.6,
-   "home_win_prob": 0.374,
-   "away_win_prob": 0.626,
+   "away_points": 105.9,
+   "home_margin": -3.6,
+   "home_win_prob": 0.4,
+   "away_win_prob": 0.6,
    "margin_range80": [
-    -22.7,
-    13.6
+    -21.7,
+    14.5
    ],
-   "total": 209.2,
+   "total": 208.3,
    "total_range80": [
-    185.5,
-    232.9
+    184.6,
+    232.0
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -498,7 +498,7 @@
     "team_strength": -7.1,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": 0.5
+    "injuries": 1.5
    },
    "back_to_back": {
     "home": false,
@@ -510,8 +510,8 @@
      {
       "athlete_id": "3934719",
       "name": "OG Anunoby",
-      "status": "Day-To-Day",
-      "impact": -0.5
+      "status": "Out",
+      "impact": -1.5
      }
     ]
    },
@@ -528,8 +528,8 @@
    "vs_line": {
     "spread": 4.5,
     "over_under": 207.5,
-    "home_cover_prob": 0.499,
-    "over_prob": 0.537,
+    "home_cover_prob": 0.525,
+    "over_prob": 0.516,
     "provider": "Draft Kings"
    }
   }
@@ -544,9 +544,9 @@
   "date_kst": "2026-12-11T09:00:00+09:00",
   "odds": {
    "provider": "Draft Kings",
-   "details": "ORL -8.5",
-   "spread": -8.5,
-   "over_under": 222.5
+   "details": "ORL -9.5",
+   "spread": -9.5,
+   "over_under": 221.5
   },
   "home": {
    "id": "19",
@@ -1066,10 +1066,10 @@
     }
    },
    "vs_line": {
-    "spread": -8.5,
-    "over_under": 222.5,
-    "home_cover_prob": 0.422,
-    "over_prob": 0.623,
+    "spread": -9.5,
+    "over_under": 221.5,
+    "home_cover_prob": 0.395,
+    "over_prob": 0.644,
     "provider": "Draft Kings"
    }
   }
@@ -1086,7 +1086,7 @@
    "provider": "Draft Kings",
    "details": "IND -5.5",
    "spread": 5.5,
-   "over_under": 232.5
+   "over_under": 233.5
   },
   "home": {
    "id": "27",
@@ -1657,9 +1657,9 @@
    },
    "vs_line": {
     "spread": 5.5,
-    "over_under": 232.5,
+    "over_under": 233.5,
     "home_cover_prob": 0.544,
-    "over_prob": 0.56,
+    "over_prob": 0.539,
     "provider": "Draft Kings"
    }
   }
@@ -3973,7 +3973,7 @@
    "provider": "Draft Kings",
    "details": "DAL -1.5",
    "spread": -1.5,
-   "over_under": 225.5
+   "over_under": 226.5
   },
   "home": {
    "id": "6",
@@ -4568,9 +4568,9 @@
    },
    "vs_line": {
     "spread": -1.5,
-    "over_under": 225.5,
+    "over_under": 226.5,
     "home_cover_prob": 0.433,
-    "over_prob": 0.448,
+    "over_prob": 0.427,
     "provider": "Draft Kings"
    }
   }
@@ -4648,7 +4648,7 @@
      "status": "Day-To-Day",
      "injury": "Back",
      "return_date": "2026-12-10",
-     "updated": "2026-12-10T21:01Z",
+     "updated": "2026-12-10T22:22Z",
      "comment": "Kennard (back) is questionable for Thursday's game against the Thunder, according to Hayden Cilley of ClutchPoints.com."
     },
     {
@@ -6836,7 +6836,7 @@
    "provider": "Draft Kings",
    "details": "HOU -9.5",
    "spread": 9.5,
-   "over_under": 220.5
+   "over_under": 219.5
   },
   "home": {
    "id": "12",
@@ -7339,9 +7339,9 @@
    },
    "vs_line": {
     "spread": 9.5,
-    "over_under": 220.5,
+    "over_under": 219.5,
     "home_cover_prob": 0.555,
-    "over_prob": 0.572,
+    "over_prob": 0.594,
     "provider": "Draft Kings"
    }
   }
@@ -10336,6 +10336,18 @@
     {
      "team_id": "18",
      "team": "New York Knicks",
+     "athlete_id": "3934719",
+     "name": "OG Anunoby",
+     "position": "F",
+     "status": "Out",
+     "injury": "Hamstring",
+     "return_date": "2026-12-12",
+     "updated": "2026-12-10T21:45Z",
+     "comment": "Anunoby (hamstring) is out for Thursday's game against Charlotte."
+    },
+    {
+     "team_id": "18",
+     "team": "New York Knicks",
      "athlete_id": "2528426",
      "name": "Jordan Clarkson",
      "position": "G",
@@ -10344,18 +10356,6 @@
      "return_date": "2026-12-12",
      "updated": "2026-12-09T22:10Z",
      "comment": "Clarkson (foot) has been ruled out for Thursday's game against Charlotte."
-    },
-    {
-     "team_id": "18",
-     "team": "New York Knicks",
-     "athlete_id": "3934719",
-     "name": "OG Anunoby",
-     "position": "F",
-     "status": "Day-To-Day",
-     "injury": "Right Hamstring Soreness",
-     "return_date": "2026-12-10",
-     "updated": "2026-12-09T21:52Z",
-     "comment": "Anunoby (hamstring) is doubtful for Thursday's game against the Hornets."
     },
     {
      "team_id": "18",
@@ -10432,7 +10432,7 @@
      "fg_pct": 40.1,
      "fg3_pct": 31.8,
      "ft_pct": 87.0,
-     "injury_status": "Day-To-Day"
+     "injury_status": "Out"
     },
     {
      "athlete_id": "3914044",
@@ -10578,18 +10578,18 @@
   },
   "prediction": {
    "home_points": 111.3,
-   "away_points": 113.3,
-   "home_margin": -2.0,
-   "home_win_prob": 0.444,
-   "away_win_prob": 0.556,
+   "away_points": 112.4,
+   "home_margin": -1.1,
+   "home_win_prob": 0.47,
+   "away_win_prob": 0.53,
    "margin_range80": [
-    -20.1,
-    16.1
+    -19.2,
+    17.1
    ],
-   "total": 224.6,
+   "total": 223.7,
    "total_range80": [
-    200.9,
-    248.3
+    200.0,
+    247.4
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -10597,7 +10597,7 @@
     "team_strength": -3.1,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": -0.9
+    "injuries": 0.0
    },
    "back_to_back": {
     "home": false,
@@ -10616,8 +10616,8 @@
      {
       "athlete_id": "3934719",
       "name": "OG Anunoby",
-      "status": "Day-To-Day",
-      "impact": -0.5
+      "status": "Out",
+      "impact": -1.5
      }
     ]
    },
@@ -10700,7 +10700,7 @@
      "status": "Day-To-Day",
      "injury": "Back",
      "return_date": "2026-12-10",
-     "updated": "2026-12-10T21:01Z",
+     "updated": "2026-12-10T22:22Z",
      "comment": "Kennard (back) is questionable for Thursday's game against the Thunder, according to Hayden Cilley of ClutchPoints.com."
     },
     {
