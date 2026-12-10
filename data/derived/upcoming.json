@@ -544,8 +544,8 @@
   "date_kst": "2026-12-11T09:00:00+09:00",
   "odds": {
    "provider": "Draft Kings",
-   "details": "ORL -9.5",
-   "spread": -9.5,
+   "details": "ORL -8.5",
+   "spread": -8.5,
    "over_under": 222.5
   },
   "home": {
@@ -1066,9 +1066,9 @@
     }
    },
    "vs_line": {
-    "spread": -9.5,
+    "spread": -8.5,
     "over_under": 222.5,
-    "home_cover_prob": 0.395,
+    "home_cover_prob": 0.422,
     "over_prob": 0.623,
     "provider": "Draft Kings"
    }
@@ -1676,7 +1676,7 @@
    "provider": "Draft Kings",
    "details": "PHI -4.5",
    "spread": -4.5,
-   "over_under": 214.5
+   "over_under": 213.5
   },
   "home": {
    "id": "20",
@@ -1938,6 +1938,18 @@
     {
      "team_id": "8",
      "team": "Detroit Pistons",
+     "athlete_id": "4432166",
+     "name": "Cade Cunningham",
+     "position": "G",
+     "status": "Out",
+     "injury": "Right Knee",
+     "return_date": "2026-12-27",
+     "updated": "2026-12-10T20:24Z",
+     "comment": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN."
+    },
+    {
+     "team_id": "8",
+     "team": "Detroit Pistons",
      "athlete_id": "4433621",
      "name": "Jalen Duren",
      "position": "C",
@@ -1974,24 +1986,12 @@
     {
      "team_id": "8",
      "team": "Detroit Pistons",
-     "athlete_id": "4432166",
-     "name": "Cade Cunningham",
-     "position": "G",
-     "status": "Out",
-     "injury": "Right Knee",
-     "return_date": "2026-12-13",
-     "updated": "2026-12-09T22:08Z",
-     "comment": "Cunningham (knee) is out for Thursday's matchup against the 76ers, Hunter Patterson of The Athletic reports."
-    },
-    {
-     "team_id": "8",
-     "team": "Detroit Pistons",
      "athlete_id": "2990962",
      "name": "Taurean Prince",
      "position": "F",
      "status": "Out",
      "injury": "Right Knee Surgery",
-     "return_date": "2026-12-26",
+     "return_date": "2026-12-27",
      "updated": "2026-11-24T18:33Z",
      "comment": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports."
     }
@@ -2283,9 +2283,9 @@
    },
    "vs_line": {
     "spread": -4.5,
-    "over_under": 214.5,
+    "over_under": 213.5,
     "home_cover_prob": 0.434,
-    "over_prob": 0.476,
+    "over_prob": 0.498,
     "provider": "Draft Kings"
    }
   }
@@ -2300,8 +2300,8 @@
   "date_kst": "2026-12-11T09:30:00+09:00",
   "odds": {
    "provider": "Draft Kings",
-   "details": "BKN -1.5",
-   "spread": -1.5,
+   "details": "NO -1.5",
+   "spread": 1.5,
    "over_under": 229.5
   },
   "home": {
@@ -2833,9 +2833,9 @@
     }
    },
    "vs_line": {
-    "spread": -1.5,
+    "spread": 1.5,
     "over_under": 229.5,
-    "home_cover_prob": 0.451,
+    "home_cover_prob": 0.536,
     "over_prob": 0.584,
     "provider": "Draft Kings"
    }
@@ -2905,18 +2905,6 @@
    },
    "rest_days": 2,
    "injuries": [
-    {
-     "team_id": "14",
-     "team": "Miami Heat",
-     "athlete_id": "6475",
-     "name": "Klay Thompson",
-     "position": "G",
-     "status": "Day-To-Day",
-     "injury": "Left Ankle",
-     "return_date": "2026-12-10",
-     "updated": "2026-12-09T18:28Z",
-     "comment": "Thompson (ankle) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports."
-    },
     {
      "team_id": "14",
      "team": "Miami Heat",
@@ -3013,7 +3001,7 @@
      "fg_pct": 41.8,
      "fg3_pct": 39.8,
      "ft_pct": 88.9,
-     "injury_status": "Day-To-Day"
+     "injury_status": null
     },
     {
      "athlete_id": "4601025",
@@ -3091,6 +3079,18 @@
     {
      "team_id": "5",
      "team": "Cleveland Cavaliers",
+     "athlete_id": "5041951",
+     "name": "Meleek Thomas",
+     "position": "G",
+     "status": "Day-To-Day",
+     "injury": "Illness",
+     "return_date": "2026-12-10",
+     "updated": "2026-12-10T18:04Z",
+     "comment": "Thomas (illness) is doubtful for Thursday's game in Miami."
+    },
+    {
+     "team_id": "5",
+     "team": "Cleveland Cavaliers",
      "athlete_id": "4701233",
      "name": "Craig Porter Jr.",
      "position": "G",
@@ -3099,18 +3099,6 @@
      "return_date": "2026-12-12",
      "updated": "2026-12-09T22:09Z",
      "comment": "Porter has been ruled out for Thursday's game in Miami due to an illness."
-    },
-    {
-     "team_id": "5",
-     "team": "Cleveland Cavaliers",
-     "athlete_id": "5041951",
-     "name": "Meleek Thomas",
-     "position": "G",
-     "status": "Day-To-Day",
-     "injury": "Illness",
-     "return_date": "2026-12-10",
-     "updated": "2026-12-09T22:05Z",
-     "comment": "Thomas (illness) is questionable for Thursday's game in Miami."
     },
     {
      "team_id": "5",
@@ -3356,19 +3344,19 @@
    ]
   },
   "prediction": {
-   "home_points": 119.7,
+   "home_points": 120.1,
    "away_points": 118.8,
-   "home_margin": 0.9,
-   "home_win_prob": 0.525,
-   "away_win_prob": 0.475,
+   "home_margin": 1.3,
+   "home_win_prob": 0.537,
+   "away_win_prob": 0.463,
    "margin_range80": [
-    -17.3,
-    19.0
+    -16.8,
+    19.4
    ],
-   "total": 238.5,
+   "total": 238.9,
    "total_range80": [
-    214.8,
-    262.2
+    215.2,
+    262.6
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -3376,7 +3364,7 @@
     "team_strength": 0.5,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": -1.6
+    "injuries": -1.2
    },
    "back_to_back": {
     "home": false,
@@ -3389,12 +3377,6 @@
       "name": "Giannis Antetokounmpo",
       "status": "Day-To-Day",
       "impact": -1.4
-     },
-     {
-      "athlete_id": "6475",
-      "name": "Klay Thompson",
-      "status": "Day-To-Day",
-      "impact": -0.4
      }
     ],
     "away": [
@@ -3419,8 +3401,8 @@
    "vs_line": {
     "spread": -1.5,
     "over_under": 233.5,
-    "home_cover_prob": 0.482,
-    "over_prob": 0.606,
+    "home_cover_prob": 0.494,
+    "over_prob": 0.615,
     "provider": "Draft Kings"
    }
   }
@@ -3489,6 +3471,18 @@
    },
    "rest_days": 3,
    "injuries": [
+    {
+     "team_id": "15",
+     "team": "Milwaukee Bucks",
+     "athlete_id": "4277843",
+     "name": "Gary Trent Jr.",
+     "position": "G",
+     "status": "Out",
+     "injury": "Groin",
+     "return_date": "2026-12-12",
+     "updated": "2026-12-10T20:48Z",
+     "comment": "Trent (adductor) is out for Thursday's game against Toronto."
+    },
     {
      "team_id": "15",
      "team": "Milwaukee Bucks",
@@ -3979,7 +3973,7 @@
    "provider": "Draft Kings",
    "details": "DAL -1.5",
    "spread": -1.5,
-   "over_under": 225.5
+   "over_under": 226.5
   },
   "home": {
    "id": "6",
@@ -4574,9 +4568,9 @@
    },
    "vs_line": {
     "spread": -1.5,
-    "over_under": 225.5,
+    "over_under": 226.5,
     "home_cover_prob": 0.433,
-    "over_prob": 0.448,
+    "over_prob": 0.427,
     "provider": "Draft Kings"
    }
   }
@@ -4593,7 +4587,7 @@
    "provider": "Draft Kings",
    "details": "OKC -3.5",
    "spread": 3.5,
-   "over_under": 221.5
+   "over_under": 222.5
   },
   "home": {
    "id": "21",
@@ -4645,6 +4639,18 @@
    },
    "rest_days": 3,
    "injuries": [
+    {
+     "team_id": "21",
+     "team": "Phoenix Suns",
+     "athlete_id": "3913174",
+     "name": "Luke Kennard",
+     "position": "G",
+     "status": "Day-To-Day",
+     "injury": "Back",
+     "return_date": "2026-12-10",
+     "updated": "2026-12-10T20:48Z",
+     "comment": "Kennard (back) is questionable for Thursday's game against the Thunder, according to Hayden Cilley of ClutchPoints.com."
+    },
     {
      "team_id": "21",
      "team": "Phoenix Suns",
@@ -5111,7 +5117,14 @@
     "away": false
    },
    "injury_impact": {
-    "home": [],
+    "home": [
+     {
+      "athlete_id": "3913174",
+      "name": "Luke Kennard",
+      "status": "Day-To-Day",
+      "impact": -0.0
+     }
+    ],
     "away": []
    },
    "ratings": {
@@ -5126,9 +5139,9 @@
    },
    "vs_line": {
     "spread": 3.5,
-    "over_under": 221.5,
-    "home_cover_prob": 0.557,
-    "over_prob": 0.559,
+    "over_under": 222.5,
+    "home_cover_prob": 0.556,
+    "over_prob": 0.537,
     "provider": "Draft Kings"
    }
   }
@@ -5740,18 +5753,6 @@
     {
      "team_id": "13",
      "team": "Los Angeles Lakers",
-     "athlete_id": "5060631",
-     "name": "Adou Thiero",
-     "position": "F",
-     "status": "Day-To-Day",
-     "injury": "Illness",
-     "return_date": "2026-12-10",
-     "updated": "2026-12-10T01:28Z",
-     "comment": "Thiero (illness) is listed as questionable for Thursday's game against Utah."
-    },
-    {
-     "team_id": "13",
-     "team": "Los Angeles Lakers",
      "athlete_id": "3945274",
      "name": "Luka Doncic",
      "position": "G",
@@ -6249,9 +6250,9 @@
   "date_kst": "2026-12-11T12:00:00+09:00",
   "odds": {
    "provider": "Draft Kings",
-   "details": "MIN -9.5",
-   "spread": 9.5,
-   "over_under": 215.5
+   "details": "MIN -10.5",
+   "spread": 10.5,
+   "over_under": 216.5
   },
   "home": {
    "id": "23",
@@ -6492,23 +6493,11 @@
      "athlete_id": "5279133",
      "name": "Joan Beringer",
      "position": "F",
-     "status": "Day-To-Day",
+     "status": "Out",
      "injury": "Left Knee Soreness",
-     "return_date": "2026-12-10",
-     "updated": "2026-12-10T01:43Z",
-     "comment": "Beringer (knee) is listed as questionable for Thursday's game against the Kings."
-    },
-    {
-     "team_id": "16",
-     "team": "Minnesota Timberwolves",
-     "athlete_id": "4432847",
-     "name": "Terrence Shannon Jr.",
-     "position": "G",
-     "status": "Day-To-Day",
-     "injury": "Left Knee Bruise",
-     "return_date": "2026-12-10",
-     "updated": "2026-12-10T01:39Z",
-     "comment": "Shannon (knee) is listed as questionable for Thursday's game against the Kings."
+     "return_date": "2026-12-12",
+     "updated": "2026-12-10T19:51Z",
+     "comment": "Beringer (knee) is listed as out for Thursday's game against the Kings."
     },
     {
      "team_id": "16",
@@ -6769,11 +6758,11 @@
    "home_points": 104.0,
    "away_points": 116.7,
    "home_margin": -12.7,
-   "home_win_prob": 0.186,
-   "away_win_prob": 0.814,
+   "home_win_prob": 0.185,
+   "away_win_prob": 0.815,
    "margin_range80": [
     -30.8,
-    5.5
+    5.4
    ],
    "total": 220.7,
    "total_range80": [
@@ -6809,16 +6798,10 @@
       "impact": -1.4
      },
      {
-      "athlete_id": "4432847",
-      "name": "Terrence Shannon Jr.",
-      "status": "Day-To-Day",
-      "impact": -0.4
-     },
-     {
       "athlete_id": "5279133",
       "name": "Joan Beringer",
-      "status": "Day-To-Day",
-      "impact": -0.2
+      "status": "Out",
+      "impact": -0.5
      }
     ]
    },
@@ -6833,10 +6816,10 @@
     }
    },
    "vs_line": {
-    "spread": 9.5,
-    "over_under": 215.5,
-    "home_cover_prob": 0.412,
-    "over_prob": 0.61,
+    "spread": 10.5,
+    "over_under": 216.5,
+    "home_cover_prob": 0.438,
+    "over_prob": 0.59,
     "provider": "Draft Kings"
    }
   }
@@ -7976,11 +7959,11 @@
      "athlete_id": "4065733",
      "name": "Ty Jerome",
      "position": "G",
-     "status": "Day-To-Day",
+     "status": "Out",
      "injury": "Right Hamstring Strain",
-     "return_date": "2026-12-12",
-     "updated": "2026-12-09T05:33Z",
-     "comment": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs."
+     "return_date": "2027-01-03",
+     "updated": "2026-12-10T19:22Z",
+     "comment": "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports."
     },
     {
      "team_id": "29",
@@ -8051,7 +8034,7 @@
      "fg_pct": 45.5,
      "fg3_pct": 33.1,
      "ft_pct": 90.7,
-     "injury_status": "Day-To-Day"
+     "injury_status": "Out"
     },
     {
      "athlete_id": "5041935",
@@ -8189,6 +8172,18 @@
    },
    "rest_days": 1,
    "injuries": [
+    {
+     "team_id": "15",
+     "team": "Milwaukee Bucks",
+     "athlete_id": "4277843",
+     "name": "Gary Trent Jr.",
+     "position": "G",
+     "status": "Out",
+     "injury": "Groin",
+     "return_date": "2026-12-12",
+     "updated": "2026-12-10T20:48Z",
+     "comment": "Trent (adductor) is out for Thursday's game against Toronto."
+    },
     {
      "team_id": "15",
      "team": "Milwaukee Bucks",
@@ -8373,19 +8368,19 @@
    ]
   },
   "prediction": {
-   "home_points": 118.3,
+   "home_points": 117.3,
    "away_points": 109.4,
-   "home_margin": 9.0,
-   "home_win_prob": 0.737,
-   "away_win_prob": 0.263,
+   "home_margin": 7.9,
+   "home_win_prob": 0.713,
+   "away_win_prob": 0.287,
    "margin_range80": [
-    -9.1,
-    27.1
+    -10.2,
+    26.1
    ],
-   "total": 227.7,
+   "total": 226.7,
    "total_range80": [
-    204.0,
-    251.4
+    203.0,
+    250.3
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -8393,7 +8388,7 @@
     "team_strength": 9.6,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": -2.6
+    "injuries": -3.6
    },
    "back_to_back": {
     "home": false,
@@ -8410,8 +8405,8 @@
      {
       "athlete_id": "4065733",
       "name": "Ty Jerome",
-      "status": "Day-To-Day",
-      "impact": -0.6
+      "status": "Out",
+      "impact": -1.6
      },
      {
       "athlete_id": "2991070",
@@ -9624,6 +9619,18 @@
     {
      "team_id": "5",
      "team": "Cleveland Cavaliers",
+     "athlete_id": "5041951",
+     "name": "Meleek Thomas",
+     "position": "G",
+     "status": "Day-To-Day",
+     "injury": "Illness",
+     "return_date": "2026-12-10",
+     "updated": "2026-12-10T18:04Z",
+     "comment": "Thomas (illness) is doubtful for Thursday's game in Miami."
+    },
+    {
+     "team_id": "5",
+     "team": "Cleveland Cavaliers",
      "athlete_id": "4701233",
      "name": "Craig Porter Jr.",
      "position": "G",
@@ -9632,18 +9639,6 @@
      "return_date": "2026-12-12",
      "updated": "2026-12-09T22:09Z",
      "comment": "Porter has been ruled out for Thursday's game in Miami due to an illness."
-    },
-    {
-     "team_id": "5",
-     "team": "Cleveland Cavaliers",
-     "athlete_id": "5041951",
-     "name": "Meleek Thomas",
-     "position": "G",
-     "status": "Day-To-Day",
-     "injury": "Illness",
-     "return_date": "2026-12-10",
-     "updated": "2026-12-09T22:05Z",
-     "comment": "Thomas (illness) is questionable for Thursday's game in Miami."
     },
     {
      "team_id": "5",
@@ -10170,18 +10165,6 @@
     {
      "team_id": "14",
      "team": "Miami Heat",
-     "athlete_id": "6475",
-     "name": "Klay Thompson",
-     "position": "G",
-     "status": "Day-To-Day",
-     "injury": "Left Ankle",
-     "return_date": "2026-12-10",
-     "updated": "2026-12-09T18:28Z",
-     "comment": "Thompson (ankle) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports."
-    },
-    {
-     "team_id": "14",
-     "team": "Miami Heat",
      "athlete_id": "3032977",
      "name": "Giannis Antetokounmpo",
      "position": "F",
@@ -10275,7 +10258,7 @@
      "fg_pct": 41.8,
      "fg3_pct": 39.8,
      "ft_pct": 88.9,
-     "injury_status": "Day-To-Day"
+     "injury_status": null
     },
     {
      "athlete_id": "4601025",
@@ -10594,19 +10577,19 @@
    ]
   },
   "prediction": {
-   "home_points": 110.9,
+   "home_points": 111.3,
    "away_points": 113.3,
-   "home_margin": -2.4,
-   "home_win_prob": 0.432,
-   "away_win_prob": 0.568,
+   "home_margin": -2.0,
+   "home_win_prob": 0.444,
+   "away_win_prob": 0.556,
    "margin_range80": [
-    -20.6,
-    15.7
+    -20.1,
+    16.1
    ],
-   "total": 224.2,
+   "total": 224.6,
    "total_range80": [
-    200.5,
-    247.9
+    200.9,
+    248.3
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -10614,7 +10597,7 @@
     "team_strength": -3.1,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": -1.4
+    "injuries": -0.9
    },
    "back_to_back": {
     "home": false,
@@ -10627,12 +10610,6 @@
       "name": "Giannis Antetokounmpo",
       "status": "Day-To-Day",
       "impact": -1.4
-     },
-     {
-      "athlete_id": "6475",
-      "name": "Klay Thompson",
-      "status": "Day-To-Day",
-      "impact": -0.4
      }
     ],
     "away": [
@@ -10714,6 +10691,18 @@
    },
    "rest_days": 1,
    "injuries": [
+    {
+     "team_id": "21",
+     "team": "Phoenix Suns",
+     "athlete_id": "3913174",
+     "name": "Luke Kennard",
+     "position": "G",
+     "status": "Day-To-Day",
+     "injury": "Back",
+     "return_date": "2026-12-10",
+     "updated": "2026-12-10T20:48Z",
+     "comment": "Kennard (back) is questionable for Thursday's game against the Thunder, according to Hayden Cilley of ClutchPoints.com."
+    },
     {
      "team_id": "21",
      "team": "Phoenix Suns",
@@ -10891,23 +10880,11 @@
      "athlete_id": "5279133",
      "name": "Joan Beringer",
      "position": "F",
-     "status": "Day-To-Day",
+     "status": "Out",
      "injury": "Left Knee Soreness",
-     "return_date": "2026-12-10",
-     "updated": "2026-12-10T01:43Z",
-     "comment": "Beringer (knee) is listed as questionable for Thursday's game against the Kings."
-    },
-    {
-     "team_id": "16",
-     "team": "Minnesota Timberwolves",
-     "athlete_id": "4432847",
-     "name": "Terrence Shannon Jr.",
-     "position": "G",
-     "status": "Day-To-Day",
-     "injury": "Left Knee Bruise",
-     "return_date": "2026-12-10",
-     "updated": "2026-12-10T01:39Z",
-     "comment": "Shannon (knee) is listed as questionable for Thursday's game against the Kings."
+     "return_date": "2026-12-12",
+     "updated": "2026-12-10T19:51Z",
+     "comment": "Beringer (knee) is listed as out for Thursday's game against the Kings."
     },
     {
      "team_id": "16",
@@ -11168,11 +11145,11 @@
    "home_points": 108.3,
    "away_points": 111.3,
    "home_margin": -3.0,
-   "home_win_prob": 0.416,
-   "away_win_prob": 0.584,
+   "home_win_prob": 0.415,
+   "away_win_prob": 0.585,
    "margin_range80": [
-    -21.1,
-    15.2
+    -21.2,
+    15.1
    ],
    "total": 219.6,
    "total_range80": [
@@ -11192,7 +11169,14 @@
     "away": false
    },
    "injury_impact": {
-    "home": [],
+    "home": [
+     {
+      "athlete_id": "3913174",
+      "name": "Luke Kennard",
+      "status": "Day-To-Day",
+      "impact": -0.0
+     }
+    ],
     "away": [
      {
       "athlete_id": "4432816",
@@ -11201,16 +11185,10 @@
       "impact": -1.4
      },
      {
-      "athlete_id": "4432847",
-      "name": "Terrence Shannon Jr.",
-      "status": "Day-To-Day",
-      "impact": -0.4
-     },
-     {
       "athlete_id": "5279133",
       "name": "Joan Beringer",
-      "status": "Day-To-Day",
-      "impact": -0.2
+      "status": "Out",
+      "impact": -0.5
      }
     ]
    },
