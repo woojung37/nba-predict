@@ -627,18 +627,6 @@
     {
      "team_id": "29",
      "team": "Memphis Grizzlies",
-     "athlete_id": "2991070",
-     "name": "Jerami Grant",
-     "position": "F",
-     "status": "Out",
-     "injury": "Left Calf Strain",
-     "return_date": "2026-12-12",
-     "updated": "2026-12-09T01:36Z",
-     "comment": "Grant (calf) has been ruled out for Tuesday's game against the Spurs."
-    },
-    {
-     "team_id": "29",
-     "team": "Memphis Grizzlies",
      "athlete_id": "5041935",
      "name": "Cameron Boozer",
      "position": "F",
@@ -1039,19 +1027,19 @@
    ]
   },
   "prediction": {
-   "home_points": 117.9,
+   "home_points": 118.5,
    "away_points": 109.0,
-   "home_margin": 9.0,
-   "home_win_prob": 0.737,
-   "away_win_prob": 0.263,
+   "home_margin": 9.5,
+   "home_win_prob": 0.749,
+   "away_win_prob": 0.251,
    "margin_range80": [
-    -9.2,
-    27.1
+    -8.6,
+    27.6
    ],
-   "total": 226.9,
+   "total": 227.4,
    "total_range80": [
-    203.2,
-    250.6
+    203.7,
+    251.1
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -1059,7 +1047,7 @@
     "team_strength": 9.7,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": -2.8
+    "injuries": -2.2
    },
    "back_to_back": {
     "home": false,
@@ -1078,12 +1066,6 @@
       "name": "Ty Jerome",
       "status": "Out",
       "impact": -1.6
-     },
-     {
-      "athlete_id": "2991070",
-      "name": "Jerami Grant",
-      "status": "Out",
-      "impact": -0.5
      }
     ],
     "away": [
@@ -1114,8 +1096,8 @@
    "vs_line": {
     "spread": -8.5,
     "over_under": 226.5,
-    "home_cover_prob": 0.513,
-    "over_prob": 0.509,
+    "home_cover_prob": 0.528,
+    "over_prob": 0.52,
     "provider": "Draft Kings"
    }
   }
@@ -1132,7 +1114,7 @@
    "provider": "Draft Kings",
    "details": "WSH -1.5",
    "spread": -1.5,
-   "over_under": 216.5
+   "over_under": 217.5
   },
   "home": {
    "id": "27",
@@ -1653,9 +1635,9 @@
    },
    "vs_line": {
     "spread": -1.5,
-    "over_under": 216.5,
+    "over_under": 217.5,
     "home_cover_prob": 0.474,
-    "over_prob": 0.652,
+    "over_prob": 0.632,
     "provider": "Draft Kings"
    }
   }
@@ -1672,7 +1654,7 @@
    "provider": "Draft Kings",
    "details": "PHI -3.5",
    "spread": -3.5,
-   "over_under": 216.5
+   "over_under": 215.5
   },
   "home": {
    "id": "20",
@@ -1919,6 +1901,18 @@
    },
    "rest_days": 1,
    "injuries": [
+    {
+     "team_id": "19",
+     "team": "Orlando Magic",
+     "athlete_id": "4593034",
+     "name": "Alex Morales",
+     "position": "G",
+     "status": "Day-To-Day",
+     "injury": "Left Thumb Sprain",
+     "return_date": "2026-12-12",
+     "updated": "2026-12-11T22:36Z",
+     "comment": "Morales is questionable for Saturday's game against the 76ers due to a sprained left thumb."
+    },
     {
      "team_id": "19",
      "team": "Orlando Magic",
@@ -2230,9 +2224,9 @@
    },
    "vs_line": {
     "spread": -3.5,
-    "over_under": 216.5,
+    "over_under": 215.5,
     "home_cover_prob": 0.454,
-    "over_prob": 0.501,
+    "over_prob": 0.522,
     "provider": "Draft Kings"
    }
   }
@@ -2245,6 +2239,12 @@
   "neutral": false,
   "venue": "Rocket Arena",
   "date_kst": "2026-12-13T10:00:00+09:00",
+  "odds": {
+   "provider": "Draft Kings",
+   "details": "CLE -3.5",
+   "spread": -3.5,
+   "over_under": 234.5
+  },
   "home": {
    "id": "5",
    "abbr": "CLE",
@@ -2811,6 +2811,13 @@
      "offense": -0.5,
      "defense": 0.0
     }
+   },
+   "vs_line": {
+    "spread": -3.5,
+    "over_under": 234.5,
+    "home_cover_prob": 0.401,
+    "over_prob": 0.408,
+    "provider": "Draft Kings"
    }
   }
  },
@@ -3429,7 +3436,7 @@
      "status": "Day-To-Day",
      "injury": "Back",
      "return_date": "2026-12-12",
-     "updated": "2026-12-11T22:12Z",
+     "updated": "2026-12-11T23:04Z",
      "comment": "Kennard (back) is out for Thursday's game against the Thunder, Hayden Cilley of ClutchPoints.com reports."
     },
     {
