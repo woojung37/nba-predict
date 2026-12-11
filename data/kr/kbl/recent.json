@@ -1,5 +1,48 @@
 [
  {
+  "id": "512129",
+  "date": "2026-12-11T10:00:00+00:00",
+  "home": {
+   "id": 1108,
+   "name": "Seoul Knights",
+   "ko": "SK"
+  },
+  "away": {
+   "id": 1105,
+   "name": "KCC Egis",
+   "ko": "KCC"
+  },
+  "home_score": 87,
+  "away_score": 81,
+  "sets": null,
+  "pre_game_prediction": {
+   "home_points": 80.6,
+   "away_points": 80.7,
+   "home_margin": -0.0,
+   "home_win_prob": 0.499,
+   "total": 161.3,
+   "margin_range80": [
+    -16.9,
+    16.8
+   ],
+   "total_range80": [
+    140.8,
+    181.8
+   ],
+   "sigma": 13.15,
+   "total_sigma": 15.99,
+   "factors": {
+    "team_strength": -1.0,
+    "home_court": 1.0,
+    "rest": -0.0
+   },
+   "back_to_back": {
+    "home": false,
+    "away": false
+   }
+  }
+ },
+ {
   "id": "512128",
   "date": "2026-12-10T10:00:00+00:00",
   "home": {
@@ -1237,49 +1280,6 @@
    "total_sigma": 15.99,
    "factors": {
     "team_strength": 0.5,
-    "home_court": 1.0,
-    "rest": -0.0
-   },
-   "back_to_back": {
-    "home": false,
-    "away": false
-   }
-  }
- },
- {
-  "id": "512099",
-  "date": "2026-11-09T10:00:00+00:00",
-  "home": {
-   "id": 1109,
-   "name": "Seoul Thunders",
-   "ko": "삼성"
-  },
-  "away": {
-   "id": 3173,
-   "name": "Suwon KT",
-   "ko": "KT"
-  },
-  "home_score": 85,
-  "away_score": 78,
-  "sets": null,
-  "pre_game_prediction": {
-   "home_points": 76.1,
-   "away_points": 77.3,
-   "home_margin": -1.2,
-   "home_win_prob": 0.462,
-   "total": 153.4,
-   "margin_range80": [
-    -18.1,
-    15.6
-   ],
-   "total_range80": [
-    132.9,
-    173.9
-   ],
-   "sigma": 13.15,
-   "total_sigma": 15.99,
-   "factors": {
-    "team_strength": -2.2,
     "home_court": 1.0,
     "rest": -0.0
    },
