@@ -1561,7 +1561,7 @@
   "date": "2026-12-12T05:00:00+00:00",
   "home": "정관장",
   "away": "소노",
-  "predicted_at": "2026-12-11T23:15:57+00:00",
+  "predicted_at": "2026-12-12T03:03:00+00:00",
   "prediction": {
    "home_points": 84.1,
    "away_points": 79.4,
@@ -1593,7 +1593,7 @@
   "date": "2026-12-12T05:00:00+00:00",
   "home": "LG",
   "away": "현대모비스",
-  "predicted_at": "2026-12-11T23:15:57+00:00",
+  "predicted_at": "2026-12-12T03:03:00+00:00",
   "prediction": {
    "home_points": 81.6,
    "away_points": 76.5,
@@ -1625,7 +1625,7 @@
   "date": "2026-12-12T07:30:00+00:00",
   "home": "삼성",
   "away": "DB",
-  "predicted_at": "2026-12-11T23:15:57+00:00",
+  "predicted_at": "2026-12-12T03:03:00+00:00",
   "prediction": {
    "home_points": 80.6,
    "away_points": 80.0,
@@ -1644,6 +1644,102 @@
    "total_sigma": 15.99,
    "factors": {
     "team_strength": -0.5,
+    "home_court": 1.0,
+    "rest": -0.0
+   },
+   "back_to_back": {
+    "home": false,
+    "away": false
+   }
+  }
+ },
+ "512133": {
+  "date": "2026-12-13T05:00:00+00:00",
+  "home": "현대모비스",
+  "away": "KT",
+  "predicted_at": "2026-12-12T03:03:00+00:00",
+  "prediction": {
+   "home_points": 79.5,
+   "away_points": 81.7,
+   "home_margin": -2.2,
+   "home_win_prob": 0.433,
+   "total": 161.1,
+   "margin_range80": [
+    -19.1,
+    14.6
+   ],
+   "total_range80": [
+    140.7,
+    181.6
+   ],
+   "sigma": 13.15,
+   "total_sigma": 15.99,
+   "factors": {
+    "team_strength": -3.2,
+    "home_court": 1.0,
+    "rest": -0.0
+   },
+   "back_to_back": {
+    "home": false,
+    "away": false
+   }
+  }
+ },
+ "512134": {
+  "date": "2026-12-13T05:00:00+00:00",
+  "home": "SK",
+  "away": "정관장",
+  "predicted_at": "2026-12-12T03:03:00+00:00",
+  "prediction": {
+   "home_points": 77.0,
+   "away_points": 79.6,
+   "home_margin": -2.7,
+   "home_win_prob": 0.42,
+   "total": 156.6,
+   "margin_range80": [
+    -19.5,
+    14.2
+   ],
+   "total_range80": [
+    136.1,
+    177.1
+   ],
+   "sigma": 13.15,
+   "total_sigma": 15.99,
+   "factors": {
+    "team_strength": -3.7,
+    "home_court": 1.0,
+    "rest": -0.0
+   },
+   "back_to_back": {
+    "home": false,
+    "away": false
+   }
+  }
+ },
+ "512135": {
+  "date": "2026-12-13T07:30:00+00:00",
+  "home": "KCC",
+  "away": "가스공사",
+  "predicted_at": "2026-12-12T03:03:00+00:00",
+  "prediction": {
+   "home_points": 81.6,
+   "away_points": 82.1,
+   "home_margin": -0.5,
+   "home_win_prob": 0.486,
+   "total": 163.7,
+   "margin_range80": [
+    -17.3,
+    16.4
+   ],
+   "total_range80": [
+    143.2,
+    184.2
+   ],
+   "sigma": 13.15,
+   "total_sigma": 15.99,
+   "factors": {
+    "team_strength": -1.5,
     "home_court": 1.0,
     "rest": -0.0
    },

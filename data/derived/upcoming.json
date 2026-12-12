@@ -3,16 +3,10 @@
   "id": "401909456",
   "date": "2026-12-12T01:00Z",
   "season_type": 2,
-  "state": "pre",
+  "state": "in",
   "neutral": true,
   "venue": "Hinkle Fieldhouse",
   "date_kst": "2026-12-12T10:00:00+09:00",
-  "odds": {
-   "provider": "Draft Kings",
-   "details": "SA -2.5",
-   "spread": 2.5,
-   "over_under": 213.5
-  },
   "home": {
    "id": "2",
    "abbr": "BOS",
@@ -224,26 +218,14 @@
     {
      "team_id": "24",
      "team": "San Antonio Spurs",
-     "athlete_id": "5037871",
-     "name": "Dylan Harper",
+     "athlete_id": "4066259",
+     "name": "De'Aaron Fox",
      "position": "G",
-     "status": "Day-To-Day",
-     "injury": "Right Ankle",
-     "return_date": "2026-12-11",
-     "updated": "2026-12-11T19:09Z",
-     "comment": "ESPN's Shams Charania reports Friday that Harper (ankle) is expected to play in the NBA Cup Final against the Celtics."
-    },
-    {
-     "team_id": "24",
-     "team": "San Antonio Spurs",
-     "athlete_id": "5104157",
-     "name": "Victor Wembanyama",
-     "position": "F",
-     "status": "Day-To-Day",
-     "injury": "Left Knee",
-     "return_date": "2026-12-11",
-     "updated": "2026-12-11T19:05Z",
-     "comment": "ESPN's Shams Charania reports Friday that Wembanyama (knee) is expected to play in the NBA Cup Final versus Boston."
+     "status": "Out",
+     "injury": "Right Hamstring",
+     "return_date": "2026-12-13",
+     "updated": "2026-12-12T02:49Z",
+     "comment": "Fox totaled 13 points (4-8 FG, 2-2 3Pt, 3-4 FT), four rebounds and seven assists across 32 minutes during Tuesday's 109-91 win over the Grizzlies."
     },
     {
      "team_id": "24",
@@ -314,7 +296,7 @@
      "fg_pct": 53.7,
      "fg3_pct": 33.8,
      "ft_pct": 78.1,
-     "injury_status": "Day-To-Day"
+     "injury_status": null
     },
     {
      "athlete_id": "5037871",
@@ -335,7 +317,7 @@
      "fg_pct": 53.2,
      "fg3_pct": 31.4,
      "ft_pct": 86.2,
-     "injury_status": "Day-To-Day"
+     "injury_status": null
     },
     {
      "athlete_id": "4845367",
@@ -377,7 +359,7 @@
      "fg_pct": 46.8,
      "fg3_pct": 26.4,
      "ft_pct": 83.0,
-     "injury_status": null
+     "injury_status": "Out"
     },
     {
      "athlete_id": "4395630",
@@ -473,79 +455,16 @@
     }
    ]
   },
-  "prediction": {
+  "pre_game_prediction": {
    "home_points": 107.5,
    "away_points": 105.5,
    "home_margin": 2.0,
    "home_win_prob": 0.556,
-   "away_win_prob": 0.444,
    "margin_range80": [
     -16.2,
     20.1
    ],
-   "total": 213.0,
-   "total_range80": [
-    189.3,
-    236.7
-   ],
-   "sigma": 14.15,
-   "total_sigma": 18.49,
-   "factors": {
-    "team_strength": -1.1,
-    "home_court": 0.0,
-    "rest": -0.0,
-    "injuries": 3.1
-   },
-   "back_to_back": {
-    "home": false,
-    "away": false
-   },
-   "injury_impact": {
-    "home": [],
-    "away": [
-     {
-      "athlete_id": "5104157",
-      "name": "Victor Wembanyama",
-      "status": "Day-To-Day",
-      "impact": -1.7
-     },
-     {
-      "athlete_id": "5037871",
-      "name": "Dylan Harper",
-      "status": "Day-To-Day",
-      "impact": -0.8
-     },
-     {
-      "athlete_id": "4395723",
-      "name": "Keldon Johnson",
-      "status": "Out",
-      "impact": -0.5
-     },
-     {
-      "athlete_id": "3064560",
-      "name": "Luke Kornet",
-      "status": "Out",
-      "impact": -0.1
-     }
-    ]
-   },
-   "ratings": {
-    "home": {
-     "offense": -1.5,
-     "defense": -8.2
-    },
-    "away": {
-     "offense": 3.2,
-     "defense": -4.6
-    }
-   },
-   "vs_line": {
-    "spread": 2.5,
-    "over_under": 213.5,
-    "home_cover_prob": 0.624,
-    "over_prob": 0.49,
-    "provider": "Draft Kings"
-   }
+   "total": 213.0
   }
  },
  {
@@ -557,10 +476,10 @@
   "venue": "FedExForum",
   "date_kst": "2026-12-13T07:00:00+09:00",
   "odds": {
-   "provider": "Draft Kings",
-   "details": "MEM -8.5",
-   "spread": -8.5,
-   "over_under": 226.5
+   "provider": "DraftKings",
+   "details": "MEM -9.5",
+   "spread": -9.5,
+   "over_under": 225.5
   },
   "home": {
    "id": "29",
@@ -1094,11 +1013,11 @@
     }
    },
    "vs_line": {
-    "spread": -8.5,
-    "over_under": 226.5,
-    "home_cover_prob": 0.528,
-    "over_prob": 0.52,
-    "provider": "Draft Kings"
+    "spread": -9.5,
+    "over_under": 225.5,
+    "home_cover_prob": 0.5,
+    "over_prob": 0.541,
+    "provider": "DraftKings"
    }
   }
  },
@@ -1111,9 +1030,9 @@
   "venue": "Capital One Arena",
   "date_kst": "2026-12-13T09:00:00+09:00",
   "odds": {
-   "provider": "Draft Kings",
-   "details": "WSH -1.5",
-   "spread": -1.5,
+   "provider": "DraftKings",
+   "details": "CHA -1.5",
+   "spread": 1.5,
    "over_under": 217.5
   },
   "home": {
@@ -1634,11 +1553,11 @@
     }
    },
    "vs_line": {
-    "spread": -1.5,
+    "spread": 1.5,
     "over_under": 217.5,
-    "home_cover_prob": 0.474,
+    "home_cover_prob": 0.559,
     "over_prob": 0.632,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    }
   }
  },
@@ -1651,7 +1570,7 @@
   "venue": "Xfinity Mobile Arena",
   "date_kst": "2026-12-13T09:30:00+09:00",
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "PHI -3.5",
    "spread": -3.5,
    "over_under": 215.5
@@ -2227,7 +2146,7 @@
     "over_under": 215.5,
     "home_cover_prob": 0.454,
     "over_prob": 0.522,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    }
   }
  },
@@ -2240,7 +2159,7 @@
   "venue": "Rocket Arena",
   "date_kst": "2026-12-13T10:00:00+09:00",
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "CLE -3.5",
    "spread": -3.5,
    "over_under": 234.5
@@ -2817,7 +2736,7 @@
     "over_under": 234.5,
     "home_cover_prob": 0.401,
     "over_prob": 0.408,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    }
   }
  },
@@ -2830,10 +2749,10 @@
   "venue": "Kaseya Center",
   "date_kst": "2026-12-13T10:30:00+09:00",
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "MIA -2.5",
    "spread": -2.5,
-   "over_under": 225.5
+   "over_under": 224.5
   },
   "home": {
    "id": "14",
@@ -3356,10 +3275,10 @@
    },
    "vs_line": {
     "spread": -2.5,
-    "over_under": 225.5,
+    "over_under": 224.5,
     "home_cover_prob": 0.456,
-    "over_prob": 0.511,
-    "provider": "Draft Kings"
+    "over_prob": 0.532,
+    "provider": "DraftKings"
    }
   }
  },
@@ -3372,10 +3291,10 @@
   "venue": "Mortgage Matchup Center",
   "date_kst": "2026-12-13T11:00:00+09:00",
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "MIN -2.5",
    "spread": 2.5,
-   "over_under": 220.5
+   "over_under": 219.5
   },
   "home": {
    "id": "21",
@@ -3436,8 +3355,8 @@
      "status": "Day-To-Day",
      "injury": "Back",
      "return_date": "2026-12-12",
-     "updated": "2026-12-11T23:04Z",
-     "comment": "Kennard (back) is out for Thursday's game against the Thunder, Hayden Cilley of ClutchPoints.com reports."
+     "updated": "2026-12-12T02:49Z",
+     "comment": "Kennard (back) is listed as doubtful for Saturday's game against Minnesota."
     },
     {
      "team_id": "21",
@@ -3619,8 +3538,8 @@
      "status": "Day-To-Day",
      "injury": "Left Knee Soreness",
      "return_date": "2026-12-12",
-     "updated": "2026-12-11T05:53Z",
-     "comment": "Beringer (knee) is listed as out for Thursday's game against the Kings."
+     "updated": "2026-12-12T00:11Z",
+     "comment": "Beringer (knee) is listed as questionable for Saturday's game against the Suns."
     },
     {
      "team_id": "16",
@@ -3631,8 +3550,8 @@
      "status": "Out",
      "injury": "Right Hamstring Strain",
      "return_date": "2026-12-12",
-     "updated": "2026-12-10T01:23Z",
-     "comment": "Clark (hamstring) is out for Thursday's game in Sacramento."
+     "updated": "2026-12-11T23:45Z",
+     "comment": "Clark (hamstring) is listed as questionable for Saturday's game against the Suns, Dane Moore of 'The Dane Moore NBA Podcast' reports."
     },
     {
      "team_id": "16",
@@ -3642,9 +3561,9 @@
      "position": "G",
      "status": "Out",
      "injury": "Left Ankle Sprain",
-     "return_date": "2026-12-12",
-     "updated": "2026-12-10T01:21Z",
-     "comment": "Ball (ankle) will remain on the inactive list for Thursday's game in Sacramento."
+     "return_date": "2026-12-14",
+     "updated": "2026-12-11T23:40Z",
+     "comment": "Ball (ankle) has been cleared for full-contact, 5-on-5 work, but he will remain sidelined for Saturday's game in Phoenix, Dane Moore of 'The Dane Moore NBA Podcast' reports."
     },
     {
      "team_id": "16",
@@ -3940,10 +3859,10 @@
    },
    "vs_line": {
     "spread": 2.5,
-    "over_under": 220.5,
+    "over_under": 219.5,
     "home_cover_prob": 0.474,
-    "over_prob": 0.491,
-    "provider": "Draft Kings"
+    "over_prob": 0.512,
+    "provider": "DraftKings"
    }
   }
  },
@@ -3956,10 +3875,10 @@
   "venue": "Delta Center",
   "date_kst": "2026-12-13T11:30:00+09:00",
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "DEN -6.5",
    "spread": 6.5,
-   "over_under": 231.5
+   "over_under": 232.5
   },
   "home": {
    "id": "26",
@@ -4020,8 +3939,20 @@
      "status": "Out",
      "injury": "Left Calf Strain",
      "return_date": "2026-12-12",
-     "updated": "2026-12-10T01:34Z",
-     "comment": "Mykhailiuk (calf) has been ruled out for Thursday's game against the Lakers."
+     "updated": "2026-12-12T00:14Z",
+     "comment": "Mykhailiuk (calf) is listed as questionable for Saturday's game against the Nuggets."
+    },
+    {
+     "team_id": "26",
+     "team": "Utah Jazz",
+     "athlete_id": "3102530",
+     "name": "Jusuf Nurkic",
+     "position": "C",
+     "status": "Day-To-Day",
+     "injury": "Illness",
+     "return_date": "2026-12-12",
+     "updated": "2026-12-12T00:10Z",
+     "comment": "Nurkic is questionable for Saturday's game against the Nuggets due to an illness."
     },
     {
      "team_id": "26",
@@ -4426,19 +4357,19 @@
    ]
   },
   "prediction": {
-   "home_points": 118.9,
+   "home_points": 118.4,
    "away_points": 116.9,
-   "home_margin": 2.0,
-   "home_win_prob": 0.556,
-   "away_win_prob": 0.444,
+   "home_margin": 1.5,
+   "home_win_prob": 0.543,
+   "away_win_prob": 0.457,
    "margin_range80": [
-    -16.1,
-    20.1
+    -16.6,
+    19.7
    ],
-   "total": 235.8,
+   "total": 235.3,
    "total_range80": [
-    212.1,
-    259.5
+    211.6,
+    259.0
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -4446,7 +4377,7 @@
     "team_strength": 0.1,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": -0.1
+    "injuries": -0.5
    },
    "back_to_back": {
     "home": false,
@@ -4454,6 +4385,12 @@
    },
    "injury_impact": {
     "home": [
+     {
+      "athlete_id": "3102530",
+      "name": "Jusuf Nurkic",
+      "status": "Day-To-Day",
+      "impact": -0.5
+     },
      {
       "athlete_id": "3133602",
       "name": "Svi Mykhailiuk",
@@ -4475,10 +4412,10 @@
    },
    "vs_line": {
     "spread": 6.5,
-    "over_under": 231.5,
-    "home_cover_prob": 0.726,
-    "over_prob": 0.591,
-    "provider": "Draft Kings"
+    "over_under": 232.5,
+    "home_cover_prob": 0.715,
+    "over_prob": 0.56,
+    "provider": "DraftKings"
    }
   }
  },
@@ -4491,7 +4428,7 @@
   "venue": "Moda Center",
   "date_kst": "2026-12-13T12:00:00+09:00",
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "POR -1.5",
    "spread": -1.5,
    "over_under": 225.5
@@ -4552,11 +4489,11 @@
      "athlete_id": "3995",
      "name": "Jrue Holiday",
      "position": "G",
-     "status": "Day-To-Day",
-     "injury": "Left Shoulder Soreness",
-     "return_date": "2026-12-12",
-     "updated": "2026-12-11T04:17Z",
-     "comment": "Holiday (shoulder) is out for Thursday's game in Dallas."
+     "status": "Out",
+     "injury": "Left Shoulder Strain",
+     "return_date": "2026-12-15",
+     "updated": "2026-12-12T01:18Z",
+     "comment": "Holiday (shoulder) won't play in Saturday's game against the Hawks."
     },
     {
      "team_id": "22",
@@ -4567,8 +4504,8 @@
      "status": "Out",
      "injury": "Right Calf Soreness",
      "return_date": "2026-12-12",
-     "updated": "2026-12-09T22:58Z",
-     "comment": "Lillard (calf) is out for Thursday's game against Dallas."
+     "updated": "2026-12-12T01:16Z",
+     "comment": "Lillard (calf) is doubtful for Saturday's game against the Hawks."
     },
     {
      "team_id": "22",
@@ -4678,7 +4615,7 @@
      "fg_pct": 44.3,
      "fg3_pct": 40.3,
      "ft_pct": 88.0,
-     "injury_status": "Day-To-Day"
+     "injury_status": "Out"
     },
     {
      "athlete_id": "4431736",
@@ -4985,19 +4922,19 @@
    ]
   },
   "prediction": {
-   "home_points": 111.7,
+   "home_points": 110.9,
    "away_points": 109.6,
-   "home_margin": 2.1,
-   "home_win_prob": 0.559,
-   "away_win_prob": 0.441,
+   "home_margin": 1.3,
+   "home_win_prob": 0.538,
+   "away_win_prob": 0.462,
    "margin_range80": [
-    -16.0,
-    20.2
+    -16.8,
+    19.5
    ],
-   "total": 221.3,
+   "total": 220.5,
    "total_range80": [
-    197.6,
-    245.0
+    196.8,
+    244.2
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -5005,7 +4942,7 @@
     "team_strength": 0.9,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": -0.8
+    "injuries": -1.6
    },
    "back_to_back": {
     "home": false,
@@ -5022,8 +4959,8 @@
      {
       "athlete_id": "3995",
       "name": "Jrue Holiday",
-      "status": "Day-To-Day",
-      "impact": -0.4
+      "status": "Out",
+      "impact": -1.2
      }
     ],
     "away": [
@@ -5054,9 +4991,9 @@
    "vs_line": {
     "spread": -1.5,
     "over_under": 225.5,
-    "home_cover_prob": 0.517,
-    "over_prob": 0.409,
-    "provider": "Draft Kings"
+    "home_cover_prob": 0.496,
+    "over_prob": 0.393,
+    "provider": "DraftKings"
    }
   }
  },
@@ -7170,26 +7107,14 @@
     {
      "team_id": "24",
      "team": "San Antonio Spurs",
-     "athlete_id": "5037871",
-     "name": "Dylan Harper",
+     "athlete_id": "4066259",
+     "name": "De'Aaron Fox",
      "position": "G",
-     "status": "Day-To-Day",
-     "injury": "Right Ankle",
-     "return_date": "2026-12-11",
-     "updated": "2026-12-11T19:09Z",
-     "comment": "ESPN's Shams Charania reports Friday that Harper (ankle) is expected to play in the NBA Cup Final against the Celtics."
-    },
-    {
-     "team_id": "24",
-     "team": "San Antonio Spurs",
-     "athlete_id": "5104157",
-     "name": "Victor Wembanyama",
-     "position": "F",
-     "status": "Day-To-Day",
-     "injury": "Left Knee",
-     "return_date": "2026-12-11",
-     "updated": "2026-12-11T19:05Z",
-     "comment": "ESPN's Shams Charania reports Friday that Wembanyama (knee) is expected to play in the NBA Cup Final versus Boston."
+     "status": "Out",
+     "injury": "Right Hamstring",
+     "return_date": "2026-12-13",
+     "updated": "2026-12-12T02:49Z",
+     "comment": "Fox totaled 13 points (4-8 FG, 2-2 3Pt, 3-4 FT), four rebounds and seven assists across 32 minutes during Tuesday's 109-91 win over the Grizzlies."
     },
     {
      "team_id": "24",
@@ -7260,7 +7185,7 @@
      "fg_pct": 53.7,
      "fg3_pct": 33.8,
      "ft_pct": 78.1,
-     "injury_status": "Day-To-Day"
+     "injury_status": null
     },
     {
      "athlete_id": "5037871",
@@ -7281,7 +7206,7 @@
      "fg_pct": 53.2,
      "fg3_pct": 31.4,
      "ft_pct": 86.2,
-     "injury_status": "Day-To-Day"
+     "injury_status": null
     },
     {
      "athlete_id": "4845367",
@@ -7323,7 +7248,7 @@
      "fg_pct": 46.8,
      "fg3_pct": 26.4,
      "ft_pct": 83.0,
-     "injury_status": null
+     "injury_status": "Out"
     },
     {
      "athlete_id": "4395630",
@@ -7642,19 +7567,19 @@
    ]
   },
   "prediction": {
-   "home_points": 116.0,
+   "home_points": 117.6,
    "away_points": 105.3,
-   "home_margin": 10.7,
-   "home_win_prob": 0.775,
-   "away_win_prob": 0.225,
+   "home_margin": 12.3,
+   "home_win_prob": 0.808,
+   "away_win_prob": 0.192,
    "margin_range80": [
-    -7.4,
-    28.8
+    -5.8,
+    30.4
    ],
-   "total": 221.4,
+   "total": 223.0,
    "total_range80": [
-    197.7,
-    245.1
+    199.3,
+    246.7
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -7662,7 +7587,7 @@
     "team_strength": 11.8,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": -3.1
+    "injuries": -1.5
    },
    "back_to_back": {
     "home": false,
@@ -7671,16 +7596,10 @@
    "injury_impact": {
     "home": [
      {
-      "athlete_id": "5104157",
-      "name": "Victor Wembanyama",
-      "status": "Day-To-Day",
-      "impact": -1.7
-     },
-     {
-      "athlete_id": "5037871",
-      "name": "Dylan Harper",
-      "status": "Day-To-Day",
-      "impact": -0.8
+      "athlete_id": "4066259",
+      "name": "De'Aaron Fox",
+      "status": "Out",
+      "impact": -0.9
      },
      {
       "athlete_id": "4395723",

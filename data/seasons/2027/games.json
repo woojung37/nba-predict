@@ -7459,26 +7459,20 @@
   "date": "2026-12-12T01:00Z",
   "season": 2027,
   "season_type": 2,
-  "state": "pre",
+  "state": "in",
   "completed": false,
-  "status": "STATUS_SCHEDULED",
+  "status": "STATUS_END_PERIOD",
   "neutral": true,
   "venue": "Hinkle Fieldhouse",
   "home": {
    "id": "2",
    "abbr": "BOS",
-   "score": null
+   "score": 71
   },
   "away": {
    "id": "24",
    "abbr": "SA",
-   "score": null
-  },
-  "odds": {
-   "provider": "Draft Kings",
-   "details": "SA -2.5",
-   "spread": 2.5,
-   "over_under": 213.5
+   "score": 59
   }
  },
  {
@@ -7502,10 +7496,10 @@
    "score": null
   },
   "odds": {
-   "provider": "Draft Kings",
-   "details": "MEM -8.5",
-   "spread": -8.5,
-   "over_under": 226.5
+   "provider": "DraftKings",
+   "details": "MEM -9.5",
+   "spread": -9.5,
+   "over_under": 225.5
   }
  },
  {
@@ -7529,9 +7523,9 @@
    "score": null
   },
   "odds": {
-   "provider": "Draft Kings",
-   "details": "WSH -1.5",
-   "spread": -1.5,
+   "provider": "DraftKings",
+   "details": "CHA -1.5",
+   "spread": 1.5,
    "over_under": 217.5
   }
  },
@@ -7556,7 +7550,7 @@
    "score": null
   },
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "PHI -3.5",
    "spread": -3.5,
    "over_under": 215.5
@@ -7583,7 +7577,7 @@
    "score": null
   },
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "CLE -3.5",
    "spread": -3.5,
    "over_under": 234.5
@@ -7610,10 +7604,10 @@
    "score": null
   },
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "MIA -2.5",
    "spread": -2.5,
-   "over_under": 225.5
+   "over_under": 224.5
   }
  },
  {
@@ -7637,10 +7631,10 @@
    "score": null
   },
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "MIN -2.5",
    "spread": 2.5,
-   "over_under": 220.5
+   "over_under": 219.5
   }
  },
  {
@@ -7664,10 +7658,10 @@
    "score": null
   },
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "DEN -6.5",
    "spread": 6.5,
-   "over_under": 231.5
+   "over_under": 232.5
   }
  },
  {
@@ -7691,7 +7685,7 @@
    "score": null
   },
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "POR -1.5",
    "spread": -1.5,
    "over_under": 225.5
@@ -8454,27 +8448,6 @@
   }
  },
  {
-  "id": "401910134",
-  "date": "2026-12-19T00:00Z",
-  "season": 2027,
-  "season_type": 2,
-  "state": "pre",
-  "completed": false,
-  "status": "STATUS_SCHEDULED",
-  "neutral": false,
-  "venue": "Kaseya Center",
-  "home": {
-   "id": "14",
-   "abbr": "MIA",
-   "score": null
-  },
-  "away": {
-   "id": "12",
-   "abbr": "LAC",
-   "score": null
-  }
- },
- {
   "id": "401910135",
   "date": "2026-12-19T00:00Z",
   "season": 2027,
@@ -8492,6 +8465,27 @@
   "away": {
    "id": "18",
    "abbr": "NY",
+   "score": null
+  }
+ },
+ {
+  "id": "401910139",
+  "date": "2026-12-19T00:00Z",
+  "season": 2027,
+  "season_type": 2,
+  "state": "pre",
+  "completed": false,
+  "status": "STATUS_SCHEDULED",
+  "neutral": false,
+  "venue": "Scotiabank Arena",
+  "home": {
+   "id": "28",
+   "abbr": "TOR",
+   "score": null
+  },
+  "away": {
+   "id": "9",
+   "abbr": "GS",
    "score": null
   }
  },
@@ -8559,23 +8553,23 @@
   }
  },
  {
-  "id": "401910139",
-  "date": "2026-12-19T00:30Z",
+  "id": "401910134",
+  "date": "2026-12-19T01:00Z",
   "season": 2027,
   "season_type": 2,
   "state": "pre",
   "completed": false,
   "status": "STATUS_SCHEDULED",
   "neutral": false,
-  "venue": "Scotiabank Arena",
+  "venue": "Kaseya Center",
   "home": {
-   "id": "28",
-   "abbr": "TOR",
+   "id": "14",
+   "abbr": "MIA",
    "score": null
   },
   "away": {
-   "id": "9",
-   "abbr": "GS",
+   "id": "12",
+   "abbr": "LAC",
    "score": null
   }
  },
