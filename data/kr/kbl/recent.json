@@ -1,5 +1,134 @@
 [
  {
+  "id": "512132",
+  "date": "2026-12-12T07:30:00+00:00",
+  "home": {
+   "id": 1109,
+   "name": "Seoul Thunders",
+   "ko": "삼성"
+  },
+  "away": {
+   "id": 1111,
+   "name": "Wonju DB",
+   "ko": "DB"
+  },
+  "home_score": 73,
+  "away_score": 92,
+  "sets": null,
+  "pre_game_prediction": {
+   "home_points": 80.6,
+   "away_points": 80.0,
+   "home_margin": 0.5,
+   "home_win_prob": 0.516,
+   "total": 160.6,
+   "margin_range80": [
+    -16.3,
+    17.4
+   ],
+   "total_range80": [
+    140.1,
+    181.1
+   ],
+   "sigma": 13.15,
+   "total_sigma": 15.99,
+   "factors": {
+    "team_strength": -0.5,
+    "home_court": 1.0,
+    "rest": -0.0
+   },
+   "back_to_back": {
+    "home": false,
+    "away": false
+   }
+  }
+ },
+ {
+  "id": "512131",
+  "date": "2026-12-12T05:00:00+00:00",
+  "home": {
+   "id": 1106,
+   "name": "LG Sakers",
+   "ko": "LG"
+  },
+  "away": {
+   "id": 1107,
+   "name": "Mobis Phoebus",
+   "ko": "현대모비스"
+  },
+  "home_score": 94,
+  "away_score": 81,
+  "sets": null,
+  "pre_game_prediction": {
+   "home_points": 81.6,
+   "away_points": 76.5,
+   "home_margin": 5.1,
+   "home_win_prob": 0.652,
+   "total": 158.1,
+   "margin_range80": [
+    -11.7,
+    22.0
+   ],
+   "total_range80": [
+    137.7,
+    178.6
+   ],
+   "sigma": 13.15,
+   "total_sigma": 15.99,
+   "factors": {
+    "team_strength": 4.1,
+    "home_court": 1.0,
+    "rest": -0.0
+   },
+   "back_to_back": {
+    "home": false,
+    "away": false
+   }
+  }
+ },
+ {
+  "id": "512130",
+  "date": "2026-12-12T05:00:00+00:00",
+  "home": {
+   "id": 1102,
+   "name": "Anyang JungKwanJang",
+   "ko": "정관장"
+  },
+  "away": {
+   "id": 1103,
+   "name": "Goyang Sono",
+   "ko": "소노"
+  },
+  "home_score": 81,
+  "away_score": 76,
+  "sets": null,
+  "pre_game_prediction": {
+   "home_points": 84.1,
+   "away_points": 79.4,
+   "home_margin": 4.6,
+   "home_win_prob": 0.638,
+   "total": 163.5,
+   "margin_range80": [
+    -12.2,
+    21.5
+   ],
+   "total_range80": [
+    143.0,
+    184.0
+   ],
+   "sigma": 13.15,
+   "total_sigma": 15.99,
+   "factors": {
+    "team_strength": 3.6,
+    "home_court": 1.0,
+    "rest": -0.0
+   },
+   "back_to_back": {
+    "home": false,
+    "away": false
+   }
+  }
+ },
+ {
   "id": "512129",
   "date": "2026-12-11T10:00:00+00:00",
   "home": {
@@ -1151,135 +1280,6 @@
    "total_sigma": 15.99,
    "factors": {
     "team_strength": -1.3,
-    "home_court": 1.0,
-    "rest": -0.0
-   },
-   "back_to_back": {
-    "home": false,
-    "away": false
-   }
-  }
- },
- {
-  "id": "512102",
-  "date": "2026-11-12T10:00:00+00:00",
-  "home": {
-   "id": 3081,
-   "name": "KoGas",
-   "ko": "가스공사"
-  },
-  "away": {
-   "id": 1103,
-   "name": "Goyang Sono",
-   "ko": "소노"
-  },
-  "home_score": 87,
-  "away_score": 88,
-  "sets": null,
-  "pre_game_prediction": {
-   "home_points": 80.9,
-   "away_points": 79.8,
-   "home_margin": 1.1,
-   "home_win_prob": 0.534,
-   "total": 160.6,
-   "margin_range80": [
-    -15.7,
-    18.0
-   ],
-   "total_range80": [
-    140.1,
-    181.1
-   ],
-   "sigma": 13.15,
-   "total_sigma": 15.99,
-   "factors": {
-    "team_strength": 0.1,
-    "home_court": 1.0,
-    "rest": -0.0
-   },
-   "back_to_back": {
-    "home": false,
-    "away": false
-   }
-  }
- },
- {
-  "id": "512101",
-  "date": "2026-11-11T10:00:00+00:00",
-  "home": {
-   "id": 1106,
-   "name": "LG Sakers",
-   "ko": "LG"
-  },
-  "away": {
-   "id": 1108,
-   "name": "Seoul Knights",
-   "ko": "SK"
-  },
-  "home_score": 101,
-  "away_score": 72,
-  "sets": null,
-  "pre_game_prediction": {
-   "home_points": 76.1,
-   "away_points": 75.9,
-   "home_margin": 0.2,
-   "home_win_prob": 0.507,
-   "total": 152.0,
-   "margin_range80": [
-    -16.6,
-    17.1
-   ],
-   "total_range80": [
-    131.6,
-    172.5
-   ],
-   "sigma": 13.15,
-   "total_sigma": 15.99,
-   "factors": {
-    "team_strength": -0.8,
-    "home_court": 1.0,
-    "rest": -0.0
-   },
-   "back_to_back": {
-    "home": false,
-    "away": false
-   }
-  }
- },
- {
-  "id": "512100",
-  "date": "2026-11-10T10:00:00+00:00",
-  "home": {
-   "id": 1107,
-   "name": "Mobis Phoebus",
-   "ko": "현대모비스"
-  },
-  "away": {
-   "id": 1103,
-   "name": "Goyang Sono",
-   "ko": "소노"
-  },
-  "home_score": 79,
-  "away_score": 86,
-  "sets": null,
-  "pre_game_prediction": {
-   "home_points": 81.7,
-   "away_points": 80.2,
-   "home_margin": 1.5,
-   "home_win_prob": 0.545,
-   "total": 161.9,
-   "margin_range80": [
-    -15.4,
-    18.3
-   ],
-   "total_range80": [
-    141.4,
-    182.4
-   ],
-   "sigma": 13.15,
-   "total_sigma": 15.99,
-   "factors": {
-    "team_strength": 0.5,
     "home_court": 1.0,
     "rest": -0.0
    },

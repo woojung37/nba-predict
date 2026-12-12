@@ -1,5 +1,62 @@
 [
  {
+  "id": "213432",
+  "date": "2026-12-12T07:00:00+00:00",
+  "home": {
+   "id": 1182,
+   "name": "IBK W",
+   "ko": "IBK기업은행"
+  },
+  "away": {
+   "id": 4452,
+   "name": "SOOP SOOPers W",
+   "ko": "SOOP SOOPers W"
+  },
+  "home_score": 3,
+  "away_score": 1,
+  "sets": [
+   [
+    24,
+    26
+   ],
+   [
+    25,
+    15
+   ],
+   [
+    25,
+    19
+   ],
+   [
+    25,
+    19
+   ]
+  ],
+  "pre_game_prediction": {
+   "home_win_prob": 0.781,
+   "scores": {
+    "3-0": 0.295,
+    "0-3": 0.037,
+    "3-1": 0.296,
+    "1-3": 0.074,
+    "3-2": 0.189,
+    "2-3": 0.108
+   },
+   "set_win_prob": 0.666,
+   "expected_sets": 3.96,
+   "total": 168.7,
+   "total_range80": [
+    129.8,
+    207.5
+   ],
+   "total_sigma": 30.34,
+   "home_minus_1_5": 0.592,
+   "away_minus_1_5": 0.112,
+   "full_five_sets": 0.297,
+   "edge": 0.134
+  }
+ },
+ {
   "id": "213431",
   "date": "2026-12-11T10:00:00+00:00",
   "home": {
@@ -1610,63 +1667,6 @@
    "away_minus_1_5": 0.261,
    "full_five_sets": 0.371,
    "edge": 0.027
-  }
- },
- {
-  "id": "213402",
-  "date": "2026-11-07T07:00:00+00:00",
-  "home": {
-   "id": 3820,
-   "name": "Daejeon JKJ W",
-   "ko": "정관장"
-  },
-  "away": {
-   "id": 1181,
-   "name": "Hyundai E&C Hillstate W",
-   "ko": "현대건설"
-  },
-  "home_score": 3,
-  "away_score": 1,
-  "sets": [
-   [
-    21,
-    25
-   ],
-   [
-    27,
-    25
-   ],
-   [
-    25,
-    19
-   ],
-   [
-    25,
-    19
-   ]
-  ],
-  "pre_game_prediction": {
-   "home_win_prob": 0.573,
-   "scores": {
-    "3-0": 0.158,
-    "0-3": 0.097,
-    "3-1": 0.218,
-    "1-3": 0.157,
-    "3-2": 0.197,
-    "2-3": 0.173
-   },
-   "set_win_prob": 0.54,
-   "expected_sets": 4.12,
-   "total": 175.4,
-   "total_range80": [
-    136.5,
-    214.3
-   ],
-   "total_sigma": 30.34,
-   "home_minus_1_5": 0.375,
-   "away_minus_1_5": 0.255,
-   "full_five_sets": 0.37,
-   "edge": 0.03
   }
  }
 ]

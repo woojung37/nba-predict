@@ -1,5 +1,66 @@
 [
  {
+  "id": "213306",
+  "date": "2026-12-12T05:00:00+00:00",
+  "home": {
+   "id": 1173,
+   "name": "Kepco",
+   "ko": "한국전력"
+  },
+  "away": {
+   "id": 1175,
+   "name": "Samsung Blue Fangs",
+   "ko": "삼성화재"
+  },
+  "home_score": 2,
+  "away_score": 3,
+  "sets": [
+   [
+    23,
+    25
+   ],
+   [
+    25,
+    21
+   ],
+   [
+    23,
+    25
+   ],
+   [
+    25,
+    19
+   ],
+   [
+    14,
+    16
+   ]
+  ],
+  "pre_game_prediction": {
+   "home_win_prob": 0.633,
+   "scores": {
+    "3-0": 0.189,
+    "0-3": 0.077,
+    "3-1": 0.242,
+    "1-3": 0.133,
+    "3-2": 0.203,
+    "2-3": 0.156
+   },
+   "set_win_prob": 0.574,
+   "expected_sets": 4.09,
+   "total": 175.7,
+   "total_range80": [
+    133.1,
+    218.3
+   ],
+   "total_sigma": 33.26,
+   "home_minus_1_5": 0.431,
+   "away_minus_1_5": 0.21,
+   "full_five_sets": 0.359,
+   "edge": 0.076
+  }
+ },
+ {
   "id": "213305",
   "date": "2026-12-11T10:00:00+00:00",
   "home": {
@@ -1658,63 +1719,6 @@
    "away_minus_1_5": 0.191,
    "full_five_sets": 0.351,
    "edge": 0.093
-  }
- },
- {
-  "id": "213276",
-  "date": "2026-11-07T05:00:00+00:00",
-  "home": {
-   "id": 2100,
-   "name": "Busan OK",
-   "ko": "OK저축은행"
-  },
-  "away": {
-   "id": 1176,
-   "name": "Woori",
-   "ko": "우리카드"
-  },
-  "home_score": 1,
-  "away_score": 3,
-  "sets": [
-   [
-    27,
-    25
-   ],
-   [
-    17,
-    25
-   ],
-   [
-    22,
-    25
-   ],
-   [
-    18,
-    25
-   ]
-  ],
-  "pre_game_prediction": {
-   "home_win_prob": 0.436,
-   "scores": {
-    "3-0": 0.1,
-    "0-3": 0.153,
-    "3-1": 0.161,
-    "1-3": 0.214,
-    "3-2": 0.174,
-    "2-3": 0.197
-   },
-   "set_win_prob": 0.465,
-   "expected_sets": 4.12,
-   "total": 176.8,
-   "total_range80": [
-    134.2,
-    219.4
-   ],
-   "total_sigma": 33.26,
-   "home_minus_1_5": 0.262,
-   "away_minus_1_5": 0.367,
-   "full_five_sets": 0.371,
-   "edge": -0.038
   }
  }
 ]
