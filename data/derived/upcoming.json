@@ -9,9 +9,9 @@
   "date_kst": "2026-12-13T07:00:00+09:00",
   "odds": {
    "provider": "DraftKings",
-   "details": "MEM -8.5",
-   "spread": -8.5,
-   "over_under": 226.5
+   "details": "MEM -7.5",
+   "spread": -7.5,
+   "over_under": 227.5
   },
   "home": {
    "id": "29",
@@ -276,11 +276,11 @@
      "athlete_id": "4277843",
      "name": "Gary Trent Jr.",
      "position": "G",
-     "status": "Day-To-Day",
-     "injury": "Groin",
-     "return_date": "2026-12-12",
-     "updated": "2026-12-11T21:38Z",
-     "comment": "Trent (adductor) is listed as questionable for Saturday's game at Memphis."
+     "status": "Out",
+     "injury": "Left Groin Soreness",
+     "return_date": "2026-12-14",
+     "updated": "2026-12-12T21:18Z",
+     "comment": "Trent (groin) won't play Saturday against the Grizzlies."
     },
     {
      "team_id": "15",
@@ -545,10 +545,10 @@
     }
    },
    "vs_line": {
-    "spread": -8.5,
-    "over_under": 226.5,
-    "home_cover_prob": 0.528,
-    "over_prob": 0.512,
+    "spread": -7.5,
+    "over_under": 227.5,
+    "home_cover_prob": 0.556,
+    "over_prob": 0.49,
     "provider": "DraftKings"
    }
   }
@@ -1694,7 +1694,7 @@
    "provider": "DraftKings",
    "details": "CLE -2.5",
    "spread": -2.5,
-   "over_under": 233.5
+   "over_under": 234.5
   },
   "home": {
    "id": "5",
@@ -2265,9 +2265,9 @@
    },
    "vs_line": {
     "spread": -2.5,
-    "over_under": 233.5,
+    "over_under": 234.5,
     "home_cover_prob": 0.434,
-    "over_prob": 0.418,
+    "over_prob": 0.397,
     "provider": "DraftKings"
    }
   }
@@ -2826,7 +2826,7 @@
    "provider": "DraftKings",
    "details": "MIN -1.5",
    "spread": 1.5,
-   "over_under": 216.5
+   "over_under": 215.5
   },
   "home": {
    "id": "21",
@@ -2887,7 +2887,7 @@
      "status": "Day-To-Day",
      "injury": "Back",
      "return_date": "2026-12-12",
-     "updated": "2026-12-12T20:39Z",
+     "updated": "2026-12-12T21:47Z",
      "comment": "Kennard (back) is listed as doubtful for Saturday's game against Minnesota."
     },
     {
@@ -3409,9 +3409,9 @@
    },
    "vs_line": {
     "spread": 1.5,
-    "over_under": 216.5,
+    "over_under": 215.5,
     "home_cover_prob": 0.456,
-    "over_prob": 0.56,
+    "over_prob": 0.582,
     "provider": "DraftKings"
    }
   }
@@ -4608,14 +4608,26 @@
     {
      "team_id": "17",
      "team": "Brooklyn Nets",
+     "athlete_id": "4397688",
+     "name": "Trey Murphy III",
+     "position": "F",
+     "status": "Day-To-Day",
+     "injury": "Undisclosed",
+     "return_date": "2026-12-13",
+     "updated": "2026-12-12T21:53Z",
+     "comment": "Murphy (trade pending) is being listed as questionable for Sunday's tilt with the Celtics, C.J. Holmes of the New York Daily News reports."
+    },
+    {
+     "team_id": "17",
+     "team": "Brooklyn Nets",
      "athlete_id": "4702670",
      "name": "Grant Nelson",
      "position": "F",
-     "status": "Day-To-Day",
+     "status": "Out",
      "injury": "Right Ankle Sprain",
-     "return_date": "2026-12-13",
-     "updated": "2026-12-11T02:40Z",
-     "comment": "Nelson won't return to Thursday's game against New Orleans due to a right ankle sprain. He'll finish with two points (1-2 FG, three rebounds, five assists and one block in 16 minutes."
+     "return_date": "2026-12-14",
+     "updated": "2026-12-12T21:49Z",
+     "comment": "Nelson (ankle) has been ruled out for Sunday's game against Boston, C.J. Holmes of the New York Daily News reports."
     },
     {
      "team_id": "17",
@@ -4799,7 +4811,32 @@
     "net_rtg": 8.7
    },
    "rest_days": 1,
-   "injuries": [],
+   "injuries": [
+    {
+     "team_id": "2",
+     "team": "Boston Celtics",
+     "athlete_id": "4251",
+     "name": "Paul George",
+     "position": "F",
+     "status": "Day-To-Day",
+     "injury": "Rest",
+     "return_date": "2026-12-13",
+     "updated": "2026-12-12T21:20Z",
+     "comment": "George (rest) is listed as questionable for Sunday's game against the Nets, Jack Simone of BostonSportsJournal.com reports."
+    },
+    {
+     "team_id": "2",
+     "team": "Boston Celtics",
+     "athlete_id": "4397424",
+     "name": "Neemias Queta",
+     "position": "C",
+     "status": "Day-To-Day",
+     "injury": "Rest",
+     "return_date": "2026-12-13",
+     "updated": "2026-12-12T21:16Z",
+     "comment": "Queta (rest) is questionable for Sunday's game in Brooklyn, Jack Simone of BostonSportsJournal.com reports."
+    }
+   ],
    "top_players": [
     {
      "athlete_id": "4065648",
@@ -4841,7 +4878,7 @@
      "fg_pct": 43.5,
      "fg3_pct": 38.7,
      "ft_pct": 81.7,
-     "injury_status": null
+     "injury_status": "Day-To-Day"
     },
     {
      "athlete_id": "4066354",
@@ -4904,7 +4941,7 @@
      "fg_pct": 60.5,
      "fg3_pct": 72.7,
      "ft_pct": 60.8,
-     "injury_status": null
+     "injury_status": "Day-To-Day"
     }
    ]
   },
@@ -5008,18 +5045,18 @@
   },
   "prediction": {
    "home_points": 101.5,
-   "away_points": 113.0,
-   "home_margin": -11.5,
-   "home_win_prob": 0.207,
-   "away_win_prob": 0.793,
+   "away_points": 112.1,
+   "home_margin": -10.7,
+   "home_win_prob": 0.225,
+   "away_win_prob": 0.775,
    "margin_range80": [
-    -29.7,
-    6.6
+    -28.8,
+    7.4
    ],
-   "total": 214.5,
+   "total": 213.6,
    "total_range80": [
-    190.8,
-    238.2
+    189.9,
+    237.3
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -5027,7 +5064,7 @@
     "team_strength": -11.9,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": -1.6
+    "injuries": -0.7
    },
    "back_to_back": {
     "home": false,
@@ -5048,7 +5085,20 @@
       "impact": -0.7
      }
     ],
-    "away": []
+    "away": [
+     {
+      "athlete_id": "4251",
+      "name": "Paul George",
+      "status": "Day-To-Day",
+      "impact": -0.5
+     },
+     {
+      "athlete_id": "4397424",
+      "name": "Neemias Queta",
+      "status": "Day-To-Day",
+      "impact": -0.3
+     }
+    ]
    },
    "ratings": {
     "home": {
@@ -5821,26 +5871,14 @@
     {
      "team_id": "8",
      "team": "Detroit Pistons",
-     "athlete_id": "4433621",
-     "name": "Jalen Duren",
-     "position": "C",
-     "status": "Out",
-     "injury": "Left Ankle Sprain",
-     "return_date": "2026-12-13",
-     "updated": "2026-12-11T20:19Z",
-     "comment": "Duren (ankle) has been cleared to resume on-court activity and is considered day-to-day, Hunter Patterson of The Athletic reports."
-    },
-    {
-     "team_id": "8",
-     "team": "Detroit Pistons",
      "athlete_id": "4278562",
      "name": "Paul Reed",
      "position": "F",
-     "status": "Day-To-Day",
+     "status": "Out",
      "injury": "Right Ankle Sprain",
-     "return_date": "2026-12-13",
-     "updated": "2026-12-11T03:25Z",
-     "comment": "Reed (ankle) has been ruled out for Thursday's game against the 76ers."
+     "return_date": "2026-12-14",
+     "updated": "2026-12-12T21:43Z",
+     "comment": "Reed (ankle) has been ruled out for Sunday's game against the Pacers."
     },
     {
      "team_id": "8",
@@ -5848,11 +5886,23 @@
      "athlete_id": "2596112",
      "name": "Javonte Green",
      "position": "G",
-     "status": "Day-To-Day",
+     "status": "Out",
      "injury": "Left Groin Strain",
+     "return_date": "2026-12-14",
+     "updated": "2026-12-12T21:42Z",
+     "comment": "Green (groin) is out for Sunday's game in Indiana."
+    },
+    {
+     "team_id": "8",
+     "team": "Detroit Pistons",
+     "athlete_id": "4433621",
+     "name": "Jalen Duren",
+     "position": "C",
+     "status": "Out",
+     "injury": "Left Ankle Sprain",
      "return_date": "2026-12-13",
-     "updated": "2026-12-11T03:25Z",
-     "comment": "Green (groin) has been ruled out for Thursday's game against the 76ers."
+     "updated": "2026-12-12T21:40Z",
+     "comment": "Duren (ankle) won't play Sunday against the Pacers."
     },
     {
      "team_id": "8",
@@ -6087,18 +6137,18 @@
   },
   "prediction": {
    "home_points": 109.3,
-   "away_points": 110.4,
-   "home_margin": -1.1,
-   "home_win_prob": 0.47,
-   "away_win_prob": 0.53,
+   "away_points": 109.5,
+   "home_margin": -0.2,
+   "home_win_prob": 0.494,
+   "away_win_prob": 0.506,
    "margin_range80": [
-    -19.2,
-    17.1
+    -18.4,
+    17.9
    ],
-   "total": 219.7,
+   "total": 218.8,
    "total_range80": [
-    196.0,
-    243.4
+    195.1,
+    242.5
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -6106,7 +6156,7 @@
     "team_strength": -5.8,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": 2.7
+    "injuries": 3.6
    },
    "back_to_back": {
     "home": false,
@@ -6131,14 +6181,14 @@
      {
       "athlete_id": "4278562",
       "name": "Paul Reed",
-      "status": "Day-To-Day",
-      "impact": -0.4
+      "status": "Out",
+      "impact": -1.1
      },
      {
       "athlete_id": "2596112",
       "name": "Javonte Green",
-      "status": "Day-To-Day",
-      "impact": -0.1
+      "status": "Out",
+      "impact": -0.2
      }
     ]
    },
@@ -8302,26 +8352,14 @@
     {
      "team_id": "8",
      "team": "Detroit Pistons",
-     "athlete_id": "4433621",
-     "name": "Jalen Duren",
-     "position": "C",
-     "status": "Out",
-     "injury": "Left Ankle Sprain",
-     "return_date": "2026-12-13",
-     "updated": "2026-12-11T20:19Z",
-     "comment": "Duren (ankle) has been cleared to resume on-court activity and is considered day-to-day, Hunter Patterson of The Athletic reports."
-    },
-    {
-     "team_id": "8",
-     "team": "Detroit Pistons",
      "athlete_id": "4278562",
      "name": "Paul Reed",
      "position": "F",
-     "status": "Day-To-Day",
+     "status": "Out",
      "injury": "Right Ankle Sprain",
-     "return_date": "2026-12-13",
-     "updated": "2026-12-11T03:25Z",
-     "comment": "Reed (ankle) has been ruled out for Thursday's game against the 76ers."
+     "return_date": "2026-12-14",
+     "updated": "2026-12-12T21:43Z",
+     "comment": "Reed (ankle) has been ruled out for Sunday's game against the Pacers."
     },
     {
      "team_id": "8",
@@ -8329,11 +8367,23 @@
      "athlete_id": "2596112",
      "name": "Javonte Green",
      "position": "G",
-     "status": "Day-To-Day",
+     "status": "Out",
      "injury": "Left Groin Strain",
+     "return_date": "2026-12-14",
+     "updated": "2026-12-12T21:42Z",
+     "comment": "Green (groin) is out for Sunday's game in Indiana."
+    },
+    {
+     "team_id": "8",
+     "team": "Detroit Pistons",
+     "athlete_id": "4433621",
+     "name": "Jalen Duren",
+     "position": "C",
+     "status": "Out",
+     "injury": "Left Ankle Sprain",
      "return_date": "2026-12-13",
-     "updated": "2026-12-11T03:25Z",
-     "comment": "Green (groin) has been ruled out for Thursday's game against the 76ers."
+     "updated": "2026-12-12T21:40Z",
+     "comment": "Duren (ankle) won't play Sunday against the Pacers."
     },
     {
      "team_id": "8",
@@ -8521,14 +8571,26 @@
     {
      "team_id": "17",
      "team": "Brooklyn Nets",
+     "athlete_id": "4397688",
+     "name": "Trey Murphy III",
+     "position": "F",
+     "status": "Day-To-Day",
+     "injury": "Undisclosed",
+     "return_date": "2026-12-13",
+     "updated": "2026-12-12T21:53Z",
+     "comment": "Murphy (trade pending) is being listed as questionable for Sunday's tilt with the Celtics, C.J. Holmes of the New York Daily News reports."
+    },
+    {
+     "team_id": "17",
+     "team": "Brooklyn Nets",
      "athlete_id": "4702670",
      "name": "Grant Nelson",
      "position": "F",
-     "status": "Day-To-Day",
+     "status": "Out",
      "injury": "Right Ankle Sprain",
-     "return_date": "2026-12-13",
-     "updated": "2026-12-11T02:40Z",
-     "comment": "Nelson won't return to Thursday's game against New Orleans due to a right ankle sprain. He'll finish with two points (1-2 FG, three rebounds, five assists and one block in 16 minutes."
+     "return_date": "2026-12-14",
+     "updated": "2026-12-12T21:49Z",
+     "comment": "Nelson (ankle) has been ruled out for Sunday's game against Boston, C.J. Holmes of the New York Daily News reports."
     },
     {
      "team_id": "17",
@@ -8762,19 +8824,19 @@
    ]
   },
   "prediction": {
-   "home_points": 113.2,
+   "home_points": 112.4,
    "away_points": 102.7,
-   "home_margin": 10.5,
-   "home_win_prob": 0.771,
-   "away_win_prob": 0.229,
+   "home_margin": 9.6,
+   "home_win_prob": 0.752,
+   "away_win_prob": 0.248,
    "margin_range80": [
-    -7.7,
-    28.6
+    -8.5,
+    27.8
    ],
-   "total": 215.9,
+   "total": 215.1,
    "total_range80": [
-    192.2,
-    239.6
+    191.4,
+    238.8
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -8782,7 +8844,7 @@
     "team_strength": 10.3,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": -1.8
+    "injuries": -2.6
    },
    "back_to_back": {
     "home": false,
@@ -8799,14 +8861,14 @@
      {
       "athlete_id": "4278562",
       "name": "Paul Reed",
-      "status": "Day-To-Day",
-      "impact": -0.4
+      "status": "Out",
+      "impact": -1.1
      },
      {
       "athlete_id": "2596112",
       "name": "Javonte Green",
-      "status": "Day-To-Day",
-      "impact": -0.1
+      "status": "Out",
+      "impact": -0.2
      }
     ],
     "away": [
@@ -9469,7 +9531,32 @@
     "net_rtg": 8.7
    },
    "rest_days": 0,
-   "injuries": [],
+   "injuries": [
+    {
+     "team_id": "2",
+     "team": "Boston Celtics",
+     "athlete_id": "4251",
+     "name": "Paul George",
+     "position": "F",
+     "status": "Day-To-Day",
+     "injury": "Rest",
+     "return_date": "2026-12-13",
+     "updated": "2026-12-12T21:20Z",
+     "comment": "George (rest) is listed as questionable for Sunday's game against the Nets, Jack Simone of BostonSportsJournal.com reports."
+    },
+    {
+     "team_id": "2",
+     "team": "Boston Celtics",
+     "athlete_id": "4397424",
+     "name": "Neemias Queta",
+     "position": "C",
+     "status": "Day-To-Day",
+     "injury": "Rest",
+     "return_date": "2026-12-13",
+     "updated": "2026-12-12T21:16Z",
+     "comment": "Queta (rest) is questionable for Sunday's game in Brooklyn, Jack Simone of BostonSportsJournal.com reports."
+    }
+   ],
    "top_players": [
     {
      "athlete_id": "4065648",
@@ -9511,7 +9598,7 @@
      "fg_pct": 43.5,
      "fg3_pct": 38.7,
      "ft_pct": 81.7,
-     "injury_status": null
+     "injury_status": "Day-To-Day"
     },
     {
      "athlete_id": "4066354",
@@ -9574,7 +9661,7 @@
      "fg_pct": 60.5,
      "fg3_pct": 72.7,
      "ft_pct": 60.8,
-     "injury_status": null
+     "injury_status": "Day-To-Day"
     }
    ]
   },
@@ -9884,19 +9971,19 @@
    ]
   },
   "prediction": {
-   "home_points": 117.4,
+   "home_points": 116.5,
    "away_points": 102.2,
-   "home_margin": 15.2,
-   "home_win_prob": 0.858,
-   "away_win_prob": 0.142,
+   "home_margin": 14.3,
+   "home_win_prob": 0.844,
+   "away_win_prob": 0.156,
    "margin_range80": [
-    -3.0,
-    33.3
+    -3.8,
+    32.4
    ],
-   "total": 219.6,
+   "total": 218.7,
    "total_range80": [
-    195.9,
-    243.3
+    195.0,
+    242.4
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -9904,14 +9991,27 @@
     "team_strength": 13.2,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": -0.0
+    "injuries": -0.9
    },
    "back_to_back": {
     "home": false,
     "away": false
    },
    "injury_impact": {
-    "home": [],
+    "home": [
+     {
+      "athlete_id": "4251",
+      "name": "Paul George",
+      "status": "Day-To-Day",
+      "impact": -0.5
+     },
+     {
+      "athlete_id": "4397424",
+      "name": "Neemias Queta",
+      "status": "Day-To-Day",
+      "impact": -0.3
+     }
+    ],
     "away": []
    },
    "ratings": {
@@ -10726,11 +10826,11 @@
      "athlete_id": "4277843",
      "name": "Gary Trent Jr.",
      "position": "G",
-     "status": "Day-To-Day",
-     "injury": "Groin",
-     "return_date": "2026-12-12",
-     "updated": "2026-12-11T21:38Z",
-     "comment": "Trent (adductor) is listed as questionable for Saturday's game at Memphis."
+     "status": "Out",
+     "injury": "Left Groin Soreness",
+     "return_date": "2026-12-14",
+     "updated": "2026-12-12T21:18Z",
+     "comment": "Trent (groin) won't play Saturday against the Grizzlies."
     },
     {
      "team_id": "15",
@@ -12149,7 +12249,7 @@
      "status": "Day-To-Day",
      "injury": "Back",
      "return_date": "2026-12-12",
-     "updated": "2026-12-12T20:39Z",
+     "updated": "2026-12-12T21:47Z",
      "comment": "Kennard (back) is listed as doubtful for Saturday's game against Minnesota."
     },
     {
