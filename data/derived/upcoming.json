@@ -8,10 +8,10 @@
   "venue": "FedExForum",
   "date_kst": "2026-12-13T07:00:00+09:00",
   "odds": {
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "details": "MEM -8.5",
    "spread": -8.5,
-   "over_under": 225.5
+   "over_under": 226.5
   },
   "home": {
    "id": "29",
@@ -546,10 +546,10 @@
    },
    "vs_line": {
     "spread": -8.5,
-    "over_under": 225.5,
+    "over_under": 226.5,
     "home_cover_prob": 0.528,
-    "over_prob": 0.533,
-    "provider": "DraftKings"
+    "over_prob": 0.512,
+    "provider": "Draft Kings"
    }
   }
  },
@@ -562,7 +562,7 @@
   "venue": "Capital One Arena",
   "date_kst": "2026-12-13T09:00:00+09:00",
   "odds": {
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "details": "CHA -1.5",
    "spread": 1.5,
    "over_under": 215.5
@@ -617,6 +617,18 @@
    },
    "rest_days": 1,
    "injuries": [
+    {
+     "team_id": "27",
+     "team": "Washington Wizards",
+     "athlete_id": "4278129",
+     "name": "Deandre Ayton",
+     "position": "C",
+     "status": "Day-To-Day",
+     "injury": "Achilles",
+     "return_date": "2026-12-12",
+     "updated": "2026-12-12T17:33Z",
+     "comment": "Ayton (illness) is listed as questionable for Saturday's game versus the Hornets."
+    },
     {
      "team_id": "27",
      "team": "Washington Wizards",
@@ -1089,7 +1101,7 @@
     "over_under": 215.5,
     "home_cover_prob": 0.559,
     "over_prob": 0.665,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    }
   }
  },
@@ -1102,7 +1114,7 @@
   "venue": "Xfinity Mobile Arena",
   "date_kst": "2026-12-13T09:30:00+09:00",
   "odds": {
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "details": "PHI -2.5",
    "spread": -2.5,
    "over_under": 213.5
@@ -1678,7 +1690,7 @@
     "over_under": 213.5,
     "home_cover_prob": 0.482,
     "over_prob": 0.557,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    }
   }
  },
@@ -1691,7 +1703,7 @@
   "venue": "Rocket Arena",
   "date_kst": "2026-12-13T10:00:00+09:00",
   "odds": {
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "details": "CLE -2.5",
    "spread": -2.5,
    "over_under": 233.5
@@ -1956,6 +1968,18 @@
     {
      "team_id": "9",
      "team": "Golden State Warriors",
+     "athlete_id": "6589",
+     "name": "Draymond Green",
+     "position": "F",
+     "status": "Out",
+     "injury": "Right Shoulder Not Specified",
+     "return_date": "2026-12-14",
+     "updated": "2026-12-12T17:43Z",
+     "comment": "Green (shoulder) is listed as out for Saturday's game in Cleveland."
+    },
+    {
+     "team_id": "9",
+     "team": "Golden State Warriors",
      "athlete_id": "4066436",
      "name": "De'Anthony Melton",
      "position": "G",
@@ -1976,18 +2000,6 @@
      "return_date": "2026-12-12",
      "updated": "2026-12-11T18:36Z",
      "comment": "Bassey is questionable for Saturday's game against the Cavaliers due to left quadriceps soreness."
-    },
-    {
-     "team_id": "9",
-     "team": "Golden State Warriors",
-     "athlete_id": "6589",
-     "name": "Draymond Green",
-     "position": "F",
-     "status": "Day-To-Day",
-     "injury": "Not Specified Neck Not Specified",
-     "return_date": "2026-12-12",
-     "updated": "2026-12-11T18:33Z",
-     "comment": "Green is questionable for Saturday's game against the Cavaliers due to a stiff neck."
     },
     {
      "team_id": "9",
@@ -2198,18 +2210,18 @@
   },
   "prediction": {
    "home_points": 114.9,
-   "away_points": 115.0,
-   "home_margin": -0.0,
-   "home_win_prob": 0.499,
-   "away_win_prob": 0.501,
+   "away_points": 114.8,
+   "home_margin": 0.1,
+   "home_win_prob": 0.504,
+   "away_win_prob": 0.496,
    "margin_range80": [
-    -18.2,
-    18.1
+    -18.0,
+    18.3
    ],
-   "total": 229.9,
+   "total": 229.7,
    "total_range80": [
-    206.2,
-    253.6
+    206.0,
+    253.4
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -2217,7 +2229,7 @@
     "team_strength": -2.3,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": 0.3
+    "injuries": 0.5
    },
    "back_to_back": {
     "home": false,
@@ -2240,14 +2252,14 @@
       "impact": -0.3
      },
      {
-      "athlete_id": "4066436",
-      "name": "De'Anthony Melton",
-      "status": "Day-To-Day",
-      "impact": -0.1
-     },
-     {
       "athlete_id": "6589",
       "name": "Draymond Green",
+      "status": "Out",
+      "impact": -0.3
+     },
+     {
+      "athlete_id": "4066436",
+      "name": "De'Anthony Melton",
       "status": "Day-To-Day",
       "impact": -0.1
      }
@@ -2266,9 +2278,9 @@
    "vs_line": {
     "spread": -2.5,
     "over_under": 233.5,
-    "home_cover_prob": 0.429,
-    "over_prob": 0.422,
-    "provider": "DraftKings"
+    "home_cover_prob": 0.434,
+    "over_prob": 0.418,
+    "provider": "Draft Kings"
    }
   }
  },
@@ -2281,10 +2293,10 @@
   "venue": "Kaseya Center",
   "date_kst": "2026-12-13T10:30:00+09:00",
   "odds": {
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "details": "MIA -2.5",
    "spread": -2.5,
-   "over_under": 222.5
+   "over_under": 221.5
   },
   "home": {
    "id": "14",
@@ -2807,10 +2819,10 @@
    },
    "vs_line": {
     "spread": -2.5,
-    "over_under": 222.5,
+    "over_under": 221.5,
     "home_cover_prob": 0.456,
-    "over_prob": 0.567,
-    "provider": "DraftKings"
+    "over_prob": 0.588,
+    "provider": "Draft Kings"
    }
   }
  },
@@ -2823,7 +2835,7 @@
   "venue": "Mortgage Matchup Center",
   "date_kst": "2026-12-13T11:00:00+09:00",
   "odds": {
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "details": "MIN -1.5",
    "spread": 1.5,
    "over_under": 216.5
@@ -2887,7 +2899,7 @@
      "status": "Day-To-Day",
      "injury": "Back",
      "return_date": "2026-12-12",
-     "updated": "2026-12-12T17:01Z",
+     "updated": "2026-12-12T17:47Z",
      "comment": "Kennard (back) is listed as doubtful for Saturday's game against Minnesota."
     },
     {
@@ -3394,7 +3406,7 @@
     "over_under": 216.5,
     "home_cover_prob": 0.446,
     "over_prob": 0.569,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    }
   }
  },
@@ -3407,7 +3419,7 @@
   "venue": "Delta Center",
   "date_kst": "2026-12-13T11:30:00+09:00",
   "odds": {
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "details": "DEN -6.5",
    "spread": 6.5,
    "over_under": 236.5
@@ -3947,7 +3959,7 @@
     "over_under": 236.5,
     "home_cover_prob": 0.715,
     "over_prob": 0.466,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    }
   }
  },
@@ -3960,10 +3972,10 @@
   "venue": "Moda Center",
   "date_kst": "2026-12-13T12:00:00+09:00",
   "odds": {
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "details": "POR -1.5",
    "spread": -1.5,
-   "over_under": 225.5
+   "over_under": 226.5
   },
   "home": {
    "id": "22",
@@ -4522,10 +4534,10 @@
    },
    "vs_line": {
     "spread": -1.5,
-    "over_under": 225.5,
+    "over_under": 226.5,
     "home_cover_prob": 0.496,
-    "over_prob": 0.386,
-    "provider": "DraftKings"
+    "over_prob": 0.365,
+    "provider": "Draft Kings"
    }
   }
  },
@@ -9601,6 +9613,18 @@
     {
      "team_id": "27",
      "team": "Washington Wizards",
+     "athlete_id": "4278129",
+     "name": "Deandre Ayton",
+     "position": "C",
+     "status": "Day-To-Day",
+     "injury": "Achilles",
+     "return_date": "2026-12-12",
+     "updated": "2026-12-12T17:33Z",
+     "comment": "Ayton (illness) is listed as questionable for Saturday's game versus the Hornets."
+    },
+    {
+     "team_id": "27",
+     "team": "Washington Wizards",
      "athlete_id": "4997537",
      "name": "Tristan Vukcevic",
      "position": "F",
@@ -11178,6 +11202,18 @@
     {
      "team_id": "9",
      "team": "Golden State Warriors",
+     "athlete_id": "6589",
+     "name": "Draymond Green",
+     "position": "F",
+     "status": "Out",
+     "injury": "Right Shoulder Not Specified",
+     "return_date": "2026-12-14",
+     "updated": "2026-12-12T17:43Z",
+     "comment": "Green (shoulder) is listed as out for Saturday's game in Cleveland."
+    },
+    {
+     "team_id": "9",
+     "team": "Golden State Warriors",
      "athlete_id": "4066436",
      "name": "De'Anthony Melton",
      "position": "G",
@@ -11198,18 +11234,6 @@
      "return_date": "2026-12-12",
      "updated": "2026-12-11T18:36Z",
      "comment": "Bassey is questionable for Saturday's game against the Cavaliers due to left quadriceps soreness."
-    },
-    {
-     "team_id": "9",
-     "team": "Golden State Warriors",
-     "athlete_id": "6589",
-     "name": "Draymond Green",
-     "position": "F",
-     "status": "Day-To-Day",
-     "injury": "Not Specified Neck Not Specified",
-     "return_date": "2026-12-12",
-     "updated": "2026-12-11T18:33Z",
-     "comment": "Green is questionable for Saturday's game against the Cavaliers due to a stiff neck."
     },
     {
      "team_id": "9",
@@ -11456,18 +11480,18 @@
   },
   "prediction": {
    "home_points": 112.2,
-   "away_points": 109.8,
-   "home_margin": 2.4,
-   "home_win_prob": 0.567,
-   "away_win_prob": 0.433,
+   "away_points": 109.6,
+   "home_margin": 2.6,
+   "home_win_prob": 0.573,
+   "away_win_prob": 0.427,
    "margin_range80": [
-    -15.7,
-    20.5
+    -15.5,
+    20.7
    ],
-   "total": 221.9,
+   "total": 221.7,
    "total_range80": [
-    198.2,
-    245.6
+    198.1,
+    245.4
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -11475,7 +11499,7 @@
     "team_strength": 3.5,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": -3.1
+    "injuries": -2.9
    },
    "back_to_back": {
     "home": false,
@@ -11504,14 +11528,14 @@
       "impact": -0.3
      },
      {
-      "athlete_id": "4066436",
-      "name": "De'Anthony Melton",
-      "status": "Day-To-Day",
-      "impact": -0.1
-     },
-     {
       "athlete_id": "6589",
       "name": "Draymond Green",
+      "status": "Out",
+      "impact": -0.3
+     },
+     {
+      "athlete_id": "4066436",
+      "name": "De'Anthony Melton",
       "status": "Day-To-Day",
       "impact": -0.1
      }
@@ -12069,7 +12093,7 @@
      "status": "Day-To-Day",
      "injury": "Back",
      "return_date": "2026-12-12",
-     "updated": "2026-12-12T17:01Z",
+     "updated": "2026-12-12T17:47Z",
      "comment": "Kennard (back) is listed as doubtful for Saturday's game against Minnesota."
     },
     {
