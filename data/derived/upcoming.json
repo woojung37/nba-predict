@@ -3,16 +3,10 @@
   "id": "401910098",
   "date": "2026-12-13T20:00Z",
   "season_type": 2,
-  "state": "pre",
+  "state": "in",
   "neutral": false,
   "venue": "Barclays Center",
   "date_kst": "2026-12-14T05:00:00+09:00",
-  "odds": {
-   "provider": "DraftKings",
-   "details": "BOS -8.5",
-   "spread": 8.5,
-   "over_under": 213.5
-  },
   "home": {
    "id": "17",
    "abbr": "BKN",
@@ -261,6 +255,30 @@
     {
      "team_id": "2",
      "team": "Boston Celtics",
+     "athlete_id": "4397424",
+     "name": "Neemias Queta",
+     "position": "C",
+     "status": "Out",
+     "injury": "Rest",
+     "return_date": "2026-12-14",
+     "updated": "2026-12-13T18:58Z",
+     "comment": "Queta (rest) is listed as out for Sunday's game versus the Nets."
+    },
+    {
+     "team_id": "2",
+     "team": "Boston Celtics",
+     "athlete_id": "4251",
+     "name": "Paul George",
+     "position": "F",
+     "status": "Out",
+     "injury": "Rest",
+     "return_date": "2026-12-14",
+     "updated": "2026-12-13T18:54Z",
+     "comment": "George (rest) is listed as out for Sunday's game versus the Nets."
+    },
+    {
+     "team_id": "2",
+     "team": "Boston Celtics",
      "athlete_id": "4066354",
      "name": "Payton Pritchard",
      "position": "G",
@@ -269,30 +287,6 @@
      "return_date": "2026-12-14",
      "updated": "2026-12-13T15:25Z",
      "comment": "Pritchard (personal) is listed as out for Sunday's game versus Brooklyn."
-    },
-    {
-     "team_id": "2",
-     "team": "Boston Celtics",
-     "athlete_id": "4251",
-     "name": "Paul George",
-     "position": "F",
-     "status": "Day-To-Day",
-     "injury": "Rest",
-     "return_date": "2026-12-13",
-     "updated": "2026-12-12T21:20Z",
-     "comment": "George (rest) is listed as questionable for Sunday's game against the Nets, Jack Simone of BostonSportsJournal.com reports."
-    },
-    {
-     "team_id": "2",
-     "team": "Boston Celtics",
-     "athlete_id": "4397424",
-     "name": "Neemias Queta",
-     "position": "C",
-     "status": "Day-To-Day",
-     "injury": "Rest",
-     "return_date": "2026-12-13",
-     "updated": "2026-12-12T21:16Z",
-     "comment": "Queta (rest) is questionable for Sunday's game in Brooklyn, Jack Simone of BostonSportsJournal.com reports."
     }
    ],
    "top_players": [
@@ -336,7 +330,7 @@
      "fg_pct": 43.5,
      "fg3_pct": 38.7,
      "ft_pct": 81.7,
-     "injury_status": "Day-To-Day"
+     "injury_status": "Out"
     },
     {
      "athlete_id": "4066354",
@@ -399,7 +393,7 @@
      "fg_pct": 60.5,
      "fg3_pct": 72.7,
      "ft_pct": 60.8,
-     "injury_status": "Day-To-Day"
+     "injury_status": "Out"
     }
    ]
   },
@@ -501,86 +495,16 @@
     }
    ]
   },
-  "prediction": {
+  "pre_game_prediction": {
    "home_points": 101.6,
    "away_points": 111.3,
    "home_margin": -9.8,
    "home_win_prob": 0.245,
-   "away_win_prob": 0.755,
    "margin_range80": [
     -27.9,
     8.3
    ],
-   "total": 212.9,
-   "total_range80": [
-    189.2,
-    236.6
-   ],
-   "sigma": 14.15,
-   "total_sigma": 18.49,
-   "factors": {
-    "team_strength": -11.9,
-    "home_court": 2.0,
-    "rest": -0.0,
-    "injuries": 0.2
-   },
-   "back_to_back": {
-    "home": false,
-    "away": false
-   },
-   "injury_impact": {
-    "home": [
-     {
-      "athlete_id": "5279130",
-      "name": "Nolan Traore",
-      "status": "Out",
-      "impact": -0.9
-     },
-     {
-      "athlete_id": "3150844",
-      "name": "Moritz Wagner",
-      "status": "Out",
-      "impact": -0.7
-     }
-    ],
-    "away": [
-     {
-      "athlete_id": "4066354",
-      "name": "Payton Pritchard",
-      "status": "Out",
-      "impact": -0.9
-     },
-     {
-      "athlete_id": "4251",
-      "name": "Paul George",
-      "status": "Day-To-Day",
-      "impact": -0.5
-     },
-     {
-      "athlete_id": "4397424",
-      "name": "Neemias Queta",
-      "status": "Day-To-Day",
-      "impact": -0.3
-     }
-    ]
-   },
-   "ratings": {
-    "home": {
-     "offense": -2.1,
-     "defense": 2.7
-    },
-    "away": {
-     "offense": -2.0,
-     "defense": -9.2
-    }
-   },
-   "vs_line": {
-    "spread": 8.5,
-    "over_under": 213.5,
-    "home_cover_prob": 0.464,
-    "over_prob": 0.487,
-    "provider": "DraftKings"
-   }
+   "total": 212.9
   }
  },
  {
@@ -593,8 +517,8 @@
   "date_kst": "2026-12-14T05:30:00+09:00",
   "odds": {
    "provider": "DraftKings",
-   "details": "OKC -4.5",
-   "spread": -4.5,
+   "details": "OKC -3.5",
+   "spread": -3.5,
    "over_under": 222.5
   },
   "home": {
@@ -647,6 +571,18 @@
    },
    "rest_days": 2,
    "injuries": [
+    {
+     "team_id": "25",
+     "team": "Oklahoma City Thunder",
+     "athlete_id": "4222252",
+     "name": "Isaiah Hartenstein",
+     "position": "C",
+     "status": "Out",
+     "injury": "Back Spasms",
+     "return_date": "2026-12-16",
+     "updated": "2026-12-13T19:23Z",
+     "comment": "Hartenstein (back) has been ruled out for Sunday's game against the Raptors."
+    },
     {
      "team_id": "25",
      "team": "Oklahoma City Thunder",
@@ -860,11 +796,11 @@
      "athlete_id": "5093267",
      "name": "Collin Murray-Boyles",
      "position": "F",
-     "status": "Day-To-Day",
-     "injury": "Not Specified Lower Leg Bruise",
-     "return_date": "2026-12-13",
-     "updated": "2026-12-12T22:18Z",
-     "comment": "Murray-Boyles is questionable for Sunday's game against the Thunder due to a shin contusion, Josh Lewenberg of TSN.ca reports."
+     "status": "Out",
+     "injury": "Left Lower Leg Bruise",
+     "return_date": "2026-12-14",
+     "updated": "2026-12-13T19:13Z",
+     "comment": "Murray-Boyles (leg) won't play in Sunday's game against Oklahoma City, Clemente Almanza of USA Today reports."
     },
     {
      "team_id": "28",
@@ -1062,19 +998,19 @@
    ]
   },
   "prediction": {
-   "home_points": 114.7,
-   "away_points": 112.5,
-   "home_margin": 2.1,
-   "home_win_prob": 0.56,
-   "away_win_prob": 0.44,
+   "home_points": 113.5,
+   "away_points": 112.0,
+   "home_margin": 1.5,
+   "home_win_prob": 0.543,
+   "away_win_prob": 0.457,
    "margin_range80": [
-    -16.0,
-    20.3
+    -16.6,
+    19.6
    ],
-   "total": 227.2,
+   "total": 225.6,
    "total_range80": [
-    203.5,
-    250.9
+    201.9,
+    249.3
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -1082,20 +1018,27 @@
     "team_strength": -0.1,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": 0.3
+    "injuries": -0.4
    },
    "back_to_back": {
     "home": false,
     "away": false
    },
    "injury_impact": {
-    "home": [],
+    "home": [
+     {
+      "athlete_id": "4222252",
+      "name": "Isaiah Hartenstein",
+      "status": "Out",
+      "impact": -1.1
+     }
+    ],
     "away": [
      {
       "athlete_id": "5093267",
       "name": "Collin Murray-Boyles",
-      "status": "Day-To-Day",
-      "impact": -0.3
+      "status": "Out",
+      "impact": -0.8
      }
     ]
    },
@@ -1110,10 +1053,10 @@
     }
    },
    "vs_line": {
-    "spread": -4.5,
+    "spread": -3.5,
     "over_under": 222.5,
-    "home_cover_prob": 0.434,
-    "over_prob": 0.6,
+    "home_cover_prob": 0.444,
+    "over_prob": 0.566,
     "provider": "DraftKings"
    }
   }
@@ -1128,8 +1071,8 @@
   "date_kst": "2026-12-14T07:00:00+09:00",
   "odds": {
    "provider": "DraftKings",
-   "details": "IND -1.5",
-   "spread": -1.5,
+   "details": "IND -2.5",
+   "spread": -2.5,
    "over_under": 218.5
   },
   "home": {
@@ -1730,9 +1673,9 @@
     }
    },
    "vs_line": {
-    "spread": -1.5,
+    "spread": -2.5,
     "over_under": 218.5,
-    "home_cover_prob": 0.43,
+    "home_cover_prob": 0.402,
     "over_prob": 0.495,
     "provider": "DraftKings"
    }
@@ -1750,7 +1693,7 @@
    "provider": "DraftKings",
    "details": "HOU -10.5",
    "spread": 10.5,
-   "over_under": 226.5
+   "over_under": 227.5
   },
   "home": {
    "id": "4",
@@ -1808,11 +1751,11 @@
      "athlete_id": "5044385",
      "name": "Leonard Miller",
      "position": "F",
-     "status": "Day-To-Day",
+     "status": "Out",
      "injury": "Illness",
-     "return_date": "2026-12-13",
-     "updated": "2026-12-12T20:40Z",
-     "comment": "Miller is questionable for Sunday's game against the Rockets due to illness."
+     "return_date": "2026-12-14",
+     "updated": "2026-12-13T18:07Z",
+     "comment": "Miller (illness) is listed as out for Sunday's game versus Houston."
     },
     {
      "team_id": "4",
@@ -2217,9 +2160,9 @@
    },
    "vs_line": {
     "spread": 10.5,
-    "over_under": 226.5,
+    "over_under": 227.5,
     "home_cover_prob": 0.541,
-    "over_prob": 0.621,
+    "over_prob": 0.6,
     "provider": "DraftKings"
    }
   }
@@ -3614,11 +3557,11 @@
      "athlete_id": "5093267",
      "name": "Collin Murray-Boyles",
      "position": "F",
-     "status": "Day-To-Day",
-     "injury": "Not Specified Lower Leg Bruise",
-     "return_date": "2026-12-13",
-     "updated": "2026-12-12T22:18Z",
-     "comment": "Murray-Boyles is questionable for Sunday's game against the Thunder due to a shin contusion, Josh Lewenberg of TSN.ca reports."
+     "status": "Out",
+     "injury": "Left Lower Leg Bruise",
+     "return_date": "2026-12-14",
+     "updated": "2026-12-13T19:13Z",
+     "comment": "Murray-Boyles (leg) won't play in Sunday's game against Oklahoma City, Clemente Almanza of USA Today reports."
     },
     {
      "team_id": "28",
@@ -3853,18 +3796,18 @@
   },
   "prediction": {
    "home_points": 106.8,
-   "away_points": 111.7,
-   "home_margin": -4.9,
-   "home_win_prob": 0.365,
-   "away_win_prob": 0.635,
+   "away_points": 111.2,
+   "home_margin": -4.4,
+   "home_win_prob": 0.378,
+   "away_win_prob": 0.622,
    "margin_range80": [
-    -23.0,
-    13.2
+    -22.5,
+    13.7
    ],
-   "total": 218.4,
+   "total": 217.9,
    "total_range80": [
-    194.7,
-    242.1
+    194.2,
+    241.6
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -3872,7 +3815,7 @@
     "team_strength": -7.2,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": 0.3
+    "injuries": 0.8
    },
    "back_to_back": {
     "home": false,
@@ -3884,8 +3827,8 @@
      {
       "athlete_id": "5093267",
       "name": "Collin Murray-Boyles",
-      "status": "Day-To-Day",
-      "impact": -0.3
+      "status": "Out",
+      "impact": -0.8
      }
     ]
    },
@@ -5152,6 +5095,30 @@
     {
      "team_id": "2",
      "team": "Boston Celtics",
+     "athlete_id": "4397424",
+     "name": "Neemias Queta",
+     "position": "C",
+     "status": "Out",
+     "injury": "Rest",
+     "return_date": "2026-12-14",
+     "updated": "2026-12-13T18:58Z",
+     "comment": "Queta (rest) is listed as out for Sunday's game versus the Nets."
+    },
+    {
+     "team_id": "2",
+     "team": "Boston Celtics",
+     "athlete_id": "4251",
+     "name": "Paul George",
+     "position": "F",
+     "status": "Out",
+     "injury": "Rest",
+     "return_date": "2026-12-14",
+     "updated": "2026-12-13T18:54Z",
+     "comment": "George (rest) is listed as out for Sunday's game versus the Nets."
+    },
+    {
+     "team_id": "2",
+     "team": "Boston Celtics",
      "athlete_id": "4066354",
      "name": "Payton Pritchard",
      "position": "G",
@@ -5160,30 +5127,6 @@
      "return_date": "2026-12-14",
      "updated": "2026-12-13T15:25Z",
      "comment": "Pritchard (personal) is listed as out for Sunday's game versus Brooklyn."
-    },
-    {
-     "team_id": "2",
-     "team": "Boston Celtics",
-     "athlete_id": "4251",
-     "name": "Paul George",
-     "position": "F",
-     "status": "Day-To-Day",
-     "injury": "Rest",
-     "return_date": "2026-12-13",
-     "updated": "2026-12-12T21:20Z",
-     "comment": "George (rest) is listed as questionable for Sunday's game against the Nets, Jack Simone of BostonSportsJournal.com reports."
-    },
-    {
-     "team_id": "2",
-     "team": "Boston Celtics",
-     "athlete_id": "4397424",
-     "name": "Neemias Queta",
-     "position": "C",
-     "status": "Day-To-Day",
-     "injury": "Rest",
-     "return_date": "2026-12-13",
-     "updated": "2026-12-12T21:16Z",
-     "comment": "Queta (rest) is questionable for Sunday's game in Brooklyn, Jack Simone of BostonSportsJournal.com reports."
     }
    ],
    "top_players": [
@@ -5227,7 +5170,7 @@
      "fg_pct": 43.5,
      "fg3_pct": 38.7,
      "ft_pct": 81.7,
-     "injury_status": "Day-To-Day"
+     "injury_status": "Out"
     },
     {
      "athlete_id": "4066354",
@@ -5290,7 +5233,7 @@
      "fg_pct": 60.5,
      "fg3_pct": 72.7,
      "ft_pct": 60.8,
-     "injury_status": "Day-To-Day"
+     "injury_status": "Out"
     }
    ]
   },
@@ -5588,19 +5531,19 @@
    ]
   },
   "prediction": {
-   "home_points": 115.0,
+   "home_points": 113.4,
    "away_points": 101.3,
-   "home_margin": 13.7,
-   "home_win_prob": 0.833,
-   "away_win_prob": 0.167,
+   "home_margin": 12.1,
+   "home_win_prob": 0.803,
+   "away_win_prob": 0.197,
    "margin_range80": [
-    -4.5,
-    31.8
+    -6.0,
+    30.2
    ],
-   "total": 216.4,
+   "total": 214.8,
    "total_range80": [
-    192.7,
-    240.1
+    191.1,
+    238.5
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -5608,7 +5551,7 @@
     "team_strength": 13.4,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": -1.8
+    "injuries": -3.3
    },
    "back_to_back": {
     "home": false,
@@ -5617,22 +5560,22 @@
    "injury_impact": {
     "home": [
      {
-      "athlete_id": "4066354",
-      "name": "Payton Pritchard",
-      "status": "Out",
-      "impact": -0.9
-     },
-     {
       "athlete_id": "4251",
       "name": "Paul George",
-      "status": "Day-To-Day",
-      "impact": -0.5
+      "status": "Out",
+      "impact": -1.4
      },
      {
       "athlete_id": "4397424",
       "name": "Neemias Queta",
-      "status": "Day-To-Day",
-      "impact": -0.3
+      "status": "Out",
+      "impact": -1.0
+     },
+     {
+      "athlete_id": "4066354",
+      "name": "Payton Pritchard",
+      "status": "Out",
+      "impact": -0.9
      }
     ],
     "away": []
@@ -5713,11 +5656,11 @@
      "athlete_id": "5044385",
      "name": "Leonard Miller",
      "position": "F",
-     "status": "Day-To-Day",
+     "status": "Out",
      "injury": "Illness",
-     "return_date": "2026-12-13",
-     "updated": "2026-12-12T20:40Z",
-     "comment": "Miller is questionable for Sunday's game against the Rockets due to illness."
+     "return_date": "2026-12-14",
+     "updated": "2026-12-13T18:07Z",
+     "comment": "Miller (illness) is listed as out for Sunday's game versus Houston."
     },
     {
      "team_id": "4",
@@ -7829,7 +7772,7 @@
      "status": "Out",
      "injury": "Back",
      "return_date": "2026-12-14",
-     "updated": "2026-12-13T17:01Z",
+     "updated": "2026-12-13T20:00Z",
      "comment": "Kennard (back) won't play in Saturday's game against Minnesota."
     },
     {
