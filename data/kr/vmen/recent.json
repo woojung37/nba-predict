@@ -1,5 +1,58 @@
 [
  {
+  "id": "213307",
+  "date": "2026-12-13T05:00:00+00:00",
+  "home": {
+   "id": 1171,
+   "name": "KAL Jumbos",
+   "ko": "대한항공"
+  },
+  "away": {
+   "id": 2100,
+   "name": "Busan OK",
+   "ko": "OK저축은행"
+  },
+  "home_score": 3,
+  "away_score": 0,
+  "sets": [
+   [
+    25,
+    19
+   ],
+   [
+    25,
+    19
+   ],
+   [
+    26,
+    24
+   ]
+  ],
+  "pre_game_prediction": {
+   "home_win_prob": 0.464,
+   "scores": {
+    "3-0": 0.111,
+    "0-3": 0.14,
+    "3-1": 0.173,
+    "1-3": 0.202,
+    "3-2": 0.18,
+    "2-3": 0.193
+   },
+   "set_win_prob": 0.48,
+   "expected_sets": 4.12,
+   "total": 177.1,
+   "total_range80": [
+    134.5,
+    219.7
+   ],
+   "total_sigma": 33.26,
+   "home_minus_1_5": 0.283,
+   "away_minus_1_5": 0.343,
+   "full_five_sets": 0.374,
+   "edge": -0.02
+  }
+ },
+ {
   "id": "213306",
   "date": "2026-12-12T05:00:00+00:00",
   "home": {
@@ -1662,63 +1715,6 @@
    "away_minus_1_5": 0.273,
    "full_five_sets": 0.373,
    "edge": 0.026
-  }
- },
- {
-  "id": "213277",
-  "date": "2026-11-08T05:00:00+00:00",
-  "home": {
-   "id": 1170,
-   "name": "Hyundai Skywalkers",
-   "ko": "현대캐피탈"
-  },
-  "away": {
-   "id": 1172,
-   "name": "KB Stars",
-   "ko": "KB손해보험"
-  },
-  "home_score": 3,
-  "away_score": 1,
-  "sets": [
-   [
-    23,
-    25
-   ],
-   [
-    25,
-    19
-   ],
-   [
-    34,
-    32
-   ],
-   [
-    25,
-    10
-   ]
-  ],
-  "pre_game_prediction": {
-   "home_win_prob": 0.66,
-   "scores": {
-    "3-0": 0.205,
-    "0-3": 0.069,
-    "3-1": 0.252,
-    "1-3": 0.122,
-    "3-2": 0.203,
-    "2-3": 0.148
-   },
-   "set_win_prob": 0.59,
-   "expected_sets": 4.08,
-   "total": 175.0,
-   "total_range80": [
-    132.4,
-    217.7
-   ],
-   "total_sigma": 33.26,
-   "home_minus_1_5": 0.457,
-   "away_minus_1_5": 0.191,
-   "full_five_sets": 0.351,
-   "edge": 0.093
   }
  }
 ]
