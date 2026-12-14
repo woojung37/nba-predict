@@ -7648,20 +7648,20 @@
   "date": "2026-12-13T20:00Z",
   "season": 2027,
   "season_type": 2,
-  "state": "in",
-  "completed": false,
-  "status": "STATUS_HALFTIME",
+  "state": "post",
+  "completed": true,
+  "status": "STATUS_FINAL",
   "neutral": false,
   "venue": "Barclays Center",
   "home": {
    "id": "17",
    "abbr": "BKN",
-   "score": 55
+   "score": 105
   },
   "away": {
    "id": "2",
    "abbr": "BOS",
-   "score": 47
+   "score": 115
   }
  },
  {
@@ -7669,20 +7669,20 @@
   "date": "2026-12-13T20:30Z",
   "season": 2027,
   "season_type": 2,
-  "state": "in",
-  "completed": false,
-  "status": "STATUS_IN_PROGRESS",
+  "state": "post",
+  "completed": true,
+  "status": "STATUS_FINAL",
   "neutral": false,
   "venue": "Paycom Center",
   "home": {
    "id": "25",
    "abbr": "OKC",
-   "score": 37
+   "score": 116
   },
   "away": {
    "id": "28",
    "abbr": "TOR",
-   "score": 35
+   "score": 110
   }
  },
  {
@@ -7690,26 +7690,20 @@
   "date": "2026-12-13T22:00Z",
   "season": 2027,
   "season_type": 2,
-  "state": "pre",
-  "completed": false,
-  "status": "STATUS_SCHEDULED",
+  "state": "post",
+  "completed": true,
+  "status": "STATUS_FINAL",
   "neutral": false,
   "venue": "Gainbridge Fieldhouse",
   "home": {
    "id": "11",
    "abbr": "IND",
-   "score": null
+   "score": 122
   },
   "away": {
    "id": "8",
    "abbr": "DET",
-   "score": null
-  },
-  "odds": {
-   "provider": "DraftKings",
-   "details": "DET -1.5",
-   "spread": 1.5,
-   "over_under": 216.5
+   "score": 108
   }
  },
  {
@@ -7717,26 +7711,20 @@
   "date": "2026-12-13T23:00Z",
   "season": 2027,
   "season_type": 2,
-  "state": "pre",
-  "completed": false,
-  "status": "STATUS_SCHEDULED",
+  "state": "post",
+  "completed": true,
+  "status": "STATUS_FINAL",
   "neutral": false,
   "venue": "United Center",
   "home": {
    "id": "4",
    "abbr": "CHI",
-   "score": null
+   "score": 115
   },
   "away": {
    "id": "10",
    "abbr": "HOU",
-   "score": null
-  },
-  "odds": {
-   "provider": "DraftKings",
-   "details": "HOU -10.5",
-   "spread": 10.5,
-   "over_under": 227.5
+   "score": 107
   }
  },
  {
@@ -7744,26 +7732,20 @@
   "date": "2026-12-14T00:00Z",
   "season": 2027,
   "season_type": 2,
-  "state": "pre",
-  "completed": false,
-  "status": "STATUS_SCHEDULED",
+  "state": "post",
+  "completed": true,
+  "status": "STATUS_FINAL",
   "neutral": false,
   "venue": "Frost Bank Center",
   "home": {
    "id": "24",
    "abbr": "SA",
-   "score": null
+   "score": 111
   },
   "away": {
    "id": "12",
    "abbr": "LAC",
-   "score": null
-  },
-  "odds": {
-   "provider": "DraftKings",
-   "details": "SA -6.5",
-   "spread": -6.5,
-   "over_under": 220.5
+   "score": 106
   }
  },
  {
@@ -7771,26 +7753,20 @@
   "date": "2026-12-14T02:00Z",
   "season": 2027,
   "season_type": 2,
-  "state": "pre",
+  "state": "in",
   "completed": false,
-  "status": "STATUS_SCHEDULED",
+  "status": "STATUS_IN_PROGRESS",
   "neutral": false,
   "venue": "Golden 1 Center",
   "home": {
    "id": "23",
    "abbr": "SAC",
-   "score": null
+   "score": 45
   },
   "away": {
    "id": "3",
    "abbr": "NO",
-   "score": null
-  },
-  "odds": {
-   "provider": "DraftKings",
-   "details": "NO -4.5",
-   "spread": 4.5,
-   "over_under": 230.5
+   "score": 62
   }
  },
  {
@@ -7812,6 +7788,12 @@
    "id": "28",
    "abbr": "TOR",
    "score": null
+  },
+  "odds": {
+   "provider": "Draft Kings",
+   "details": "TOR -1.5",
+   "spread": 1.5,
+   "over_under": 210.5
   }
  },
  {
@@ -7854,6 +7836,12 @@
    "id": "20",
    "abbr": "PHI",
    "score": null
+  },
+  "odds": {
+   "provider": "Draft Kings",
+   "details": "PHI -2.5",
+   "spread": 2.5,
+   "over_under": 210.5
   }
  },
  {
@@ -7938,6 +7926,12 @@
    "id": "9",
    "abbr": "GS",
    "score": null
+  },
+  "odds": {
+   "provider": "Draft Kings",
+   "details": "GS -1.5",
+   "spread": 1.5,
+   "over_under": 224.5
   }
  },
  {
