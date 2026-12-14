@@ -8,7 +8,7 @@
   "venue": "Spectrum Center",
   "date_kst": "2026-12-15T09:00:00+09:00",
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "TOR -1.5",
    "spread": 1.5,
    "over_under": 211.5
@@ -240,11 +240,11 @@
      "athlete_id": "5093267",
      "name": "Collin Murray-Boyles",
      "position": "F",
-     "status": "Day-To-Day",
+     "status": "Out",
      "injury": "Left Lower Leg Bruise",
-     "return_date": "2026-12-14",
-     "updated": "2026-12-14T17:56Z",
-     "comment": "Murray-Boyles is questionable for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports."
+     "return_date": "2026-12-16",
+     "updated": "2026-12-14T22:38Z",
+     "comment": "Murray-Boyles (leg) has been ruled out for Monday's game against the Hornets, Sam Perley of the Hornets' official site reports."
     },
     {
      "team_id": "28",
@@ -479,18 +479,18 @@
   },
   "prediction": {
    "home_points": 106.9,
-   "away_points": 106.8,
-   "home_margin": 0.1,
-   "home_win_prob": 0.504,
-   "away_win_prob": 0.496,
+   "away_points": 106.3,
+   "home_margin": 0.6,
+   "home_win_prob": 0.518,
+   "away_win_prob": 0.482,
    "margin_range80": [
-    -18.0,
-    18.3
+    -17.5,
+    18.8
    ],
-   "total": 213.7,
+   "total": 213.2,
    "total_range80": [
-    190.0,
-    237.4
+    189.5,
+    236.9
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -498,7 +498,7 @@
     "team_strength": -7.0,
     "home_court": 2.0,
     "rest": 3.0,
-    "injuries": 2.1
+    "injuries": 2.6
    },
    "back_to_back": {
     "home": false,
@@ -516,8 +516,8 @@
      {
       "athlete_id": "5093267",
       "name": "Collin Murray-Boyles",
-      "status": "Day-To-Day",
-      "impact": -0.3
+      "status": "Out",
+      "impact": -0.8
      }
     ]
    },
@@ -534,9 +534,9 @@
    "vs_line": {
     "spread": 1.5,
     "over_under": 211.5,
-    "home_cover_prob": 0.546,
-    "over_prob": 0.548,
-    "provider": "Draft Kings"
+    "home_cover_prob": 0.56,
+    "over_prob": 0.537,
+    "provider": "DraftKings"
    }
   }
  },
@@ -549,7 +549,7 @@
   "venue": "Little Caesars Arena",
   "date_kst": "2026-12-15T09:00:00+09:00",
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "DET -9.5",
    "spread": -9.5,
    "over_under": 213.5
@@ -607,6 +607,18 @@
     {
      "team_id": "8",
      "team": "Detroit Pistons",
+     "athlete_id": "4433621",
+     "name": "Jalen Duren",
+     "position": "C",
+     "status": "Out",
+     "injury": "Left Ankle Sprain",
+     "return_date": "2026-12-16",
+     "updated": "2026-12-14T22:39Z",
+     "comment": "Duren (hamstring/ankle) is listed as out for Monday's game versus Brooklyn."
+    },
+    {
+     "team_id": "8",
+     "team": "Detroit Pistons",
      "athlete_id": "2596112",
      "name": "Javonte Green",
      "position": "G",
@@ -627,18 +639,6 @@
      "return_date": "2026-12-16",
      "updated": "2026-12-14T18:23Z",
      "comment": "Reed (ankle) has been ruled out for Monday's game against the Nets."
-    },
-    {
-     "team_id": "8",
-     "team": "Detroit Pistons",
-     "athlete_id": "4433621",
-     "name": "Jalen Duren",
-     "position": "C",
-     "status": "Out",
-     "injury": "Left Ankle Sprain",
-     "return_date": "2026-12-16",
-     "updated": "2026-12-14T18:20Z",
-     "comment": "Duren (hamstring, ankle) is doubtful for Monday's game against the Nets."
     },
     {
      "team_id": "8",
@@ -1150,7 +1150,7 @@
     "over_under": 213.5,
     "home_cover_prob": 0.537,
     "over_prob": 0.396,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    }
   }
  },
@@ -1163,9 +1163,9 @@
   "venue": "Kia Center",
   "date_kst": "2026-12-15T09:00:00+09:00",
   "odds": {
-   "provider": "Draft Kings",
-   "details": "PHI -2.5",
-   "spread": 2.5,
+   "provider": "DraftKings",
+   "details": "PHI -1.5",
+   "spread": 1.5,
    "over_under": 210.5
   },
   "home": {
@@ -1468,8 +1468,8 @@
      "name": "Dominick Barlow",
      "position": "F",
      "status": "Day-To-Day",
-     "injury": "Right Knee Sprain",
-     "return_date": "2026-12-14",
+     "injury": null,
+     "return_date": null,
      "updated": "2026-12-13T22:16Z",
      "comment": "Barlow (knee) is listed as probable for Monday's game against the Magic."
     },
@@ -1778,11 +1778,11 @@
     }
    },
    "vs_line": {
-    "spread": 2.5,
+    "spread": 1.5,
     "over_under": 210.5,
-    "home_cover_prob": 0.608,
+    "home_cover_prob": 0.581,
     "over_prob": 0.541,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    }
   }
  },
@@ -1795,7 +1795,7 @@
   "venue": "TD Garden",
   "date_kst": "2026-12-15T09:30:00+09:00",
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "BOS -8.5",
    "spread": -8.5,
    "over_under": 212.5
@@ -2048,18 +2048,6 @@
     {
      "team_id": "27",
      "team": "Washington Wizards",
-     "athlete_id": "5174563",
-     "name": "Kyshawn George",
-     "position": "F",
-     "status": "Day-To-Day",
-     "injury": "Left Wrist Bruise",
-     "return_date": "2026-12-14",
-     "updated": "2026-12-13T21:58Z",
-     "comment": "George (wrist) is listed as questionable for Monday's game against the Celtics."
-    },
-    {
-     "team_id": "27",
-     "team": "Washington Wizards",
      "athlete_id": "4997537",
      "name": "Tristan Vukcevic",
      "position": "F",
@@ -2135,7 +2123,7 @@
      "fg_pct": 47.1,
      "fg3_pct": 40.9,
      "ft_pct": 79.1,
-     "injury_status": "Day-To-Day"
+     "injury_status": null
     },
     {
      "athlete_id": "4277905",
@@ -2302,18 +2290,18 @@
   },
   "prediction": {
    "home_points": 110.2,
-   "away_points": 101.1,
-   "home_margin": 9.1,
-   "home_win_prob": 0.74,
-   "away_win_prob": 0.26,
+   "away_points": 101.7,
+   "home_margin": 8.6,
+   "home_win_prob": 0.728,
+   "away_win_prob": 0.272,
    "margin_range80": [
-    -9.0,
-    27.2
+    -9.5,
+    26.7
    ],
-   "total": 211.4,
+   "total": 211.9,
    "total_range80": [
-    187.7,
-    235.1
+    188.2,
+    235.6
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -2321,7 +2309,7 @@
     "team_strength": 13.4,
     "home_court": 2.0,
     "rest": -3.0,
-    "injuries": -3.3
+    "injuries": -3.9
    },
    "back_to_back": {
     "home": true,
@@ -2348,14 +2336,7 @@
       "impact": -0.1
      }
     ],
-    "away": [
-     {
-      "athlete_id": "5174563",
-      "name": "Kyshawn George",
-      "status": "Day-To-Day",
-      "impact": -0.5
-     }
-    ]
+    "away": []
    },
    "ratings": {
     "home": {
@@ -2370,9 +2351,9 @@
    "vs_line": {
     "spread": -8.5,
     "over_under": 212.5,
-    "home_cover_prob": 0.517,
-    "over_prob": 0.476,
-    "provider": "Draft Kings"
+    "home_cover_prob": 0.503,
+    "over_prob": 0.487,
+    "provider": "DraftKings"
    }
   }
  },
@@ -2385,10 +2366,10 @@
   "venue": "United Center",
   "date_kst": "2026-12-15T10:00:00+09:00",
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "MIA -8.5",
    "spread": 8.5,
-   "over_under": 234.5
+   "over_under": 233.5
   },
   "home": {
    "id": "4",
@@ -2446,11 +2427,11 @@
      "athlete_id": "5044385",
      "name": "Leonard Miller",
      "position": "F",
-     "status": "Day-To-Day",
+     "status": "Out",
      "injury": "Illness",
      "return_date": "2026-12-16",
-     "updated": "2026-12-14T16:57Z",
-     "comment": "Miller (illness) is doubtful for Monday's game against the Heat."
+     "updated": "2026-12-14T21:58Z",
+     "comment": "Miller (illness) has been ruled out for Monday's game against the Heat."
     },
     {
      "team_id": "4",
@@ -2872,10 +2853,10 @@
    },
    "vs_line": {
     "spread": 8.5,
-    "over_under": 234.5,
+    "over_under": 233.5,
     "home_cover_prob": 0.577,
-    "over_prob": 0.576,
-    "provider": "Draft Kings"
+    "over_prob": 0.597,
+    "provider": "DraftKings"
    }
   }
  },
@@ -2888,9 +2869,9 @@
   "venue": "American Airlines Center",
   "date_kst": "2026-12-15T10:00:00+09:00",
   "odds": {
-   "provider": "Draft Kings",
-   "details": "DAL -6.5",
-   "spread": -6.5,
+   "provider": "DraftKings",
+   "details": "DAL -7.5",
+   "spread": -7.5,
    "over_under": 232.5
   },
   "home": {
@@ -2949,23 +2930,11 @@
      "athlete_id": "6442",
      "name": "Kyrie Irving",
      "position": "G",
-     "status": "Day-To-Day",
+     "status": "Out",
      "injury": "Left Thumb Not Specified",
-     "return_date": "2026-12-14",
-     "updated": "2026-12-13T23:28Z",
-     "comment": "Irving (thumb) is doubtful for Monday's game against the Bucks."
-    },
-    {
-     "team_id": "6",
-     "team": "Dallas Mavericks",
-     "athlete_id": "4701208",
-     "name": "Moussa Cisse",
-     "position": "C",
-     "status": "Day-To-Day",
-     "injury": "Right Shoulder Sprain",
-     "return_date": "2026-12-14",
-     "updated": "2026-12-13T23:25Z",
-     "comment": "Cisse (shoulder) is questionable to play in Monday's game against the Bucks."
+     "return_date": "2026-12-16",
+     "updated": "2026-12-14T23:04Z",
+     "comment": "Irving (thumb) has been ruled out for Monday's game against Milwaukee."
     },
     {
      "team_id": "6",
@@ -3057,7 +3026,7 @@
      "fg_pct": 42.5,
      "fg3_pct": 32.7,
      "ft_pct": 88.2,
-     "injury_status": "Day-To-Day"
+     "injury_status": "Out"
     },
     {
      "athlete_id": "4278078",
@@ -3382,19 +3351,19 @@
    ]
   },
   "prediction": {
-   "home_points": 121.4,
+   "home_points": 120.0,
    "away_points": 110.4,
-   "home_margin": 11.0,
-   "home_win_prob": 0.782,
-   "away_win_prob": 0.218,
+   "home_margin": 9.6,
+   "home_win_prob": 0.752,
+   "away_win_prob": 0.248,
    "margin_range80": [
-    -7.1,
-    29.2
+    -8.5,
+    27.8
    ],
-   "total": 231.8,
+   "total": 230.4,
    "total_range80": [
-    208.1,
-    255.5
+    206.7,
+    254.1
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -3402,7 +3371,7 @@
     "team_strength": 7.3,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": 1.7
+    "injuries": 0.3
    },
    "back_to_back": {
     "home": false,
@@ -3413,8 +3382,8 @@
      {
       "athlete_id": "6442",
       "name": "Kyrie Irving",
-      "status": "Day-To-Day",
-      "impact": -0.8
+      "status": "Out",
+      "impact": -2.2
      }
     ],
     "away": [
@@ -3449,11 +3418,11 @@
     }
    },
    "vs_line": {
-    "spread": -6.5,
+    "spread": -7.5,
     "over_under": 232.5,
-    "home_cover_prob": 0.626,
-    "over_prob": 0.485,
-    "provider": "Draft Kings"
+    "home_cover_prob": 0.56,
+    "over_prob": 0.455,
+    "provider": "DraftKings"
    }
   }
  },
@@ -3466,10 +3435,10 @@
   "venue": "FedExForum",
   "date_kst": "2026-12-15T10:00:00+09:00",
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "MEM -1.5",
    "spread": -1.5,
-   "over_under": 225.5
+   "over_under": 224.5
   },
   "home": {
    "id": "29",
@@ -4070,10 +4039,10 @@
    },
    "vs_line": {
     "spread": -1.5,
-    "over_under": 225.5,
+    "over_under": 224.5,
     "home_cover_prob": 0.531,
-    "over_prob": 0.443,
-    "provider": "Draft Kings"
+    "over_prob": 0.465,
+    "provider": "DraftKings"
    }
   }
  },
@@ -4086,10 +4055,10 @@
   "venue": "Toyota Center (Houston)",
   "date_kst": "2026-12-15T10:30:00+09:00",
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "HOU -3.5",
    "spread": -3.5,
-   "over_under": 213.5
+   "over_under": 215.5
   },
   "home": {
    "id": "10",
@@ -4606,10 +4575,10 @@
    },
    "vs_line": {
     "spread": -3.5,
-    "over_under": 213.5,
+    "over_under": 215.5,
     "home_cover_prob": 0.401,
-    "over_prob": 0.43,
-    "provider": "Draft Kings"
+    "over_prob": 0.388,
+    "provider": "DraftKings"
    }
   }
  },
@@ -4622,7 +4591,7 @@
   "venue": "Mortgage Matchup Center",
   "date_kst": "2026-12-15T11:00:00+09:00",
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "PHX -1.5",
    "spread": -1.5,
    "over_under": 222.5
@@ -4686,7 +4655,7 @@
      "status": "Out",
      "injury": "Back",
      "return_date": "2026-12-16",
-     "updated": "2026-12-14T20:50Z",
+     "updated": "2026-12-14T23:03Z",
      "comment": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports."
     },
     {
@@ -4892,7 +4861,7 @@
      "position": "F",
      "status": "Out",
      "injury": "Left Ankle Sprain",
-     "return_date": "2026-12-17",
+     "return_date": "2026-12-26",
      "updated": "2026-12-14T00:06Z",
      "comment": "Johnson (ankle) won't play in Monday's game against the Suns."
     },
@@ -5193,7 +5162,7 @@
     "over_under": 222.5,
     "home_cover_prob": 0.492,
     "over_prob": 0.523,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    }
   }
  },
@@ -5206,10 +5175,10 @@
   "venue": "Delta Center",
   "date_kst": "2026-12-15T11:00:00+09:00",
   "odds": {
-   "provider": "Draft Kings",
-   "details": "MIN -4.5",
-   "spread": 4.5,
-   "over_under": 226.5
+   "provider": "DraftKings",
+   "details": "MIN -5.5",
+   "spread": 5.5,
+   "over_under": 228.5
   },
   "home": {
    "id": "26",
@@ -5784,11 +5753,11 @@
     }
    },
    "vs_line": {
-    "spread": 4.5,
-    "over_under": 226.5,
-    "home_cover_prob": 0.551,
-    "over_prob": 0.515,
-    "provider": "Draft Kings"
+    "spread": 5.5,
+    "over_under": 228.5,
+    "home_cover_prob": 0.579,
+    "over_prob": 0.472,
+    "provider": "DraftKings"
    }
   }
  },
@@ -5801,10 +5770,10 @@
   "venue": "crypto.com Arena",
   "date_kst": "2026-12-15T12:00:00+09:00",
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "LAL -7.5",
    "spread": -7.5,
-   "over_under": 226.5
+   "over_under": 225.5
   },
   "home": {
    "id": "13",
@@ -5856,6 +5825,18 @@
    },
    "rest_days": 3,
    "injuries": [
+    {
+     "team_id": "13",
+     "team": "Los Angeles Lakers",
+     "athlete_id": "4683774",
+     "name": "Bronny James",
+     "position": "G",
+     "status": "Out",
+     "injury": "Illness",
+     "return_date": "2026-12-16",
+     "updated": "2026-12-14T21:04Z",
+     "comment": "James (illness) has been ruled out for Monday's game against the Pelicans, Trevor Lane of LakersNation.com reports."
+    },
     {
      "team_id": "13",
      "team": "Los Angeles Lakers",
@@ -6036,8 +6017,8 @@
      "status": "Out",
      "injury": "Left Foot Plantar Fasciitis",
      "return_date": "2026-12-16",
-     "updated": "2026-12-14T01:08Z",
-     "comment": "Mathurin (foot) is out for Sunday's game against the Kings."
+     "updated": "2026-12-14T20:51Z",
+     "comment": "Mathurin (foot) has been ruled out for Monday's game against the Lakers."
     },
     {
      "team_id": "3",
@@ -6048,8 +6029,8 @@
      "status": "Out",
      "injury": "Left Achilles Soreness",
      "return_date": "2026-12-16",
-     "updated": "2026-12-14T01:07Z",
-     "comment": "Matkovic (Achilles) has been ruled out for Sunday's game against the Kings."
+     "updated": "2026-12-14T20:48Z",
+     "comment": "Matkovic (Achilles) has been ruled out for Monday's game against the Lakers."
     }
    ],
    "top_players": [
@@ -6308,10 +6289,10 @@
    },
    "vs_line": {
     "spread": -7.5,
-    "over_under": 226.5,
+    "over_under": 225.5,
     "home_cover_prob": 0.525,
-    "over_prob": 0.548,
-    "provider": "Draft Kings"
+    "over_prob": 0.569,
+    "provider": "DraftKings"
    }
   }
  },
@@ -6381,9 +6362,9 @@
      "position": "F",
      "status": "Out",
      "injury": "Back",
-     "return_date": "2026-12-15",
-     "updated": "2026-11-30T18:16Z",
-     "comment": "Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury."
+     "return_date": "2027-01-06",
+     "updated": "2026-12-14T22:05Z",
+     "comment": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs."
     }
    ],
    "top_players": [
@@ -6547,6 +6528,42 @@
     {
      "team_id": "24",
      "team": "San Antonio Spurs",
+     "athlete_id": "5037871",
+     "name": "Dylan Harper",
+     "position": "G",
+     "status": "Day-To-Day",
+     "injury": "Right Ankle Soreness",
+     "return_date": "2026-12-15",
+     "updated": "2026-12-14T22:32Z",
+     "comment": "Harper (ankle) is questionable for Tuesday's game versus Cleveland, Jared Weiss of The Athletic reports."
+    },
+    {
+     "team_id": "24",
+     "team": "San Antonio Spurs",
+     "athlete_id": "3064560",
+     "name": "Luke Kornet",
+     "position": "C",
+     "status": "Out",
+     "injury": "Personal",
+     "return_date": "2026-12-16",
+     "updated": "2026-12-14T22:28Z",
+     "comment": "Kornet (personal) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports."
+    },
+    {
+     "team_id": "24",
+     "team": "San Antonio Spurs",
+     "athlete_id": "5101845",
+     "name": "Jayden Quaintance",
+     "position": "F",
+     "status": "Out",
+     "injury": "Right Knee Surgery",
+     "return_date": "2027-01-01",
+     "updated": "2026-12-14T22:27Z",
+     "comment": "Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports."
+    },
+    {
+     "team_id": "24",
+     "team": "San Antonio Spurs",
      "athlete_id": "4066259",
      "name": "De'Aaron Fox",
      "position": "G",
@@ -6559,18 +6576,6 @@
     {
      "team_id": "24",
      "team": "San Antonio Spurs",
-     "athlete_id": "5037871",
-     "name": "Dylan Harper",
-     "position": "G",
-     "status": "Day-To-Day",
-     "injury": "Right Ankle Soreness",
-     "return_date": "2026-12-15",
-     "updated": "2026-12-14T15:17Z",
-     "comment": "Harper (ankle) has been ruled out for Sunday's game against the Clippers, Ohm Youngmisuk of ESPN.com reports."
-    },
-    {
-     "team_id": "24",
-     "team": "San Antonio Spurs",
      "athlete_id": "4395723",
      "name": "Keldon Johnson",
      "position": "F",
@@ -6579,18 +6584,6 @@
      "return_date": "2027-01-01",
      "updated": "2026-12-10T16:22Z",
      "comment": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports."
-    },
-    {
-     "team_id": "24",
-     "team": "San Antonio Spurs",
-     "athlete_id": "5101845",
-     "name": "Jayden Quaintance",
-     "position": "F",
-     "status": "Out",
-     "injury": "Right Knee Surgery",
-     "return_date": "2026-12-15",
-     "updated": "2026-12-03T23:20Z",
-     "comment": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks."
     }
    ],
    "top_players": [
@@ -6765,18 +6758,18 @@
   },
   "prediction": {
    "home_points": 109.8,
-   "away_points": 116.1,
+   "away_points": 116.0,
    "home_margin": -6.3,
-   "home_win_prob": 0.327,
-   "away_win_prob": 0.673,
+   "home_win_prob": 0.329,
+   "away_win_prob": 0.671,
    "margin_range80": [
-    -24.5,
-    11.8
+    -24.4,
+    11.9
    ],
-   "total": 225.9,
+   "total": 225.8,
    "total_range80": [
-    202.2,
-    249.6
+    202.1,
+    249.5
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -6810,6 +6803,12 @@
       "name": "Keldon Johnson",
       "status": "Out",
       "impact": -0.5
+     },
+     {
+      "athlete_id": "3064560",
+      "name": "Luke Kornet",
+      "status": "Out",
+      "impact": -0.1
      }
     ]
    },
@@ -7621,18 +7620,6 @@
     {
      "team_id": "27",
      "team": "Washington Wizards",
-     "athlete_id": "5174563",
-     "name": "Kyshawn George",
-     "position": "F",
-     "status": "Day-To-Day",
-     "injury": "Left Wrist Bruise",
-     "return_date": "2026-12-14",
-     "updated": "2026-12-13T21:58Z",
-     "comment": "George (wrist) is listed as questionable for Monday's game against the Celtics."
-    },
-    {
-     "team_id": "27",
-     "team": "Washington Wizards",
      "athlete_id": "4997537",
      "name": "Tristan Vukcevic",
      "position": "F",
@@ -7708,7 +7695,7 @@
      "fg_pct": 47.1,
      "fg3_pct": 40.9,
      "ft_pct": 79.1,
-     "injury_status": "Day-To-Day"
+     "injury_status": null
     },
     {
      "athlete_id": "4277905",
@@ -7875,18 +7862,18 @@
   },
   "prediction": {
    "home_points": 113.2,
-   "away_points": 101.1,
-   "home_margin": 12.1,
-   "home_win_prob": 0.804,
-   "away_win_prob": 0.196,
+   "away_points": 101.7,
+   "home_margin": 11.6,
+   "home_win_prob": 0.794,
+   "away_win_prob": 0.206,
    "margin_range80": [
-    -6.0,
-    30.2
+    -6.5,
+    29.7
    ],
-   "total": 214.4,
+   "total": 214.9,
    "total_range80": [
-    190.7,
-    238.1
+    191.2,
+    238.6
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -7894,7 +7881,7 @@
     "team_strength": 13.4,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": -3.3
+    "injuries": -3.9
    },
    "back_to_back": {
     "home": false,
@@ -7921,14 +7908,7 @@
       "impact": -0.1
      }
     ],
-    "away": [
-     {
-      "athlete_id": "5174563",
-      "name": "Kyshawn George",
-      "status": "Day-To-Day",
-      "impact": -0.5
-     }
-    ]
+    "away": []
    },
    "ratings": {
     "home": {
@@ -8479,6 +8459,18 @@
     {
      "team_id": "8",
      "team": "Detroit Pistons",
+     "athlete_id": "4433621",
+     "name": "Jalen Duren",
+     "position": "C",
+     "status": "Out",
+     "injury": "Left Ankle Sprain",
+     "return_date": "2026-12-16",
+     "updated": "2026-12-14T22:39Z",
+     "comment": "Duren (hamstring/ankle) is listed as out for Monday's game versus Brooklyn."
+    },
+    {
+     "team_id": "8",
+     "team": "Detroit Pistons",
      "athlete_id": "2596112",
      "name": "Javonte Green",
      "position": "G",
@@ -8499,18 +8491,6 @@
      "return_date": "2026-12-16",
      "updated": "2026-12-14T18:23Z",
      "comment": "Reed (ankle) has been ruled out for Monday's game against the Nets."
-    },
-    {
-     "team_id": "8",
-     "team": "Detroit Pistons",
-     "athlete_id": "4433621",
-     "name": "Jalen Duren",
-     "position": "C",
-     "status": "Out",
-     "injury": "Left Ankle Sprain",
-     "return_date": "2026-12-16",
-     "updated": "2026-12-14T18:20Z",
-     "comment": "Duren (hamstring, ankle) is doubtful for Monday's game against the Nets."
     },
     {
      "team_id": "8",
@@ -8704,7 +8684,7 @@
      "status": "Out",
      "injury": "Back",
      "return_date": "2026-12-16",
-     "updated": "2026-12-14T20:50Z",
+     "updated": "2026-12-14T23:03Z",
      "comment": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports."
     },
     {
@@ -9809,9 +9789,9 @@
      "position": "F",
      "status": "Out",
      "injury": "Back",
-     "return_date": "2026-12-15",
-     "updated": "2026-11-30T18:16Z",
-     "comment": "Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury."
+     "return_date": "2027-01-06",
+     "updated": "2026-12-14T22:05Z",
+     "comment": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs."
     }
    ],
    "top_players": [
@@ -10329,23 +10309,11 @@
      "athlete_id": "6442",
      "name": "Kyrie Irving",
      "position": "G",
-     "status": "Day-To-Day",
+     "status": "Out",
      "injury": "Left Thumb Not Specified",
-     "return_date": "2026-12-14",
-     "updated": "2026-12-13T23:28Z",
-     "comment": "Irving (thumb) is doubtful for Monday's game against the Bucks."
-    },
-    {
-     "team_id": "6",
-     "team": "Dallas Mavericks",
-     "athlete_id": "4701208",
-     "name": "Moussa Cisse",
-     "position": "C",
-     "status": "Day-To-Day",
-     "injury": "Right Shoulder Sprain",
-     "return_date": "2026-12-14",
-     "updated": "2026-12-13T23:25Z",
-     "comment": "Cisse (shoulder) is questionable to play in Monday's game against the Bucks."
+     "return_date": "2026-12-16",
+     "updated": "2026-12-14T23:04Z",
+     "comment": "Irving (thumb) has been ruled out for Monday's game against Milwaukee."
     },
     {
      "team_id": "6",
@@ -10437,7 +10405,7 @@
      "fg_pct": 42.5,
      "fg3_pct": 32.7,
      "ft_pct": 88.2,
-     "injury_status": "Day-To-Day"
+     "injury_status": "Out"
     },
     {
      "athlete_id": "4278078",
@@ -10586,18 +10554,18 @@
   },
   "prediction": {
    "home_points": 110.3,
-   "away_points": 115.4,
-   "home_margin": -5.0,
-   "home_win_prob": 0.361,
-   "away_win_prob": 0.639,
+   "away_points": 114.0,
+   "home_margin": -3.7,
+   "home_win_prob": 0.398,
+   "away_win_prob": 0.602,
    "margin_range80": [
-    -23.2,
-    13.1
+    -21.8,
+    14.5
    ],
-   "total": 225.7,
+   "total": 224.3,
    "total_range80": [
-    202.0,
-    249.4
+    200.6,
+    248.0
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -10605,7 +10573,7 @@
     "team_strength": -4.3,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": -2.8
+    "injuries": -1.4
    },
    "back_to_back": {
     "home": false,
@@ -10636,8 +10604,8 @@
      {
       "athlete_id": "6442",
       "name": "Kyrie Irving",
-      "status": "Day-To-Day",
-      "impact": -0.8
+      "status": "Out",
+      "impact": -2.2
      }
     ]
    },
@@ -10717,11 +10685,11 @@
      "athlete_id": "5093267",
      "name": "Collin Murray-Boyles",
      "position": "F",
-     "status": "Day-To-Day",
+     "status": "Out",
      "injury": "Left Lower Leg Bruise",
-     "return_date": "2026-12-14",
-     "updated": "2026-12-14T17:56Z",
-     "comment": "Murray-Boyles is questionable for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports."
+     "return_date": "2026-12-16",
+     "updated": "2026-12-14T22:38Z",
+     "comment": "Murray-Boyles (leg) has been ruled out for Monday's game against the Hornets, Sam Perley of the Hornets' official site reports."
     },
     {
      "team_id": "28",
@@ -10909,6 +10877,42 @@
     {
      "team_id": "24",
      "team": "San Antonio Spurs",
+     "athlete_id": "5037871",
+     "name": "Dylan Harper",
+     "position": "G",
+     "status": "Day-To-Day",
+     "injury": "Right Ankle Soreness",
+     "return_date": "2026-12-15",
+     "updated": "2026-12-14T22:32Z",
+     "comment": "Harper (ankle) is questionable for Tuesday's game versus Cleveland, Jared Weiss of The Athletic reports."
+    },
+    {
+     "team_id": "24",
+     "team": "San Antonio Spurs",
+     "athlete_id": "3064560",
+     "name": "Luke Kornet",
+     "position": "C",
+     "status": "Out",
+     "injury": "Personal",
+     "return_date": "2026-12-16",
+     "updated": "2026-12-14T22:28Z",
+     "comment": "Kornet (personal) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports."
+    },
+    {
+     "team_id": "24",
+     "team": "San Antonio Spurs",
+     "athlete_id": "5101845",
+     "name": "Jayden Quaintance",
+     "position": "F",
+     "status": "Out",
+     "injury": "Right Knee Surgery",
+     "return_date": "2027-01-01",
+     "updated": "2026-12-14T22:27Z",
+     "comment": "Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports."
+    },
+    {
+     "team_id": "24",
+     "team": "San Antonio Spurs",
      "athlete_id": "4066259",
      "name": "De'Aaron Fox",
      "position": "G",
@@ -10921,18 +10925,6 @@
     {
      "team_id": "24",
      "team": "San Antonio Spurs",
-     "athlete_id": "5037871",
-     "name": "Dylan Harper",
-     "position": "G",
-     "status": "Day-To-Day",
-     "injury": "Right Ankle Soreness",
-     "return_date": "2026-12-15",
-     "updated": "2026-12-14T15:17Z",
-     "comment": "Harper (ankle) has been ruled out for Sunday's game against the Clippers, Ohm Youngmisuk of ESPN.com reports."
-    },
-    {
-     "team_id": "24",
-     "team": "San Antonio Spurs",
      "athlete_id": "4395723",
      "name": "Keldon Johnson",
      "position": "F",
@@ -10941,18 +10933,6 @@
      "return_date": "2027-01-01",
      "updated": "2026-12-10T16:22Z",
      "comment": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports."
-    },
-    {
-     "team_id": "24",
-     "team": "San Antonio Spurs",
-     "athlete_id": "5101845",
-     "name": "Jayden Quaintance",
-     "position": "F",
-     "status": "Out",
-     "injury": "Right Knee Surgery",
-     "return_date": "2026-12-15",
-     "updated": "2026-12-03T23:20Z",
-     "comment": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks."
     }
    ],
    "top_players": [
@@ -11135,19 +11115,19 @@
    ]
   },
   "prediction": {
-   "home_points": 109.2,
+   "home_points": 108.7,
    "away_points": 111.6,
-   "home_margin": -2.5,
-   "home_win_prob": 0.431,
-   "away_win_prob": 0.569,
+   "home_margin": -2.9,
+   "home_win_prob": 0.419,
+   "away_win_prob": 0.581,
    "margin_range80": [
-    -20.6,
-    15.7
+    -21.0,
+    15.2
    ],
-   "total": 220.8,
+   "total": 220.2,
    "total_range80": [
-    197.1,
-    244.5
+    196.5,
+    243.9
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -11155,7 +11135,7 @@
     "team_strength": -4.3,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": -0.1
+    "injuries": -0.6
    },
    "back_to_back": {
     "home": false,
@@ -11172,8 +11152,8 @@
      {
       "athlete_id": "5093267",
       "name": "Collin Murray-Boyles",
-      "status": "Day-To-Day",
-      "impact": -0.3
+      "status": "Out",
+      "impact": -0.8
      }
     ],
     "away": [
@@ -11194,6 +11174,12 @@
       "name": "Keldon Johnson",
       "status": "Out",
       "impact": -0.5
+     },
+     {
+      "athlete_id": "3064560",
+      "name": "Luke Kornet",
+      "status": "Out",
+      "impact": -0.1
      }
     ]
    },
@@ -11273,11 +11259,11 @@
      "athlete_id": "5044385",
      "name": "Leonard Miller",
      "position": "F",
-     "status": "Day-To-Day",
+     "status": "Out",
      "injury": "Illness",
      "return_date": "2026-12-16",
-     "updated": "2026-12-14T16:57Z",
-     "comment": "Miller (illness) is doubtful for Monday's game against the Heat."
+     "updated": "2026-12-14T21:58Z",
+     "comment": "Miller (illness) has been ruled out for Monday's game against the Heat."
     },
     {
      "team_id": "4",
@@ -12258,8 +12244,8 @@
      "status": "Out",
      "injury": "Left Foot Plantar Fasciitis",
      "return_date": "2026-12-16",
-     "updated": "2026-12-14T01:08Z",
-     "comment": "Mathurin (foot) is out for Sunday's game against the Kings."
+     "updated": "2026-12-14T20:51Z",
+     "comment": "Mathurin (foot) has been ruled out for Monday's game against the Lakers."
     },
     {
      "team_id": "3",
@@ -12270,8 +12256,8 @@
      "status": "Out",
      "injury": "Left Achilles Soreness",
      "return_date": "2026-12-16",
-     "updated": "2026-12-14T01:07Z",
-     "comment": "Matkovic (Achilles) has been ruled out for Sunday's game against the Kings."
+     "updated": "2026-12-14T20:48Z",
+     "comment": "Matkovic (Achilles) has been ruled out for Monday's game against the Lakers."
     }
    ],
    "top_players": [
@@ -14087,6 +14073,18 @@
    },
    "rest_days": 1,
    "injuries": [
+    {
+     "team_id": "13",
+     "team": "Los Angeles Lakers",
+     "athlete_id": "4683774",
+     "name": "Bronny James",
+     "position": "G",
+     "status": "Out",
+     "injury": "Illness",
+     "return_date": "2026-12-16",
+     "updated": "2026-12-14T21:04Z",
+     "comment": "James (illness) has been ruled out for Monday's game against the Pelicans, Trevor Lane of LakersNation.com reports."
+    },
     {
      "team_id": "13",
      "team": "Los Angeles Lakers",
