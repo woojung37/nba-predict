@@ -1,5 +1,48 @@
 [
  {
+  "id": "512137",
+  "date": "2026-12-15T10:00:00+00:00",
+  "home": {
+   "id": 1108,
+   "name": "Seoul Knights",
+   "ko": "SK"
+  },
+  "away": {
+   "id": 3173,
+   "name": "Suwon KT",
+   "ko": "KT"
+  },
+  "home_score": 75,
+  "away_score": 92,
+  "sets": null,
+  "pre_game_prediction": {
+   "home_points": 79.3,
+   "away_points": 78.6,
+   "home_margin": 0.7,
+   "home_win_prob": 0.52,
+   "total": 157.9,
+   "margin_range80": [
+    -16.2,
+    17.5
+   ],
+   "total_range80": [
+    137.4,
+    178.4
+   ],
+   "sigma": 13.15,
+   "total_sigma": 15.99,
+   "factors": {
+    "team_strength": -0.3,
+    "home_court": 1.0,
+    "rest": -0.0
+   },
+   "back_to_back": {
+    "home": false,
+    "away": false
+   }
+  }
+ },
+ {
   "id": "512136",
   "date": "2026-12-14T10:00:00+00:00",
   "home": {
@@ -1242,49 +1285,6 @@
    },
    "back_to_back": {
     "home": true,
-    "away": false
-   }
-  }
- },
- {
-  "id": "512107",
-  "date": "2026-11-15T05:00:00+00:00",
-  "home": {
-   "id": 1103,
-   "name": "Goyang Sono",
-   "ko": "소노"
-  },
-  "away": {
-   "id": 1111,
-   "name": "Wonju DB",
-   "ko": "DB"
-  },
-  "home_score": 89,
-  "away_score": 83,
-  "sets": null,
-  "pre_game_prediction": {
-   "home_points": 81.8,
-   "away_points": 80.4,
-   "home_margin": 1.4,
-   "home_win_prob": 0.543,
-   "total": 162.1,
-   "margin_range80": [
-    -15.4,
-    18.3
-   ],
-   "total_range80": [
-    141.7,
-    182.6
-   ],
-   "sigma": 13.15,
-   "total_sigma": 15.99,
-   "factors": {
-    "team_strength": 0.4,
-    "home_court": 1.0,
-    "rest": -0.0
-   },
-   "back_to_back": {
-    "home": false,
     "away": false
    }
   }
