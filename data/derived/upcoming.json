@@ -5422,16 +5422,10 @@
   "id": "401910128",
   "date": "2026-12-17T01:30Z",
   "season_type": 2,
-  "state": "pre",
+  "state": "in",
   "neutral": false,
   "venue": "Toyota Center (Houston)",
   "date_kst": "2026-12-17T10:30:00+09:00",
-  "odds": {
-   "provider": "DraftKings",
-   "details": "HOU -16.5",
-   "spread": -16.5,
-   "over_under": 231.5
-  },
   "home": {
    "id": "10",
    "abbr": "HOU",
@@ -5880,79 +5874,16 @@
     }
    ]
   },
-  "prediction": {
-   "home_points": 124.5,
-   "away_points": 106.6,
-   "home_margin": 17.9,
-   "home_win_prob": 0.897,
-   "away_win_prob": 0.103,
+  "pre_game_prediction": {
+   "home_points": 123.3,
+   "away_points": 107.1,
+   "home_margin": 16.2,
+   "home_win_prob": 0.874,
    "margin_range80": [
-    -0.2,
-    36.1
+    -1.9,
+    34.3
    ],
-   "total": 231.0,
-   "total_range80": [
-    207.3,
-    254.7
-   ],
-   "sigma": 14.15,
-   "total_sigma": 18.49,
-   "factors": {
-    "team_strength": 13.3,
-    "home_court": 2.0,
-    "rest": -0.0,
-    "injuries": 2.7
-   },
-   "back_to_back": {
-    "home": false,
-    "away": false
-   },
-   "injury_impact": {
-    "home": [],
-    "away": [
-     {
-      "athlete_id": "4432848",
-      "name": "Jaime Jaquez Jr.",
-      "status": "Out",
-      "impact": -1.1
-     },
-     {
-      "athlete_id": "3134907",
-      "name": "Kyle Kuzma",
-      "status": "Out",
-      "impact": -0.9
-     },
-     {
-      "athlete_id": "3133628",
-      "name": "Myles Turner",
-      "status": "Out",
-      "impact": -0.5
-     },
-     {
-      "athlete_id": "5214640",
-      "name": "Kasparas Jakucionis",
-      "status": "Out",
-      "impact": -0.2
-     }
-    ]
-   },
-   "ratings": {
-    "home": {
-     "offense": 2.4,
-     "defense": -2.9
-    },
-    "away": {
-     "offense": -1.2,
-     "defense": 6.7
-    }
-   },
-   "vs_line": {
-    "spread": -16.5,
-    "over_under": 231.5,
-    "home_cover_prob": 0.54,
-    "over_prob": 0.49,
-    "provider": "DraftKings"
-   }
+   "total": 230.4
   }
  },
  {
@@ -5964,7 +5895,7 @@
   "venue": "Target Center",
   "date_kst": "2026-12-17T11:30:00+09:00",
   "odds": {
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "details": "LAL -1.5",
    "spread": 1.5,
    "over_under": 224.5
@@ -6534,7 +6465,7 @@
     "over_under": 224.5,
     "home_cover_prob": 0.586,
     "over_prob": 0.487,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    }
   }
  },
@@ -7093,6 +7024,12 @@
   "neutral": false,
   "venue": "Xfinity Mobile Arena",
   "date_kst": "2026-12-18T09:00:00+09:00",
+  "odds": {
+   "provider": "Draft Kings",
+   "details": "PHI -5.5",
+   "spread": -5.5,
+   "over_under": 224.5
+  },
   "home": {
    "id": "20",
    "abbr": "PHI",
@@ -7653,6 +7590,13 @@
      "offense": 0.5,
      "defense": 0.8
     }
+   },
+   "vs_line": {
+    "spread": -5.5,
+    "over_under": 224.5,
+    "home_cover_prob": 0.36,
+    "over_prob": 0.54,
+    "provider": "Draft Kings"
    }
   }
  },
@@ -7664,6 +7608,12 @@
   "neutral": false,
   "venue": "Ball Arena",
   "date_kst": "2026-12-18T11:00:00+09:00",
+  "odds": {
+   "provider": "Draft Kings",
+   "details": "DEN -7.5",
+   "spread": -7.5,
+   "over_under": 232.5
+  },
   "home": {
    "id": "7",
    "abbr": "DEN",
@@ -8163,6 +8113,13 @@
      "offense": 0.6,
      "defense": -0.0
     }
+   },
+   "vs_line": {
+    "spread": -7.5,
+    "over_under": 232.5,
+    "home_cover_prob": 0.378,
+    "over_prob": 0.512,
+    "provider": "Draft Kings"
    }
   }
  },

@@ -8049,18 +8049,18 @@
   "season_type": 2,
   "state": "in",
   "completed": false,
-  "status": "STATUS_HALFTIME",
+  "status": "STATUS_IN_PROGRESS",
   "neutral": false,
   "venue": "TD Garden",
   "home": {
    "id": "2",
    "abbr": "BOS",
-   "score": 68
+   "score": 70
   },
   "away": {
    "id": "27",
    "abbr": "WSH",
-   "score": 62
+   "score": 66
   }
  },
  {
@@ -8070,18 +8070,18 @@
   "season_type": 2,
   "state": "in",
   "completed": false,
-  "status": "STATUS_IN_PROGRESS",
+  "status": "STATUS_END_PERIOD",
   "neutral": false,
   "venue": "Spectrum Center",
   "home": {
    "id": "30",
    "abbr": "CHA",
-   "score": 68
+   "score": 80
   },
   "away": {
    "id": "12",
    "abbr": "LAC",
-   "score": 57
+   "score": 63
   }
  },
  {
@@ -8097,12 +8097,12 @@
   "home": {
    "id": "8",
    "abbr": "DET",
-   "score": 54
+   "score": 65
   },
   "away": {
    "id": "21",
    "abbr": "PHX",
-   "score": 66
+   "score": 80
   }
  },
  {
@@ -8118,12 +8118,12 @@
   "home": {
    "id": "11",
    "abbr": "IND",
-   "score": 73
+   "score": 94
   },
   "away": {
    "id": "9",
    "abbr": "GS",
-   "score": 62
+   "score": 69
   }
  },
  {
@@ -8139,12 +8139,12 @@
   "home": {
    "id": "19",
    "abbr": "ORL",
-   "score": 51
+   "score": 62
   },
   "away": {
    "id": "5",
    "abbr": "CLE",
-   "score": 69
+   "score": 80
   }
  },
  {
@@ -8154,7 +8154,7 @@
   "season_type": 2,
   "state": "in",
   "completed": false,
-  "status": "STATUS_IN_PROGRESS",
+  "status": "STATUS_HALFTIME",
   "neutral": false,
   "venue": "Barclays Center",
   "home": {
@@ -8165,7 +8165,7 @@
   "away": {
    "id": "6",
    "abbr": "DAL",
-   "score": 56
+   "score": 58
   }
  },
  {
@@ -8175,18 +8175,18 @@
   "season_type": 2,
   "state": "in",
   "completed": false,
-  "status": "STATUS_IN_PROGRESS",
+  "status": "STATUS_HALFTIME",
   "neutral": false,
   "venue": "Scotiabank Arena",
   "home": {
    "id": "28",
    "abbr": "TOR",
-   "score": 47
+   "score": 50
   },
   "away": {
    "id": "24",
    "abbr": "SA",
-   "score": 48
+   "score": 56
   }
  },
  {
@@ -8202,12 +8202,12 @@
   "home": {
    "id": "4",
    "abbr": "CHI",
-   "score": 31
+   "score": 46
   },
   "away": {
    "id": "26",
    "abbr": "UTAH",
-   "score": 26
+   "score": 33
   }
  },
  {
@@ -8223,12 +8223,12 @@
   "home": {
    "id": "29",
    "abbr": "MEM",
-   "score": 23
+   "score": 30
   },
   "away": {
    "id": "14",
    "abbr": "MIA",
-   "score": 30
+   "score": 38
   }
  },
  {
@@ -8238,18 +8238,18 @@
   "season_type": 2,
   "state": "in",
   "completed": false,
-  "status": "STATUS_END_PERIOD",
+  "status": "STATUS_IN_PROGRESS",
   "neutral": false,
   "venue": "Smoothie King Center",
   "home": {
    "id": "3",
    "abbr": "NO",
-   "score": 23
+   "score": 35
   },
   "away": {
    "id": "18",
    "abbr": "NY",
-   "score": 35
+   "score": 42
   }
  },
  {
@@ -8259,18 +8259,18 @@
   "season_type": 2,
   "state": "in",
   "completed": false,
-  "status": "STATUS_END_PERIOD",
+  "status": "STATUS_IN_PROGRESS",
   "neutral": false,
   "venue": "Paycom Center",
   "home": {
    "id": "25",
    "abbr": "OKC",
-   "score": 26
+   "score": 35
   },
   "away": {
    "id": "23",
    "abbr": "SAC",
-   "score": 25
+   "score": 33
   }
  },
  {
@@ -8278,26 +8278,20 @@
   "date": "2026-12-17T01:30Z",
   "season": 2027,
   "season_type": 2,
-  "state": "pre",
+  "state": "in",
   "completed": false,
-  "status": "STATUS_SCHEDULED",
+  "status": "STATUS_IN_PROGRESS",
   "neutral": false,
   "venue": "Toyota Center (Houston)",
   "home": {
    "id": "10",
    "abbr": "HOU",
-   "score": null
+   "score": 6
   },
   "away": {
    "id": "15",
    "abbr": "MIL",
-   "score": null
-  },
-  "odds": {
-   "provider": "DraftKings",
-   "details": "HOU -16.5",
-   "spread": -16.5,
-   "over_under": 231.5
+   "score": 2
   }
  },
  {
@@ -8321,7 +8315,7 @@
    "score": null
   },
   "odds": {
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "details": "LAL -1.5",
    "spread": 1.5,
    "over_under": 224.5
@@ -8367,6 +8361,12 @@
    "id": "6",
    "abbr": "DAL",
    "score": null
+  },
+  "odds": {
+   "provider": "Draft Kings",
+   "details": "PHI -5.5",
+   "spread": -5.5,
+   "over_under": 224.5
   }
  },
  {
@@ -8388,6 +8388,12 @@
    "id": "1",
    "abbr": "ATL",
    "score": null
+  },
+  "odds": {
+   "provider": "Draft Kings",
+   "details": "DEN -7.5",
+   "spread": -7.5,
+   "over_under": 232.5
   }
  },
  {
