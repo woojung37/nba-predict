@@ -1,5 +1,48 @@
 [
  {
+  "id": "512139",
+  "date": "2026-12-17T10:00:00+00:00",
+  "home": {
+   "id": 1107,
+   "name": "Mobis Phoebus",
+   "ko": "현대모비스"
+  },
+  "away": {
+   "id": 1111,
+   "name": "Wonju DB",
+   "ko": "DB"
+  },
+  "home_score": 67,
+  "away_score": 70,
+  "sets": null,
+  "pre_game_prediction": {
+   "home_points": 80.9,
+   "away_points": 81.7,
+   "home_margin": -0.8,
+   "home_win_prob": 0.475,
+   "total": 162.5,
+   "margin_range80": [
+    -17.7,
+    16.0
+   ],
+   "total_range80": [
+    142.0,
+    183.0
+   ],
+   "sigma": 13.15,
+   "total_sigma": 15.99,
+   "factors": {
+    "team_strength": -1.8,
+    "home_court": 1.0,
+    "rest": -0.0
+   },
+   "back_to_back": {
+    "home": false,
+    "away": false
+   }
+  }
+ },
+ {
   "id": "512138",
   "date": "2026-12-16T10:00:00+00:00",
   "home": {
@@ -1242,49 +1285,6 @@
    },
    "back_to_back": {
     "home": false,
-    "away": false
-   }
-  }
- },
- {
-  "id": "512109",
-  "date": "2026-11-15T07:30:00+00:00",
-  "home": {
-   "id": 1105,
-   "name": "KCC Egis",
-   "ko": "KCC"
-  },
-  "away": {
-   "id": 3081,
-   "name": "KoGas",
-   "ko": "가스공사"
-  },
-  "home_score": 80,
-  "away_score": 77,
-  "sets": null,
-  "pre_game_prediction": {
-   "home_points": 77.4,
-   "away_points": 79.9,
-   "home_margin": -2.4,
-   "home_win_prob": 0.427,
-   "total": 157.3,
-   "margin_range80": [
-    -19.3,
-    14.4
-   ],
-   "total_range80": [
-    136.8,
-    177.8
-   ],
-   "sigma": 13.15,
-   "total_sigma": 15.99,
-   "factors": {
-    "team_strength": -0.4,
-    "home_court": 1.0,
-    "rest": -3.0
-   },
-   "back_to_back": {
-    "home": true,
     "away": false
    }
   }

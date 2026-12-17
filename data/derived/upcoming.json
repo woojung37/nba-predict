@@ -587,8 +587,8 @@
   "date_kst": "2026-12-18T09:00:00+09:00",
   "odds": {
    "provider": "DraftKings",
-   "details": "PHI -8.5",
-   "spread": -8.5,
+   "details": "PHI -7.5",
+   "spread": -7.5,
    "over_under": 225.5
   },
   "home": {
@@ -851,6 +851,18 @@
     {
      "team_id": "6",
      "team": "Dallas Mavericks",
+     "athlete_id": "6442",
+     "name": "Kyrie Irving",
+     "position": "G",
+     "status": "Day-To-Day",
+     "injury": "Left Knee Soreness",
+     "return_date": "2026-12-17",
+     "updated": "2026-12-17T11:54Z",
+     "comment": "Irving accumulated five points (2-9 FG, 1-6 3Pt), two rebounds and four assists across 20 minutes during Wednesday's 124-118 win over the Nets, although he exited the game with left knee soreness and didn't return."
+    },
+    {
+     "team_id": "6",
+     "team": "Dallas Mavericks",
      "athlete_id": "4278078",
      "name": "P.J. Washington",
      "position": "F",
@@ -962,7 +974,7 @@
      "fg_pct": 41.9,
      "fg3_pct": 32.1,
      "ft_pct": 88.2,
-     "injury_status": null
+     "injury_status": "Day-To-Day"
     },
     {
      "athlete_id": "4278078",
@@ -1093,18 +1105,18 @@
   },
   "prediction": {
    "home_points": 113.7,
-   "away_points": 110.4,
-   "home_margin": 3.3,
-   "home_win_prob": 0.592,
-   "away_win_prob": 0.408,
+   "away_points": 109.8,
+   "home_margin": 3.9,
+   "home_win_prob": 0.609,
+   "away_win_prob": 0.391,
    "margin_range80": [
-    -14.8,
-    21.4
+    -14.2,
+    22.0
    ],
-   "total": 224.1,
+   "total": 223.5,
    "total_range80": [
-    200.4,
-    247.8
+    199.8,
+    247.2
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -1112,7 +1124,7 @@
     "team_strength": -0.6,
     "home_court": 2.0,
     "rest": 3.0,
-    "injuries": -1.1
+    "injuries": -0.5
    },
    "back_to_back": {
     "home": false,
@@ -1139,6 +1151,12 @@
       "name": "P.J. Washington",
       "status": "Out",
       "impact": -1.2
+     },
+     {
+      "athlete_id": "6442",
+      "name": "Kyrie Irving",
+      "status": "Day-To-Day",
+      "impact": -0.6
      }
     ]
    },
@@ -1153,10 +1171,10 @@
     }
    },
    "vs_line": {
-    "spread": -8.5,
+    "spread": -7.5,
     "over_under": 225.5,
-    "home_cover_prob": 0.357,
-    "over_prob": 0.469,
+    "home_cover_prob": 0.4,
+    "over_prob": 0.456,
     "provider": "DraftKings"
    }
   }
@@ -6287,7 +6305,7 @@
      "status": "Out",
      "injury": "Back Sprain",
      "return_date": "2026-12-18",
-     "updated": "2026-12-17T11:01Z",
+     "updated": "2026-12-17T12:01Z",
      "comment": "Kennard (back) has been ruled out for Wednesday's game against the Pistons, Duane Rankin of The Arizona Republic reports."
     },
     {
@@ -8721,6 +8739,607 @@
     "away": {
      "offense": -0.3,
      "defense": -1.4
+    }
+   }
+  }
+ },
+ {
+  "id": "401910146",
+  "date": "2026-12-20T00:00Z",
+  "season_type": 2,
+  "state": "pre",
+  "neutral": false,
+  "venue": "State Farm Arena",
+  "date_kst": "2026-12-20T09:00:00+09:00",
+  "home": {
+   "id": "1",
+   "abbr": "ATL",
+   "name": "Atlanta Hawks",
+   "standing": {
+    "team_id": "1",
+    "abbr": "ATL",
+    "conference": "Eastern Conference",
+    "seed": 4,
+    "wins": 15,
+    "losses": 10,
+    "win_pct": 0.6,
+    "games_behind": "3",
+    "home": "6-5",
+    "road": "9-5",
+    "last10": "6-4",
+    "streak": "L1",
+    "ppg": 114.12,
+    "opp_ppg": 112.16
+   },
+   "stats": {
+    "gp": 25,
+    "record": [
+     15,
+     10
+    ],
+    "home_record": [
+     6,
+     5
+    ],
+    "away_record": [
+     9,
+     5
+    ],
+    "ppg": 114.1,
+    "opp_ppg": 112.2,
+    "avg_margin": 2.0,
+    "last10_record": [
+     6,
+     4
+    ],
+    "last10_margin": 2.0,
+    "last_game": "2026-12-15T02:00Z",
+    "pace": 103.9,
+    "ortg": 109.8,
+    "drtg": 107.9,
+    "net_rtg": 1.9
+   },
+   "rest_days": 1,
+   "injuries": [
+    {
+     "team_id": "1",
+     "team": "Atlanta Hawks",
+     "athlete_id": "4712863",
+     "name": "Mouhamed Gueye",
+     "position": "F",
+     "status": "Out",
+     "injury": "Left Foot Fracture",
+     "return_date": "2027-01-07",
+     "updated": "2026-12-16T15:46Z",
+     "comment": "Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Tuesday."
+    },
+    {
+     "team_id": "1",
+     "team": "Atlanta Hawks",
+     "athlete_id": "2490149",
+     "name": "CJ McCollum",
+     "position": "G",
+     "status": "Out",
+     "injury": "Left Calf Strain",
+     "return_date": "2026-12-26",
+     "updated": "2026-12-15T18:49Z",
+     "comment": "The Hawks announced Tuesday that McCollum (calf) has progressed to basketball activities and will be re-evaluated in approximately 10-to-14 days."
+    },
+    {
+     "team_id": "1",
+     "team": "Atlanta Hawks",
+     "athlete_id": "4701230",
+     "name": "Jalen Johnson",
+     "position": "F",
+     "status": "Out",
+     "injury": "Left Ankle Sprain",
+     "return_date": "2026-12-26",
+     "updated": "2026-12-14T23:24Z",
+     "comment": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports."
+    },
+    {
+     "team_id": "1",
+     "team": "Atlanta Hawks",
+     "athlete_id": "4873201",
+     "name": "Asa Newell",
+     "position": "F",
+     "status": "Out",
+     "injury": "Left Toe",
+     "return_date": "2027-03-17",
+     "updated": "2026-11-17T21:16Z",
+     "comment": "Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network reports."
+    },
+    {
+     "team_id": "1",
+     "team": "Atlanta Hawks",
+     "athlete_id": "5105571",
+     "name": "Henri Veesaar",
+     "position": "C",
+     "status": "Out",
+     "injury": "Right Knee",
+     "return_date": "2027-07-01",
+     "updated": "2026-09-21T19:50Z",
+     "comment": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday."
+    }
+   ],
+   "top_players": [
+    {
+     "athlete_id": "4278039",
+     "name": "Nickeil Alexander-Walker",
+     "position": "G",
+     "team_id": "1",
+     "gp": 25,
+     "gs": 25,
+     "last_game": "2026-12-15",
+     "min": 31.6,
+     "pts": 20.3,
+     "reb": 3.3,
+     "ast": 2.8,
+     "stl": 1.2,
+     "blk": 0.4,
+     "tov": 1.7,
+     "plus_minus": 0.2,
+     "fg_pct": 40.1,
+     "fg3_pct": 33.3,
+     "ft_pct": 90.8,
+     "injury_status": null
+    },
+    {
+     "athlete_id": "4701230",
+     "name": "Jalen Johnson",
+     "position": "F",
+     "team_id": "1",
+     "gp": 21,
+     "gs": 21,
+     "last_game": "2026-12-13",
+     "min": 33.0,
+     "pts": 19.7,
+     "reb": 8.9,
+     "ast": 6.2,
+     "stl": 0.8,
+     "blk": 0.5,
+     "tov": 3.3,
+     "plus_minus": -2.0,
+     "fg_pct": 47.4,
+     "fg3_pct": 23.2,
+     "ft_pct": 78.6,
+     "injury_status": "Out"
+    },
+    {
+     "athlete_id": "2490149",
+     "name": "CJ McCollum",
+     "position": "G",
+     "team_id": "1",
+     "gp": 14,
+     "gs": 9,
+     "last_game": "2026-11-16",
+     "min": 26.4,
+     "pts": 14.5,
+     "reb": 3.1,
+     "ast": 3.9,
+     "stl": 1.1,
+     "blk": 0.5,
+     "tov": 1.9,
+     "plus_minus": 1.7,
+     "fg_pct": 43.3,
+     "fg3_pct": 35.2,
+     "ft_pct": 88.2,
+     "injury_status": "Out"
+    },
+    {
+     "athlete_id": "4431680",
+     "name": "Onyeka Okongwu",
+     "position": "F",
+     "team_id": "1",
+     "gp": 25,
+     "gs": 25,
+     "last_game": "2026-12-15",
+     "min": 30.7,
+     "pts": 14.3,
+     "reb": 7.9,
+     "ast": 2.6,
+     "stl": 0.8,
+     "blk": 1.0,
+     "tov": 1.4,
+     "plus_minus": 0.6,
+     "fg_pct": 48.9,
+     "fg3_pct": 31.9,
+     "ft_pct": 72.2,
+     "injury_status": null
+    },
+    {
+     "athlete_id": "4397183",
+     "name": "Aaron Wiggins",
+     "position": "G",
+     "team_id": "1",
+     "gp": 25,
+     "gs": 2,
+     "last_game": "2026-12-15",
+     "min": 26.4,
+     "pts": 14.2,
+     "reb": 3.4,
+     "ast": 2.2,
+     "stl": 0.9,
+     "blk": 0.3,
+     "tov": 1.6,
+     "plus_minus": 3.0,
+     "fg_pct": 44.3,
+     "fg3_pct": 40.0,
+     "ft_pct": 66.7,
+     "injury_status": null
+    }
+   ]
+  },
+  "away": {
+   "id": "19",
+   "abbr": "ORL",
+   "name": "Orlando Magic",
+   "standing": {
+    "team_id": "19",
+    "abbr": "ORL",
+    "conference": "Eastern Conference",
+    "seed": 7,
+    "wins": 13,
+    "losses": 12,
+    "win_pct": 0.52,
+    "games_behind": "5",
+    "home": "2-8",
+    "road": "11-4",
+    "last10": "6-4",
+    "streak": "L1",
+    "ppg": 109.44,
+    "opp_ppg": 109.6
+   },
+   "stats": {
+    "gp": 25,
+    "record": [
+     13,
+     12
+    ],
+    "home_record": [
+     2,
+     8
+    ],
+    "away_record": [
+     11,
+     4
+    ],
+    "ppg": 109.4,
+    "opp_ppg": 109.6,
+    "avg_margin": -0.2,
+    "last10_record": [
+     6,
+     4
+    ],
+    "last10_margin": 4.2,
+    "last_game": "2026-12-17T00:00Z",
+    "pace": 98.9,
+    "ortg": 110.7,
+    "drtg": 110.9,
+    "net_rtg": -0.2
+   },
+   "rest_days": 0,
+   "injuries": [
+    {
+     "team_id": "19",
+     "team": "Orlando Magic",
+     "athlete_id": "5214637",
+     "name": "Noah Penda",
+     "position": "F",
+     "status": "Out",
+     "injury": "Right Hamstring Strain",
+     "return_date": "2027-01-06",
+     "updated": "2026-12-15T22:37Z",
+     "comment": "Penda (hamstring) has been ruled out for Wednesday's game against Cleveland."
+    },
+    {
+     "team_id": "19",
+     "team": "Orlando Magic",
+     "athlete_id": "4065654",
+     "name": "Jonathan Isaac",
+     "position": "F",
+     "status": "Out",
+     "injury": "Left Knee Not Specified",
+     "return_date": "2026-12-29",
+     "updated": "2026-12-15T22:34Z",
+     "comment": "Isaac (knee) won't play Wednesday versus the Cavs."
+    },
+    {
+     "team_id": "19",
+     "team": "Orlando Magic",
+     "athlete_id": "4432573",
+     "name": "Paolo Banchero",
+     "position": "F",
+     "status": "Out",
+     "injury": "Right Ankle Sprain",
+     "return_date": "2026-12-23",
+     "updated": "2026-12-15T22:33Z",
+     "comment": "Banchero (right high ankle sprain) is out for Wednesday's game against the Cavaliers."
+    },
+    {
+     "team_id": "19",
+     "team": "Orlando Magic",
+     "athlete_id": "4566434",
+     "name": "Franz Wagner",
+     "position": "F",
+     "status": "Out",
+     "injury": "Left Ankle Sprain",
+     "return_date": "2026-12-23",
+     "updated": "2026-12-13T21:38Z",
+     "comment": "Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports."
+    },
+    {
+     "team_id": "19",
+     "team": "Orlando Magic",
+     "athlete_id": "5107251",
+     "name": "Izaiyah Nelson",
+     "position": "F",
+     "status": "Out",
+     "injury": "Left Ankle Surgery",
+     "return_date": "2027-01-01",
+     "updated": "2026-12-11T04:48Z",
+     "comment": "Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports."
+    }
+   ],
+   "top_players": [
+    {
+     "athlete_id": "4566434",
+     "name": "Franz Wagner",
+     "position": "F",
+     "team_id": "19",
+     "gp": 23,
+     "gs": 23,
+     "last_game": "2026-12-13",
+     "min": 35.6,
+     "pts": 24.7,
+     "reb": 6.8,
+     "ast": 7.7,
+     "stl": 1.1,
+     "blk": 0.4,
+     "tov": 3.7,
+     "plus_minus": 2.3,
+     "fg_pct": 47.5,
+     "fg3_pct": 24.3,
+     "ft_pct": 85.6,
+     "injury_status": "Out"
+    },
+    {
+     "athlete_id": "4432573",
+     "name": "Paolo Banchero",
+     "position": "F",
+     "team_id": "19",
+     "gp": 2,
+     "gs": 2,
+     "last_game": "2026-10-23",
+     "min": 33.5,
+     "pts": 24.5,
+     "reb": 6.5,
+     "ast": 7.5,
+     "stl": 1.0,
+     "blk": 0.0,
+     "tov": 4.0,
+     "plus_minus": -10.0,
+     "fg_pct": 69.6,
+     "fg3_pct": 50.0,
+     "ft_pct": 70.0,
+     "injury_status": "Out"
+    },
+    {
+     "athlete_id": "4066320",
+     "name": "Desmond Bane",
+     "position": "G",
+     "team_id": "19",
+     "gp": 24,
+     "gs": 24,
+     "last_game": "2026-12-17",
+     "min": 34.1,
+     "pts": 18.9,
+     "reb": 3.6,
+     "ast": 3.0,
+     "stl": 1.0,
+     "blk": 0.4,
+     "tov": 2.0,
+     "plus_minus": 1.0,
+     "fg_pct": 43.8,
+     "fg3_pct": 44.2,
+     "ft_pct": 85.7,
+     "injury_status": null
+    },
+    {
+     "athlete_id": "4702382",
+     "name": "Tristan da Silva",
+     "position": "F",
+     "team_id": "19",
+     "gp": 23,
+     "gs": 4,
+     "last_game": "2026-12-17",
+     "min": 29.7,
+     "pts": 14.1,
+     "reb": 3.6,
+     "ast": 1.6,
+     "stl": 0.4,
+     "blk": 0.2,
+     "tov": 1.2,
+     "plus_minus": 0.6,
+     "fg_pct": 47.6,
+     "fg3_pct": 42.7,
+     "ft_pct": 75.0,
+     "injury_status": null
+    },
+    {
+     "athlete_id": "4712849",
+     "name": "Anthony Black",
+     "position": "G",
+     "team_id": "19",
+     "gp": 21,
+     "gs": 13,
+     "last_game": "2026-12-17",
+     "min": 31.3,
+     "pts": 13.7,
+     "reb": 5.0,
+     "ast": 5.2,
+     "stl": 1.6,
+     "blk": 0.7,
+     "tov": 2.6,
+     "plus_minus": -1.5,
+     "fg_pct": 43.4,
+     "fg3_pct": 39.8,
+     "ft_pct": 72.6,
+     "injury_status": null
+    }
+   ]
+  },
+  "head_to_head": {
+   "games": 14,
+   "wins": 10,
+   "losses": 4,
+   "avg_margin": 4.3,
+   "recent": [
+    {
+     "id": "401909834",
+     "date": "2026-10-21T23:00Z",
+     "season": 2027,
+     "home": "ORL",
+     "away": "ATL",
+     "home_score": 125,
+     "away_score": 132
+    },
+    {
+     "id": "401810962",
+     "date": "2026-04-01T23:00Z",
+     "season": 2026,
+     "home": "ORL",
+     "away": "ATL",
+     "home_score": 101,
+     "away_score": 130
+    },
+    {
+     "id": "401810838",
+     "date": "2026-03-16T23:00Z",
+     "season": 2026,
+     "home": "ATL",
+     "away": "ORL",
+     "home_score": 124,
+     "away_score": 112
+    },
+    {
+     "id": "401810021",
+     "date": "2025-11-05T01:00Z",
+     "season": 2026,
+     "home": "ATL",
+     "away": "ORL",
+     "home_score": 127,
+     "away_score": 112
+    },
+    {
+     "id": "401809943",
+     "date": "2025-10-24T23:00Z",
+     "season": 2026,
+     "home": "ORL",
+     "away": "ATL",
+     "home_score": 107,
+     "away_score": 111
+    },
+    {
+     "id": "401766458",
+     "date": "2025-04-15T23:30Z",
+     "season": 2025,
+     "home": "ORL",
+     "away": "ATL",
+     "home_score": 120,
+     "away_score": 95
+    },
+    {
+     "id": "401705752",
+     "date": "2025-04-13T17:00Z",
+     "season": 2025,
+     "home": "ATL",
+     "away": "ORL",
+     "home_score": 117,
+     "away_score": 105
+    },
+    {
+     "id": "401705715",
+     "date": "2025-04-08T23:00Z",
+     "season": 2025,
+     "home": "ORL",
+     "away": "ATL",
+     "home_score": 119,
+     "away_score": 112
+    },
+    {
+     "id": "401705356",
+     "date": "2025-02-21T00:30Z",
+     "season": 2025,
+     "home": "ATL",
+     "away": "ORL",
+     "home_score": 108,
+     "away_score": 114
+    },
+    {
+     "id": "401705322",
+     "date": "2025-02-11T00:00Z",
+     "season": 2025,
+     "home": "ORL",
+     "away": "ATL",
+     "home_score": 106,
+     "away_score": 112
+    }
+   ]
+  },
+  "prediction": {
+   "home_points": 110.8,
+   "away_points": 107.4,
+   "home_margin": 3.4,
+   "home_win_prob": 0.596,
+   "away_win_prob": 0.404,
+   "margin_range80": [
+    -14.7,
+    21.6
+   ],
+   "total": 218.2,
+   "total_range80": [
+    194.5,
+    241.9
+   ],
+   "sigma": 14.15,
+   "total_sigma": 18.49,
+   "factors": {
+    "team_strength": 0.1,
+    "home_court": 2.0,
+    "rest": -0.0,
+    "injuries": 1.3
+   },
+   "back_to_back": {
+    "home": false,
+    "away": false
+   },
+   "injury_impact": {
+    "home": [
+     {
+      "athlete_id": "4701230",
+      "name": "Jalen Johnson",
+      "status": "Out",
+      "impact": -2.1
+     }
+    ],
+    "away": [
+     {
+      "athlete_id": "4566434",
+      "name": "Franz Wagner",
+      "status": "Out",
+      "impact": -3.4
+     }
+    ]
+   },
+   "ratings": {
+    "home": {
+     "offense": 0.6,
+     "defense": -0.1
+    },
+    "away": {
+     "offense": -2.6,
+     "defense": -3.1
     }
    }
   }
