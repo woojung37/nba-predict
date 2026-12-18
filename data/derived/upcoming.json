@@ -1,513 +1,5 @@
 [
  {
-  "id": "401910132",
-  "date": "2026-12-18T02:00Z",
-  "season_type": 2,
-  "state": "in",
-  "neutral": false,
-  "venue": "Ball Arena",
-  "date_kst": "2026-12-18T11:00:00+09:00",
-  "home": {
-   "id": "7",
-   "abbr": "DEN",
-   "name": "Denver Nuggets",
-   "standing": {
-    "team_id": "7",
-    "abbr": "DEN",
-    "conference": "Western Conference",
-    "seed": 7,
-    "wins": 14,
-    "losses": 10,
-    "win_pct": 0.5833333,
-    "games_behind": "7",
-    "home": "5-4",
-    "road": "8-6",
-    "last10": "5-5",
-    "streak": "W2",
-    "ppg": 115.5,
-    "opp_ppg": 115.916664
-   },
-   "stats": {
-    "gp": 24,
-    "record": [
-     14,
-     10
-    ],
-    "home_record": [
-     5,
-     4
-    ],
-    "away_record": [
-     9,
-     6
-    ],
-    "ppg": 115.5,
-    "opp_ppg": 115.9,
-    "avg_margin": -0.4,
-    "last10_record": [
-     5,
-     5
-    ],
-    "last10_margin": -3.1,
-    "last_game": "2026-12-16T04:00Z",
-    "pace": 101.7,
-    "ortg": 113.6,
-    "drtg": 114.0,
-    "net_rtg": -0.4
-   },
-   "rest_days": 1,
-   "injuries": [
-    {
-     "team_id": "7",
-     "team": "Denver Nuggets",
-     "athlete_id": "4066648",
-     "name": "Rui Hachimura",
-     "position": "F",
-     "status": "Out",
-     "injury": "Not Injury Related",
-     "return_date": "2026-12-19",
-     "updated": "2026-12-17T19:18Z",
-     "comment": "Hachimura (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post."
-    },
-    {
-     "team_id": "7",
-     "team": "Denver Nuggets",
-     "athlete_id": "3936099",
-     "name": "Derrick Jones Jr.",
-     "position": "F",
-     "status": "Out",
-     "injury": "Not Injury Related",
-     "return_date": "2026-12-19",
-     "updated": "2026-12-17T19:16Z",
-     "comment": "Jones (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post."
-    },
-    {
-     "team_id": "7",
-     "team": "Denver Nuggets",
-     "athlete_id": "2991139",
-     "name": "Kris Dunn",
-     "position": "G",
-     "status": "Out",
-     "injury": "Not Injury Related",
-     "return_date": "2026-12-19",
-     "updated": "2026-12-17T19:13Z",
-     "comment": "Dunn (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post."
-    },
-    {
-     "team_id": "7",
-     "team": "Denver Nuggets",
-     "athlete_id": "4592427",
-     "name": "Spencer Jones",
-     "position": "F",
-     "status": "Out",
-     "injury": "Left Thumb Sprain",
-     "return_date": "2026-12-23",
-     "updated": "2026-12-17T00:06Z",
-     "comment": "Jones (thumb) has been ruled out for Thursday's game against the Hawks."
-    }
-   ],
-   "top_players": [
-    {
-     "athlete_id": "3936299",
-     "name": "Jamal Murray",
-     "position": "G",
-     "team_id": "7",
-     "gp": 23,
-     "gs": 23,
-     "last_game": "2026-12-16",
-     "min": 36.0,
-     "pts": 25.6,
-     "reb": 4.3,
-     "ast": 5.1,
-     "stl": 1.3,
-     "blk": 1.0,
-     "tov": 2.3,
-     "plus_minus": 4.5,
-     "fg_pct": 50.5,
-     "fg3_pct": 44.4,
-     "ft_pct": 89.9,
-     "injury_status": null
-    },
-    {
-     "athlete_id": "3112335",
-     "name": "Nikola Jokic",
-     "position": "C",
-     "team_id": "7",
-     "gp": 24,
-     "gs": 24,
-     "last_game": "2026-12-16",
-     "min": 36.3,
-     "pts": 24.1,
-     "reb": 10.4,
-     "ast": 8.8,
-     "stl": 1.5,
-     "blk": 0.8,
-     "tov": 3.5,
-     "plus_minus": 2.5,
-     "fg_pct": 52.7,
-     "fg3_pct": 32.0,
-     "ft_pct": 86.8,
-     "injury_status": null
-    },
-    {
-     "athlete_id": "4431767",
-     "name": "Christian Braun",
-     "position": "G",
-     "team_id": "7",
-     "gp": 23,
-     "gs": 23,
-     "last_game": "2026-12-16",
-     "min": 33.0,
-     "pts": 13.2,
-     "reb": 4.5,
-     "ast": 2.6,
-     "stl": 1.7,
-     "blk": 0.3,
-     "tov": 1.2,
-     "plus_minus": 3.5,
-     "fg_pct": 50.2,
-     "fg3_pct": 36.2,
-     "ft_pct": 81.8,
-     "injury_status": null
-    },
-    {
-     "athlete_id": "3138196",
-     "name": "Cameron Johnson",
-     "position": "F",
-     "team_id": "7",
-     "gp": 21,
-     "gs": 21,
-     "last_game": "2026-12-16",
-     "min": 28.2,
-     "pts": 12.2,
-     "reb": 3.3,
-     "ast": 2.5,
-     "stl": 1.3,
-     "blk": 0.2,
-     "tov": 1.3,
-     "plus_minus": 2.4,
-     "fg_pct": 44.0,
-     "fg3_pct": 34.7,
-     "ft_pct": 80.5,
-     "injury_status": null
-    },
-    {
-     "athlete_id": "4432181",
-     "name": "Julian Strawther",
-     "position": "G",
-     "team_id": "7",
-     "gp": 8,
-     "gs": 1,
-     "last_game": "2026-12-16",
-     "min": 18.2,
-     "pts": 11.0,
-     "reb": 3.2,
-     "ast": 2.2,
-     "stl": 0.5,
-     "blk": 0.0,
-     "tov": 1.0,
-     "plus_minus": -1.0,
-     "fg_pct": 44.1,
-     "fg3_pct": 33.3,
-     "ft_pct": 83.3,
-     "injury_status": null
-    }
-   ]
-  },
-  "away": {
-   "id": "1",
-   "abbr": "ATL",
-   "name": "Atlanta Hawks",
-   "standing": {
-    "team_id": "1",
-    "abbr": "ATL",
-    "conference": "Eastern Conference",
-    "seed": 4,
-    "wins": 15,
-    "losses": 10,
-    "win_pct": 0.6,
-    "games_behind": "3",
-    "home": "6-5",
-    "road": "9-5",
-    "last10": "6-4",
-    "streak": "L1",
-    "ppg": 114.12,
-    "opp_ppg": 112.16
-   },
-   "stats": {
-    "gp": 25,
-    "record": [
-     15,
-     10
-    ],
-    "home_record": [
-     6,
-     5
-    ],
-    "away_record": [
-     9,
-     5
-    ],
-    "ppg": 114.1,
-    "opp_ppg": 112.2,
-    "avg_margin": 2.0,
-    "last10_record": [
-     6,
-     4
-    ],
-    "last10_margin": 2.0,
-    "last_game": "2026-12-15T02:00Z",
-    "pace": 103.9,
-    "ortg": 109.8,
-    "drtg": 107.9,
-    "net_rtg": 1.9
-   },
-   "rest_days": 2,
-   "injuries": [
-    {
-     "team_id": "1",
-     "team": "Atlanta Hawks",
-     "athlete_id": "4712863",
-     "name": "Mouhamed Gueye",
-     "position": "F",
-     "status": "Out",
-     "injury": "Left Foot Fracture",
-     "return_date": "2027-01-07",
-     "updated": "2026-12-16T15:46Z",
-     "comment": "Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Tuesday."
-    },
-    {
-     "team_id": "1",
-     "team": "Atlanta Hawks",
-     "athlete_id": "2490149",
-     "name": "CJ McCollum",
-     "position": "G",
-     "status": "Out",
-     "injury": "Left Calf Strain",
-     "return_date": "2026-12-26",
-     "updated": "2026-12-15T18:49Z",
-     "comment": "The Hawks announced Tuesday that McCollum (calf) has progressed to basketball activities and will be re-evaluated in approximately 10-to-14 days."
-    },
-    {
-     "team_id": "1",
-     "team": "Atlanta Hawks",
-     "athlete_id": "4701230",
-     "name": "Jalen Johnson",
-     "position": "F",
-     "status": "Out",
-     "injury": "Left Ankle Sprain",
-     "return_date": "2026-12-26",
-     "updated": "2026-12-14T23:24Z",
-     "comment": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports."
-    },
-    {
-     "team_id": "1",
-     "team": "Atlanta Hawks",
-     "athlete_id": "4873201",
-     "name": "Asa Newell",
-     "position": "F",
-     "status": "Out",
-     "injury": "Left Toe",
-     "return_date": "2027-03-17",
-     "updated": "2026-11-17T21:16Z",
-     "comment": "Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network reports."
-    },
-    {
-     "team_id": "1",
-     "team": "Atlanta Hawks",
-     "athlete_id": "5105571",
-     "name": "Henri Veesaar",
-     "position": "C",
-     "status": "Out",
-     "injury": "Right Knee",
-     "return_date": "2027-07-01",
-     "updated": "2026-09-21T19:50Z",
-     "comment": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday."
-    }
-   ],
-   "top_players": [
-    {
-     "athlete_id": "4278039",
-     "name": "Nickeil Alexander-Walker",
-     "position": "G",
-     "team_id": "1",
-     "gp": 25,
-     "gs": 25,
-     "last_game": "2026-12-15",
-     "min": 31.6,
-     "pts": 20.3,
-     "reb": 3.3,
-     "ast": 2.8,
-     "stl": 1.2,
-     "blk": 0.4,
-     "tov": 1.7,
-     "plus_minus": 0.2,
-     "fg_pct": 40.1,
-     "fg3_pct": 33.3,
-     "ft_pct": 90.8,
-     "injury_status": null
-    },
-    {
-     "athlete_id": "4701230",
-     "name": "Jalen Johnson",
-     "position": "F",
-     "team_id": "1",
-     "gp": 21,
-     "gs": 21,
-     "last_game": "2026-12-13",
-     "min": 33.0,
-     "pts": 19.7,
-     "reb": 8.9,
-     "ast": 6.2,
-     "stl": 0.8,
-     "blk": 0.5,
-     "tov": 3.3,
-     "plus_minus": -2.0,
-     "fg_pct": 47.4,
-     "fg3_pct": 23.2,
-     "ft_pct": 78.6,
-     "injury_status": "Out"
-    },
-    {
-     "athlete_id": "2490149",
-     "name": "CJ McCollum",
-     "position": "G",
-     "team_id": "1",
-     "gp": 14,
-     "gs": 9,
-     "last_game": "2026-11-16",
-     "min": 26.4,
-     "pts": 14.5,
-     "reb": 3.1,
-     "ast": 3.9,
-     "stl": 1.1,
-     "blk": 0.5,
-     "tov": 1.9,
-     "plus_minus": 1.7,
-     "fg_pct": 43.3,
-     "fg3_pct": 35.2,
-     "ft_pct": 88.2,
-     "injury_status": "Out"
-    },
-    {
-     "athlete_id": "4431680",
-     "name": "Onyeka Okongwu",
-     "position": "F",
-     "team_id": "1",
-     "gp": 25,
-     "gs": 25,
-     "last_game": "2026-12-15",
-     "min": 30.7,
-     "pts": 14.3,
-     "reb": 7.9,
-     "ast": 2.6,
-     "stl": 0.8,
-     "blk": 1.0,
-     "tov": 1.4,
-     "plus_minus": 0.6,
-     "fg_pct": 48.9,
-     "fg3_pct": 31.9,
-     "ft_pct": 72.2,
-     "injury_status": null
-    },
-    {
-     "athlete_id": "4397183",
-     "name": "Aaron Wiggins",
-     "position": "G",
-     "team_id": "1",
-     "gp": 25,
-     "gs": 2,
-     "last_game": "2026-12-15",
-     "min": 26.4,
-     "pts": 14.2,
-     "reb": 3.4,
-     "ast": 2.2,
-     "stl": 0.9,
-     "blk": 0.3,
-     "tov": 1.6,
-     "plus_minus": 3.0,
-     "fg_pct": 44.3,
-     "fg3_pct": 40.0,
-     "ft_pct": 66.7,
-     "injury_status": null
-    }
-   ]
-  },
-  "head_to_head": {
-   "games": 6,
-   "wins": 5,
-   "losses": 1,
-   "avg_margin": 11.0,
-   "recent": [
-    {
-     "id": "401810392",
-     "date": "2026-01-10T02:00Z",
-     "season": 2026,
-     "home": "DEN",
-     "away": "ATL",
-     "home_score": 87,
-     "away_score": 110
-    },
-    {
-     "id": "401810195",
-     "date": "2025-12-06T00:30Z",
-     "season": 2026,
-     "home": "ATL",
-     "away": "DEN",
-     "home_score": 133,
-     "away_score": 134
-    },
-    {
-     "id": "401705027",
-     "date": "2025-01-02T02:00Z",
-     "season": 2025,
-     "home": "DEN",
-     "away": "ATL",
-     "home_score": 139,
-     "away_score": 120
-    },
-    {
-     "id": "401704916",
-     "date": "2024-12-08T23:00Z",
-     "season": 2025,
-     "home": "ATL",
-     "away": "DEN",
-     "home_score": 111,
-     "away_score": 141
-    },
-    {
-     "id": "401585758",
-     "date": "2024-04-07T01:00Z",
-     "season": 2024,
-     "home": "DEN",
-     "away": "ATL",
-     "home_score": 142,
-     "away_score": 110
-    },
-    {
-     "id": "401584924",
-     "date": "2023-12-12T00:30Z",
-     "season": 2024,
-     "home": "ATL",
-     "away": "DEN",
-     "home_score": 122,
-     "away_score": 129
-    }
-   ]
-  },
-  "pre_game_prediction": {
-   "home_points": 118.1,
-   "away_points": 115.0,
-   "home_margin": 3.1,
-   "home_win_prob": 0.587,
-   "margin_range80": [
-    -15.0,
-    21.2
-   ],
-   "total": 233.1
-  }
- },
- {
   "id": "401910133",
   "date": "2026-12-19T00:00Z",
   "season_type": 2,
@@ -579,7 +71,7 @@
      "position": "G",
      "status": "Out",
      "injury": "Calf",
-     "return_date": "2026-12-18",
+     "return_date": "2026-12-19",
      "updated": "2026-12-17T22:18Z",
      "comment": "White (left calf) is out for Friday's game against the Thunder."
     },
@@ -986,7 +478,7 @@
    ]
   },
   "prediction": {
-   "home_points": 104.7,
+   "home_points": 104.8,
    "away_points": 109.6,
    "home_margin": -4.9,
    "home_win_prob": 0.365,
@@ -998,7 +490,7 @@
    "total": 214.4,
    "total_range80": [
     190.7,
-    238.0
+    238.1
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -1044,7 +536,7 @@
     "spread": 4.5,
     "over_under": 212.5,
     "home_cover_prob": 0.489,
-    "over_prob": 0.54,
+    "over_prob": 0.541,
     "provider": "DraftKings"
    }
   }
@@ -1059,8 +551,8 @@
   "date_kst": "2026-12-19T09:00:00+09:00",
   "odds": {
    "provider": "DraftKings",
-   "details": "NY -6.5",
-   "spread": 6.5,
+   "details": "NY -7.5",
+   "spread": 7.5,
    "over_under": 219.5
   },
   "home": {
@@ -1593,10 +1085,10 @@
     }
    },
    "vs_line": {
-    "spread": 6.5,
+    "spread": 7.5,
     "over_under": 219.5,
-    "home_cover_prob": 0.468,
-    "over_prob": 0.571,
+    "home_cover_prob": 0.496,
+    "over_prob": 0.572,
     "provider": "DraftKings"
    }
   }
@@ -1613,7 +1105,7 @@
    "provider": "DraftKings",
    "details": "TOR -1.5",
    "spread": -1.5,
-   "over_under": 222.5
+   "over_under": 223.5
   },
   "home": {
    "id": "28",
@@ -2220,9 +1712,9 @@
    },
    "vs_line": {
     "spread": -1.5,
-    "over_under": 222.5,
+    "over_under": 223.5,
     "home_cover_prob": 0.499,
-    "over_prob": 0.512,
+    "over_prob": 0.492,
     "provider": "DraftKings"
    }
   }
@@ -2239,7 +1731,7 @@
    "provider": "DraftKings",
    "details": "BOS -13.5",
    "spread": -13.5,
-   "over_under": 221.5
+   "over_under": 222.5
   },
   "home": {
    "id": "2",
@@ -2679,10 +2171,10 @@
     -4.5,
     31.7
    ],
-   "total": 221.3,
+   "total": 221.4,
    "total_range80": [
-    197.6,
-    245.0
+    197.7,
+    245.1
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -2732,9 +2224,9 @@
    },
    "vs_line": {
     "spread": -13.5,
-    "over_under": 221.5,
+    "over_under": 222.5,
     "home_cover_prob": 0.503,
-    "over_prob": 0.496,
+    "over_prob": 0.476,
     "provider": "DraftKings"
    }
   }
@@ -3254,7 +2746,7 @@
    ]
   },
   "prediction": {
-   "home_points": 110.1,
+   "home_points": 110.2,
    "away_points": 110.3,
    "home_margin": -0.1,
    "home_win_prob": 0.496,
@@ -3263,10 +2755,10 @@
     -18.3,
     18.0
    ],
-   "total": 220.4,
+   "total": 220.5,
    "total_range80": [
-    196.7,
-    244.1
+    196.8,
+    244.2
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -3312,7 +2804,7 @@
     "spread": 2.5,
     "over_under": 215.5,
     "home_cover_prob": 0.566,
-    "over_prob": 0.605,
+    "over_prob": 0.607,
     "provider": "DraftKings"
    }
   }
@@ -3329,7 +2821,7 @@
    "provider": "DraftKings",
    "details": "DET -1.5",
    "spread": -1.5,
-   "over_under": 223.5
+   "over_under": 222.5
   },
   "home": {
    "id": "8",
@@ -3829,10 +3321,10 @@
     -15.2,
     21.0
    ],
-   "total": 223.4,
+   "total": 223.5,
    "total_range80": [
-    199.7,
-    247.1
+    199.8,
+    247.2
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -3887,9 +3379,9 @@
    },
    "vs_line": {
     "spread": -1.5,
-    "over_under": 223.5,
+    "over_under": 222.5,
     "home_cover_prob": 0.539,
-    "over_prob": 0.498,
+    "over_prob": 0.521,
     "provider": "DraftKings"
    }
   }
@@ -4354,10 +3846,10 @@
     -9.6,
     26.7
    ],
-   "total": 232.5,
+   "total": 232.6,
    "total_range80": [
-    208.8,
-    256.2
+    208.9,
+    256.3
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -4389,7 +3881,7 @@
     "spread": -10.5,
     "over_under": 228.5,
     "home_cover_prob": 0.446,
-    "over_prob": 0.587,
+    "over_prob": 0.588,
     "provider": "DraftKings"
    }
   }
@@ -4404,9 +3896,9 @@
   "date_kst": "2026-12-19T10:00:00+09:00",
   "odds": {
    "provider": "DraftKings",
-   "details": "HOU -3.5",
-   "spread": 3.5,
-   "over_under": 222.5
+   "details": "HOU -4.5",
+   "spread": 4.5,
+   "over_under": 224.5
   },
   "home": {
    "id": "29",
@@ -4490,7 +3982,7 @@
      "position": "C",
      "status": "Day-To-Day",
      "injury": "Right Toe Sprain",
-     "return_date": "2026-12-27",
+     "return_date": "2026-12-19",
      "updated": "2026-12-15T15:22Z",
      "comment": "Lovering will come off the bench in Tuesday's tilt with the 76ers."
     },
@@ -4976,10 +4468,10 @@
     }
    },
    "vs_line": {
-    "spread": 3.5,
-    "over_under": 222.5,
-    "home_cover_prob": 0.593,
-    "over_prob": 0.606,
+    "spread": 4.5,
+    "over_under": 224.5,
+    "home_cover_prob": 0.621,
+    "over_prob": 0.565,
     "provider": "DraftKings"
    }
   }
@@ -5276,7 +4768,7 @@
      "status": "Out",
      "injury": "Back Sprain",
      "return_date": "2026-12-20",
-     "updated": "2026-12-18T02:01Z",
+     "updated": "2026-12-18T08:01Z",
      "comment": "Kennard (back) won't play in Friday's game against the Bucks."
     },
     {
@@ -5496,10 +4988,10 @@
     -24.5,
     11.8
    ],
-   "total": 229.9,
+   "total": 230.0,
    "total_range80": [
-    206.2,
-    253.6
+    206.3,
+    253.7
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -5569,7 +5061,7 @@
     "spread": 6.5,
     "over_under": 227.5,
     "home_cover_prob": 0.505,
-    "over_prob": 0.552,
+    "over_prob": 0.553,
     "provider": "DraftKings"
    }
   }
@@ -5586,7 +5078,7 @@
    "provider": "DraftKings",
    "details": "MIN -2.5",
    "spread": -2.5,
-   "over_under": 223.5
+   "over_under": 225.5
   },
   "home": {
    "id": "16",
@@ -6110,10 +5602,10 @@
     -15.9,
     20.4
    ],
-   "total": 223.5,
+   "total": 223.6,
    "total_range80": [
-    199.8,
-    247.2
+    199.9,
+    247.3
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -6170,14 +5662,14 @@
     },
     "away": {
      "offense": 1.9,
-     "defense": -1.7
+     "defense": -1.8
     }
    },
    "vs_line": {
     "spread": -2.5,
-    "over_under": 223.5,
+    "over_under": 225.5,
     "home_cover_prob": 0.493,
-    "over_prob": 0.501,
+    "over_prob": 0.459,
     "provider": "DraftKings"
    }
   }
@@ -6290,7 +5782,7 @@
      "position": "G",
      "status": "Day-To-Day",
      "injury": "Right Knee Soreness",
-     "return_date": "2026-12-27",
+     "return_date": "2026-12-20",
      "updated": "2026-12-16T17:28Z",
      "comment": "New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday."
     }
@@ -6686,7 +6178,7 @@
   },
   "prediction": {
    "home_points": 121.3,
-   "away_points": 113.4,
+   "away_points": 113.5,
    "home_margin": 7.9,
    "home_win_prob": 0.711,
    "away_win_prob": 0.289,
@@ -6743,7 +6235,7 @@
     "spread": -8.5,
     "over_under": 232.5,
     "home_cover_prob": 0.482,
-    "over_prob": 0.549,
+    "over_prob": 0.55,
     "provider": "DraftKings"
    }
   }
@@ -6760,7 +6252,7 @@
    "provider": "DraftKings",
    "details": "SA -13.5",
    "spread": -13.5,
-   "over_under": 225.5
+   "over_under": 224.5
   },
   "home": {
    "id": "24",
@@ -7221,7 +6713,7 @@
    ]
   },
   "prediction": {
-   "home_points": 119.3,
+   "home_points": 119.4,
    "away_points": 109.8,
    "home_margin": 9.5,
    "home_win_prob": 0.75,
@@ -7276,9 +6768,9 @@
    },
    "vs_line": {
     "spread": -13.5,
-    "over_under": 225.5,
+    "over_under": 224.5,
     "home_cover_prob": 0.39,
-    "over_prob": 0.578,
+    "over_prob": 0.601,
     "provider": "DraftKings"
    }
   }
@@ -7349,7 +6841,7 @@
      "position": "G",
      "status": "Out",
      "injury": "Calf",
-     "return_date": "2026-12-18",
+     "return_date": "2026-12-19",
      "updated": "2026-12-17T22:18Z",
      "comment": "White (left calf) is out for Friday's game against the Thunder."
     },
@@ -7765,10 +7257,10 @@
     -19.2,
     17.1
    ],
-   "total": 210.7,
+   "total": 210.8,
    "total_range80": [
     187.1,
-    234.4
+    234.5
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -7835,21 +7327,21 @@
     "abbr": "ATL",
     "conference": "Eastern Conference",
     "seed": 4,
-    "wins": 15,
+    "wins": 16,
     "losses": 10,
-    "win_pct": 0.6,
-    "games_behind": "3",
+    "win_pct": 0.61538464,
+    "games_behind": "2.5",
     "home": "6-5",
-    "road": "9-5",
+    "road": "10-5",
     "last10": "6-4",
-    "streak": "L1",
-    "ppg": 114.12,
-    "opp_ppg": 112.16
+    "streak": "W1",
+    "ppg": 114.42308,
+    "opp_ppg": 112.26923
    },
    "stats": {
-    "gp": 25,
+    "gp": 26,
     "record": [
-     15,
+     16,
      10
     ],
     "home_record": [
@@ -7857,25 +7349,37 @@
      5
     ],
     "away_record": [
-     9,
+     10,
      5
     ],
-    "ppg": 114.1,
-    "opp_ppg": 112.2,
-    "avg_margin": 2.0,
+    "ppg": 114.4,
+    "opp_ppg": 112.3,
+    "avg_margin": 2.2,
     "last10_record": [
      6,
      4
     ],
-    "last10_margin": 2.0,
-    "last_game": "2026-12-15T02:00Z",
-    "pace": 103.9,
-    "ortg": 109.8,
+    "last10_margin": 1.3,
+    "last_game": "2026-12-18T02:00Z",
+    "pace": 104.1,
+    "ortg": 109.9,
     "drtg": 107.9,
-    "net_rtg": 1.9
+    "net_rtg": 2.0
    },
    "rest_days": 1,
    "injuries": [
+    {
+     "team_id": "1",
+     "team": "Atlanta Hawks",
+     "athlete_id": "4397183",
+     "name": "Aaron Wiggins",
+     "position": "G",
+     "status": "Day-To-Day",
+     "injury": "Left Achilles Tendinitis",
+     "return_date": "2026-12-19",
+     "updated": "2026-12-18T04:43Z",
+     "comment": "Wiggins (Achilles) won't return to Thursday's game against Denver. He finished with two points (0-3 FG, 0-1 3Pt, 2-2 FT), one assist and one steal over 11 minutes."
+    },
     {
      "team_id": "1",
      "team": "Atlanta Hawks",
@@ -7943,20 +7447,20 @@
      "name": "Nickeil Alexander-Walker",
      "position": "G",
      "team_id": "1",
-     "gp": 25,
-     "gs": 25,
-     "last_game": "2026-12-15",
-     "min": 31.6,
-     "pts": 20.3,
+     "gp": 26,
+     "gs": 26,
+     "last_game": "2026-12-18",
+     "min": 31.7,
+     "pts": 20.7,
      "reb": 3.3,
-     "ast": 2.8,
-     "stl": 1.2,
-     "blk": 0.4,
-     "tov": 1.7,
+     "ast": 2.9,
+     "stl": 1.1,
+     "blk": 0.5,
+     "tov": 1.8,
      "plus_minus": 0.2,
-     "fg_pct": 40.1,
-     "fg3_pct": 33.3,
-     "ft_pct": 90.8,
+     "fg_pct": 40.3,
+     "fg3_pct": 33.7,
+     "ft_pct": 91.4,
      "injury_status": null
     },
     {
@@ -8006,19 +7510,19 @@
      "name": "Onyeka Okongwu",
      "position": "F",
      "team_id": "1",
-     "gp": 25,
-     "gs": 25,
-     "last_game": "2026-12-15",
+     "gp": 26,
+     "gs": 26,
+     "last_game": "2026-12-18",
      "min": 30.7,
-     "pts": 14.3,
+     "pts": 14.4,
      "reb": 7.9,
      "ast": 2.6,
-     "stl": 0.8,
+     "stl": 0.9,
      "blk": 1.0,
      "tov": 1.4,
-     "plus_minus": 0.6,
-     "fg_pct": 48.9,
-     "fg3_pct": 31.9,
+     "plus_minus": 0.8,
+     "fg_pct": 48.5,
+     "fg3_pct": 32.2,
      "ft_pct": 72.2,
      "injury_status": null
     },
@@ -8027,21 +7531,21 @@
      "name": "Aaron Wiggins",
      "position": "G",
      "team_id": "1",
-     "gp": 25,
+     "gp": 26,
      "gs": 2,
-     "last_game": "2026-12-15",
-     "min": 26.4,
-     "pts": 14.2,
-     "reb": 3.4,
+     "last_game": "2026-12-18",
+     "min": 25.8,
+     "pts": 13.7,
+     "reb": 3.3,
      "ast": 2.2,
      "stl": 0.9,
      "blk": 0.3,
      "tov": 1.6,
-     "plus_minus": 3.0,
-     "fg_pct": 44.3,
-     "fg3_pct": 40.0,
-     "ft_pct": 66.7,
-     "injury_status": null
+     "plus_minus": 2.5,
+     "fg_pct": 43.8,
+     "fg3_pct": 39.8,
+     "ft_pct": 69.6,
+     "injury_status": "Day-To-Day"
     }
    ]
   },
@@ -8363,27 +7867,27 @@
    ]
   },
   "prediction": {
-   "home_points": 110.7,
-   "away_points": 107.3,
-   "home_margin": 3.4,
-   "home_win_prob": 0.596,
-   "away_win_prob": 0.404,
+   "home_points": 110.9,
+   "away_points": 107.2,
+   "home_margin": 3.7,
+   "home_win_prob": 0.602,
+   "away_win_prob": 0.398,
    "margin_range80": [
-    -14.7,
-    21.6
+    -14.5,
+    21.8
    ],
-   "total": 218.0,
+   "total": 218.1,
    "total_range80": [
-    194.3,
-    241.7
+    194.4,
+    241.8
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
    "factors": {
-    "team_strength": 0.1,
+    "team_strength": 0.6,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": 1.3
+    "injuries": 1.1
    },
    "back_to_back": {
     "home": false,
@@ -8396,6 +7900,12 @@
       "name": "Jalen Johnson",
       "status": "Out",
       "impact": -2.1
+     },
+     {
+      "athlete_id": "4397183",
+      "name": "Aaron Wiggins",
+      "status": "Day-To-Day",
+      "impact": -0.2
      }
     ],
     "away": [
@@ -8409,8 +7919,8 @@
    },
    "ratings": {
     "home": {
-     "offense": 0.6,
-     "defense": -0.0
+     "offense": 1.0,
+     "defense": -0.1
     },
     "away": {
      "offense": -2.6,
@@ -8435,7 +7945,7 @@
     "team_id": "6",
     "abbr": "DAL",
     "conference": "Western Conference",
-    "seed": 8,
+    "seed": 7,
     "wins": 15,
     "losses": 11,
     "win_pct": 0.5769231,
@@ -8483,11 +7993,35 @@
      "athlete_id": "5106040",
      "name": "Tobi Lawal",
      "position": "F",
-     "status": "Out",
+     "status": "Day-To-Day",
      "injury": "Left Ankle Sprain",
      "return_date": "2026-12-19",
-     "updated": "2026-12-17T22:37Z",
+     "updated": "2026-12-18T04:17Z",
      "comment": "Lawal (ankle) has been ruled out for Thursday's game against the 76ers."
+    },
+    {
+     "team_id": "6",
+     "team": "Dallas Mavericks",
+     "athlete_id": "5105806",
+     "name": "Jett Howard",
+     "position": "G",
+     "status": "Day-To-Day",
+     "injury": "Right Knee",
+     "return_date": "2026-12-19",
+     "updated": "2026-12-18T04:17Z",
+     "comment": "Howard (right knee sprain) is out for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com."
+    },
+    {
+     "team_id": "6",
+     "team": "Dallas Mavericks",
+     "athlete_id": "6442",
+     "name": "Kyrie Irving",
+     "position": "G",
+     "status": "Day-To-Day",
+     "injury": "Left Knee Not Specified",
+     "return_date": "2026-12-19",
+     "updated": "2026-12-18T04:16Z",
+     "comment": "Irving (knee) has been ruled out for Thursday's game against Philadelphia due to left knee injury management."
     },
     {
      "team_id": "6",
@@ -8500,30 +8034,6 @@
      "return_date": "2026-12-19",
      "updated": "2026-12-17T22:33Z",
      "comment": "De Larrea (knee) has been ruled out for Thursday's game against the 76ers."
-    },
-    {
-     "team_id": "6",
-     "team": "Dallas Mavericks",
-     "athlete_id": "5105806",
-     "name": "Jett Howard",
-     "position": "G",
-     "status": "Out",
-     "injury": "Right Knee",
-     "return_date": "2026-12-19",
-     "updated": "2026-12-17T18:22Z",
-     "comment": "Howard (right knee sprain) is out for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com."
-    },
-    {
-     "team_id": "6",
-     "team": "Dallas Mavericks",
-     "athlete_id": "6442",
-     "name": "Kyrie Irving",
-     "position": "G",
-     "status": "Out",
-     "injury": "Left Knee Not Specified",
-     "return_date": "2026-12-19",
-     "updated": "2026-12-17T18:14Z",
-     "comment": "Irving (knee) has been ruled out for Thursday's game against Philadelphia due to left knee injury management."
     },
     {
      "team_id": "6",
@@ -8603,7 +8113,7 @@
      "fg_pct": 41.9,
      "fg3_pct": 32.1,
      "ft_pct": 88.2,
-     "injury_status": "Out"
+     "injury_status": "Day-To-Day"
     },
     {
      "athlete_id": "4278078",
@@ -8916,19 +8426,19 @@
    ]
   },
   "prediction": {
-   "home_points": 116.7,
+   "home_points": 117.9,
    "away_points": 116.5,
-   "home_margin": 0.2,
-   "home_win_prob": 0.507,
-   "away_win_prob": 0.493,
+   "home_margin": 1.4,
+   "home_win_prob": 0.539,
+   "away_win_prob": 0.461,
    "margin_range80": [
-    -17.9,
-    18.4
+    -16.8,
+    19.5
    ],
-   "total": 233.3,
+   "total": 234.5,
    "total_range80": [
-    209.6,
-    257.0
+    210.8,
+    258.2
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -8936,7 +8446,7 @@
     "team_strength": 1.2,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": -2.9
+    "injuries": -1.8
    },
    "back_to_back": {
     "home": false,
@@ -8945,16 +8455,16 @@
    "injury_impact": {
     "home": [
      {
-      "athlete_id": "6442",
-      "name": "Kyrie Irving",
-      "status": "Out",
-      "impact": -1.8
-     },
-     {
       "athlete_id": "4278078",
       "name": "P.J. Washington",
       "status": "Out",
       "impact": -1.2
+     },
+     {
+      "athlete_id": "6442",
+      "name": "Kyrie Irving",
+      "status": "Day-To-Day",
+      "impact": -0.6
      }
     ],
     "away": []
@@ -8987,71 +8497,71 @@
     "team_id": "7",
     "abbr": "DEN",
     "conference": "Western Conference",
-    "seed": 7,
+    "seed": 8,
     "wins": 14,
-    "losses": 10,
-    "win_pct": 0.5833333,
-    "games_behind": "7",
-    "home": "5-4",
+    "losses": 11,
+    "win_pct": 0.56,
+    "games_behind": "7.5",
+    "home": "5-5",
     "road": "8-6",
-    "last10": "5-5",
-    "streak": "W2",
-    "ppg": 115.5,
-    "opp_ppg": 115.916664
+    "last10": "4-6",
+    "streak": "L1",
+    "ppg": 115.48,
+    "opp_ppg": 116.16
    },
    "stats": {
-    "gp": 24,
+    "gp": 25,
     "record": [
      14,
-     10
+     11
     ],
     "home_record": [
      5,
-     4
+     5
     ],
     "away_record": [
      9,
      6
     ],
     "ppg": 115.5,
-    "opp_ppg": 115.9,
-    "avg_margin": -0.4,
+    "opp_ppg": 116.2,
+    "avg_margin": -0.7,
     "last10_record": [
-     5,
-     5
+     4,
+     6
     ],
-    "last10_margin": -3.1,
-    "last_game": "2026-12-16T04:00Z",
-    "pace": 101.7,
-    "ortg": 113.6,
+    "last10_margin": -4.4,
+    "last_game": "2026-12-18T02:00Z",
+    "pace": 101.9,
+    "ortg": 113.3,
     "drtg": 114.0,
-    "net_rtg": -0.4
+    "net_rtg": -0.7
    },
    "rest_days": 1,
    "injuries": [
     {
      "team_id": "7",
      "team": "Denver Nuggets",
-     "athlete_id": "4066648",
-     "name": "Rui Hachimura",
+     "athlete_id": "3936099",
+     "name": "Derrick Jones Jr.",
      "position": "F",
-     "status": "Out",
+     "status": "Day-To-Day",
      "injury": "Not Injury Related",
      "return_date": "2026-12-19",
-     "updated": "2026-12-17T19:18Z",
-     "comment": "Hachimura (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post."
+     "updated": "2026-12-18T04:44Z",
+     "comment": "Jones (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post."
     },
     {
      "team_id": "7",
      "team": "Denver Nuggets",
-     "athlete_id": "3936099",
-     "name": "Derrick Jones Jr.",
+     "athlete_id": "4066648",
+     "name": "Rui Hachimura",
      "position": "F",
-     "status": "Out",
+     "status": "Day-To-Day",
      "injury": "Not Injury Related",
      "return_date": "2026-12-19",
-     "updated": "2026-12-17T19:16Z",
-     "comment": "Jones (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post."
+     "updated": "2026-12-18T04:44Z",
+     "comment": "Hachimura (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post."
     },
     {
      "team_id": "7",
@@ -9059,10 +8569,10 @@
      "athlete_id": "2991139",
      "name": "Kris Dunn",
      "position": "G",
-     "status": "Out",
+     "status": "Day-To-Day",
      "injury": "Not Injury Related",
      "return_date": "2026-12-19",
-     "updated": "2026-12-17T19:13Z",
+     "updated": "2026-12-18T04:44Z",
      "comment": "Dunn (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post."
     },
     {
@@ -9084,20 +8594,20 @@
      "name": "Jamal Murray",
      "position": "G",
      "team_id": "7",
-     "gp": 23,
-     "gs": 23,
-     "last_game": "2026-12-16",
-     "min": 36.0,
-     "pts": 25.6,
-     "reb": 4.3,
-     "ast": 5.1,
+     "gp": 24,
+     "gs": 24,
+     "last_game": "2026-12-18",
+     "min": 36.2,
+     "pts": 25.9,
+     "reb": 4.4,
+     "ast": 5.3,
      "stl": 1.3,
      "blk": 1.0,
      "tov": 2.3,
-     "plus_minus": 4.5,
-     "fg_pct": 50.5,
-     "fg3_pct": 44.4,
-     "ft_pct": 89.9,
+     "plus_minus": 4.0,
+     "fg_pct": 49.9,
+     "fg3_pct": 43.6,
+     "ft_pct": 90.3,
      "injury_status": null
     },
     {
@@ -9105,20 +8615,20 @@
      "name": "Nikola Jokic",
      "position": "C",
      "team_id": "7",
-     "gp": 24,
-     "gs": 24,
-     "last_game": "2026-12-16",
-     "min": 36.3,
-     "pts": 24.1,
+     "gp": 25,
+     "gs": 25,
+     "last_game": "2026-12-18",
+     "min": 36.4,
+     "pts": 24.3,
      "reb": 10.4,
      "ast": 8.8,
      "stl": 1.5,
      "blk": 0.8,
-     "tov": 3.5,
-     "plus_minus": 2.5,
-     "fg_pct": 52.7,
-     "fg3_pct": 32.0,
-     "ft_pct": 86.8,
+     "tov": 3.8,
+     "plus_minus": 2.3,
+     "fg_pct": 53.1,
+     "fg3_pct": 32.4,
+     "ft_pct": 85.7,
      "injury_status": null
     },
     {
@@ -9126,19 +8636,19 @@
      "name": "Christian Braun",
      "position": "G",
      "team_id": "7",
-     "gp": 23,
-     "gs": 23,
-     "last_game": "2026-12-16",
+     "gp": 24,
+     "gs": 24,
+     "last_game": "2026-12-18",
      "min": 33.0,
-     "pts": 13.2,
+     "pts": 12.9,
      "reb": 4.5,
      "ast": 2.6,
      "stl": 1.7,
      "blk": 0.3,
      "tov": 1.2,
-     "plus_minus": 3.5,
+     "plus_minus": 3.2,
      "fg_pct": 50.2,
-     "fg3_pct": 36.2,
+     "fg3_pct": 35.8,
      "ft_pct": 81.8,
      "injury_status": null
     },
@@ -9147,19 +8657,19 @@
      "name": "Cameron Johnson",
      "position": "F",
      "team_id": "7",
-     "gp": 21,
-     "gs": 21,
-     "last_game": "2026-12-16",
-     "min": 28.2,
-     "pts": 12.2,
+     "gp": 22,
+     "gs": 22,
+     "last_game": "2026-12-18",
+     "min": 28.1,
+     "pts": 12.0,
      "reb": 3.3,
      "ast": 2.5,
-     "stl": 1.3,
+     "stl": 1.4,
      "blk": 0.2,
      "tov": 1.3,
-     "plus_minus": 2.4,
-     "fg_pct": 44.0,
-     "fg3_pct": 34.7,
+     "plus_minus": 2.2,
+     "fg_pct": 43.3,
+     "fg3_pct": 34.4,
      "ft_pct": 80.5,
      "injury_status": null
     },
@@ -9168,19 +8678,19 @@
      "name": "Julian Strawther",
      "position": "G",
      "team_id": "7",
-     "gp": 8,
+     "gp": 9,
      "gs": 1,
-     "last_game": "2026-12-16",
-     "min": 18.2,
-     "pts": 11.0,
-     "reb": 3.2,
+     "last_game": "2026-12-18",
+     "min": 18.7,
+     "pts": 10.9,
+     "reb": 3.0,
      "ast": 2.2,
-     "stl": 0.5,
+     "stl": 0.6,
      "blk": 0.0,
-     "tov": 1.0,
-     "plus_minus": -1.0,
-     "fg_pct": 44.1,
-     "fg3_pct": 33.3,
+     "tov": 1.1,
+     "plus_minus": -1.3,
+     "fg_pct": 44.7,
+     "fg3_pct": 34.1,
      "ft_pct": 83.3,
      "injury_status": null
     }
@@ -9468,24 +8978,24 @@
    ]
   },
   "prediction": {
-   "home_points": 116.3,
-   "away_points": 116.9,
-   "home_margin": -0.6,
-   "home_win_prob": 0.482,
-   "away_win_prob": 0.518,
+   "home_points": 116.2,
+   "away_points": 117.3,
+   "home_margin": -1.1,
+   "home_win_prob": 0.47,
+   "away_win_prob": 0.53,
    "margin_range80": [
-    -18.8,
-    17.5
+    -19.2,
+    17.1
    ],
-   "total": 233.3,
+   "total": 233.5,
    "total_range80": [
-    209.6,
-    256.9
+    209.8,
+    257.2
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
    "factors": {
-    "team_strength": -4.0,
+    "team_strength": -4.4,
     "home_court": 2.0,
     "rest": -0.0,
     "injuries": 1.3
@@ -9507,12 +9017,1096 @@
    },
    "ratings": {
     "home": {
-     "offense": 2.8,
-     "defense": 3.1
+     "offense": 2.7,
+     "defense": 3.4
     },
     "away": {
      "offense": 1.9,
-     "defense": -1.7
+     "defense": -1.8
+    }
+   }
+  }
+ },
+ {
+  "id": "401910149",
+  "date": "2026-12-20T20:00Z",
+  "season_type": 2,
+  "state": "pre",
+  "neutral": false,
+  "venue": "Barclays Center",
+  "date_kst": "2026-12-21T05:00:00+09:00",
+  "home": {
+   "id": "17",
+   "abbr": "BKN",
+   "name": "Brooklyn Nets",
+   "standing": {
+    "team_id": "17",
+    "abbr": "BKN",
+    "conference": "Eastern Conference",
+    "seed": 12,
+    "wins": 9,
+    "losses": 17,
+    "win_pct": 0.34615386,
+    "games_behind": "9.5",
+    "home": "2-9",
+    "road": "7-8",
+    "last10": "6-4",
+    "streak": "L1",
+    "ppg": 111.19231,
+    "opp_ppg": 116.65385
+   },
+   "stats": {
+    "gp": 26,
+    "record": [
+     9,
+     17
+    ],
+    "home_record": [
+     2,
+     9
+    ],
+    "away_record": [
+     7,
+     8
+    ],
+    "ppg": 111.2,
+    "opp_ppg": 116.7,
+    "avg_margin": -5.5,
+    "last10_record": [
+     6,
+     4
+    ],
+    "last10_margin": 0.3,
+    "last_game": "2026-12-17T00:30Z",
+    "pace": 100.6,
+    "ortg": 110.5,
+    "drtg": 115.9,
+    "net_rtg": -5.4
+   },
+   "rest_days": 1,
+   "injuries": [
+    {
+     "team_id": "17",
+     "team": "Brooklyn Nets",
+     "athlete_id": "3150844",
+     "name": "Moritz Wagner",
+     "position": "C",
+     "status": "Out",
+     "injury": "Left Knee Soreness",
+     "return_date": "2026-12-18",
+     "updated": "2026-12-17T21:04Z",
+     "comment": "Wagner (left knee injury management) is probable for Friday's game against the Magic."
+    },
+    {
+     "team_id": "17",
+     "team": "Brooklyn Nets",
+     "athlete_id": "5279130",
+     "name": "Nolan Traore",
+     "position": "G",
+     "status": "Out",
+     "injury": "Right Hamstring Strain",
+     "return_date": "2027-01-27",
+     "updated": "2026-11-23T15:22Z",
+     "comment": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports."
+    }
+   ],
+   "top_players": [
+    {
+     "athlete_id": "3064514",
+     "name": "Julius Randle",
+     "position": "F",
+     "team_id": "17",
+     "gp": 26,
+     "gs": 26,
+     "last_game": "2026-12-17",
+     "min": 33.9,
+     "pts": 22.9,
+     "reb": 6.3,
+     "ast": 4.3,
+     "stl": 1.1,
+     "blk": 0.1,
+     "tov": 3.7,
+     "plus_minus": -1.8,
+     "fg_pct": 49.0,
+     "fg3_pct": 34.1,
+     "ft_pct": 83.1,
+     "injury_status": null
+    },
+    {
+     "athlete_id": "4397688",
+     "name": "Trey Murphy III",
+     "position": "F",
+     "team_id": "17",
+     "gp": 18,
+     "gs": 17,
+     "last_game": "2026-12-17",
+     "min": 33.0,
+     "pts": 17.1,
+     "reb": 4.7,
+     "ast": 2.8,
+     "stl": 1.4,
+     "blk": 0.3,
+     "tov": 1.7,
+     "plus_minus": -4.3,
+     "fg_pct": 45.0,
+     "fg3_pct": 36.5,
+     "ft_pct": 88.7,
+     "injury_status": null
+    },
+    {
+     "athlete_id": "5101761",
+     "name": "Mikel Brown Jr.",
+     "position": "G",
+     "team_id": "17",
+     "gp": 22,
+     "gs": 11,
+     "last_game": "2026-12-17",
+     "min": 25.9,
+     "pts": 14.5,
+     "reb": 2.1,
+     "ast": 3.8,
+     "stl": 0.7,
+     "blk": 0.1,
+     "tov": 2.0,
+     "plus_minus": -0.7,
+     "fg_pct": 41.2,
+     "fg3_pct": 39.7,
+     "ft_pct": 82.0,
+     "injury_status": null
+    },
+    {
+     "athlete_id": "5279130",
+     "name": "Nolan Traore",
+     "position": "G",
+     "team_id": "17",
+     "gp": 14,
+     "gs": 10,
+     "last_game": "2026-11-21",
+     "min": 22.3,
+     "pts": 12.9,
+     "reb": 1.6,
+     "ast": 2.7,
+     "stl": 1.1,
+     "blk": 0.4,
+     "tov": 1.4,
+     "plus_minus": -5.4,
+     "fg_pct": 51.1,
+     "fg3_pct": 40.4,
+     "ft_pct": 70.0,
+     "injury_status": "Out"
+    },
+    {
+     "athlete_id": "4277956",
+     "name": "Jordan Poole",
+     "position": "G",
+     "team_id": "17",
+     "gp": 22,
+     "gs": 0,
+     "last_game": "2026-12-17",
+     "min": 21.2,
+     "pts": 11.9,
+     "reb": 1.7,
+     "ast": 2.6,
+     "stl": 0.7,
+     "blk": 0.2,
+     "tov": 1.3,
+     "plus_minus": -2.9,
+     "fg_pct": 42.2,
+     "fg3_pct": 41.0,
+     "ft_pct": 92.0,
+     "injury_status": null
+    }
+   ]
+  },
+  "away": {
+   "id": "27",
+   "abbr": "WSH",
+   "name": "Washington Wizards",
+   "standing": {
+    "team_id": "27",
+    "abbr": "WSH",
+    "conference": "Eastern Conference",
+    "seed": 13,
+    "wins": 9,
+    "losses": 18,
+    "win_pct": 0.33333334,
+    "games_behind": "10",
+    "home": "4-8",
+    "road": "5-10",
+    "last10": "3-7",
+    "streak": "L3",
+    "ppg": 109.07407,
+    "opp_ppg": 115.92593
+   },
+   "stats": {
+    "gp": 27,
+    "record": [
+     9,
+     18
+    ],
+    "home_record": [
+     4,
+     8
+    ],
+    "away_record": [
+     5,
+     10
+    ],
+    "ppg": 109.1,
+    "opp_ppg": 115.9,
+    "avg_margin": -6.9,
+    "last10_record": [
+     3,
+     7
+    ],
+    "last10_margin": -7.4,
+    "last_game": "2026-12-17T00:00Z",
+    "pace": 101.0,
+    "ortg": 108.0,
+    "drtg": 114.8,
+    "net_rtg": -6.8
+   },
+   "rest_days": 1,
+   "injuries": [
+    {
+     "team_id": "27",
+     "team": "Washington Wizards",
+     "athlete_id": "4997537",
+     "name": "Tristan Vukcevic",
+     "position": "F",
+     "status": "Out",
+     "injury": "Left Hip Pinched Nerve",
+     "return_date": "2026-12-26",
+     "updated": "2026-12-02T20:48Z",
+     "comment": "Vukcevic (hip) has been ruled out for Thursday's game at Miami."
+    },
+    {
+     "team_id": "27",
+     "team": "Washington Wizards",
+     "athlete_id": "4432907",
+     "name": "Justin Champagnie",
+     "position": "F",
+     "status": "Out",
+     "injury": "Right Foot Not Specified",
+     "return_date": "2027-02-25",
+     "updated": "2026-10-28T18:38Z",
+     "comment": "Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic."
+    },
+    {
+     "team_id": "27",
+     "team": "Washington Wizards",
+     "athlete_id": "4606840",
+     "name": "Jamir Watkins",
+     "position": "G",
+     "status": "Out",
+     "injury": "Left Knee Surgery",
+     "return_date": "2027-04-02",
+     "updated": "2026-07-30T20:11Z",
+     "comment": "The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL."
+    }
+   ],
+   "top_players": [
+    {
+     "athlete_id": "6583",
+     "name": "Anthony Davis",
+     "position": "F",
+     "team_id": "27",
+     "gp": 24,
+     "gs": 24,
+     "last_game": "2026-12-17",
+     "min": 34.7,
+     "pts": 24.8,
+     "reb": 11.2,
+     "ast": 2.5,
+     "stl": 1.1,
+     "blk": 1.5,
+     "tov": 1.9,
+     "plus_minus": -3.2,
+     "fg_pct": 52.0,
+     "fg3_pct": 31.2,
+     "ft_pct": 82.5,
+     "injury_status": null
+    },
+    {
+     "athlete_id": "4277905",
+     "name": "Trae Young",
+     "position": "G",
+     "team_id": "27",
+     "gp": 27,
+     "gs": 27,
+     "last_game": "2026-12-17",
+     "min": 34.0,
+     "pts": 17.5,
+     "reb": 2.7,
+     "ast": 8.9,
+     "stl": 1.1,
+     "blk": 0.2,
+     "tov": 2.6,
+     "plus_minus": -2.9,
+     "fg_pct": 40.2,
+     "fg3_pct": 36.0,
+     "ft_pct": 85.0,
+     "injury_status": null
+    },
+    {
+     "athlete_id": "5142718",
+     "name": "AJ Dybantsa",
+     "position": "F",
+     "team_id": "27",
+     "gp": 23,
+     "gs": 23,
+     "last_game": "2026-12-17",
+     "min": 34.3,
+     "pts": 17.1,
+     "reb": 7.4,
+     "ast": 3.0,
+     "stl": 1.0,
+     "blk": 0.4,
+     "tov": 2.3,
+     "plus_minus": -5.5,
+     "fg_pct": 42.0,
+     "fg3_pct": 28.4,
+     "ft_pct": 75.5,
+     "injury_status": null
+    },
+    {
+     "athlete_id": "5174563",
+     "name": "Kyshawn George",
+     "position": "F",
+     "team_id": "27",
+     "gp": 27,
+     "gs": 27,
+     "last_game": "2026-12-17",
+     "min": 33.6,
+     "pts": 17.0,
+     "reb": 4.9,
+     "ast": 4.3,
+     "stl": 1.1,
+     "blk": 1.2,
+     "tov": 2.7,
+     "plus_minus": -3.6,
+     "fg_pct": 46.6,
+     "fg3_pct": 39.2,
+     "ft_pct": 77.5,
+     "injury_status": null
+    },
+    {
+     "athlete_id": "5160992",
+     "name": "Alex Sarr",
+     "position": "C",
+     "team_id": "27",
+     "gp": 26,
+     "gs": 26,
+     "last_game": "2026-12-17",
+     "min": 26.2,
+     "pts": 10.1,
+     "reb": 6.1,
+     "ast": 1.6,
+     "stl": 0.7,
+     "blk": 1.3,
+     "tov": 1.1,
+     "plus_minus": -3.3,
+     "fg_pct": 50.0,
+     "fg3_pct": 33.3,
+     "ft_pct": 66.7,
+     "injury_status": null
+    }
+   ]
+  },
+  "head_to_head": {
+   "games": 11,
+   "wins": 7,
+   "losses": 4,
+   "avg_margin": 3.0,
+   "recent": [
+    {
+     "id": "401810988",
+     "date": "2026-04-05T19:30Z",
+     "season": 2026,
+     "home": "BKN",
+     "away": "WSH",
+     "home_score": 121,
+     "away_score": 115
+    },
+    {
+     "id": "401810602",
+     "date": "2026-02-07T20:00Z",
+     "season": 2026,
+     "home": "BKN",
+     "away": "WSH",
+     "home_score": 127,
+     "away_score": 113
+    },
+    {
+     "id": "401810332",
+     "date": "2026-01-03T00:00Z",
+     "season": 2026,
+     "home": "WSH",
+     "away": "BKN",
+     "home_score": 119,
+     "away_score": 99
+    },
+    {
+     "id": "401810090",
+     "date": "2025-11-16T23:00Z",
+     "season": 2026,
+     "home": "WSH",
+     "away": "BKN",
+     "home_score": 106,
+     "away_score": 129
+    },
+    {
+     "id": "401705641",
+     "date": "2025-03-29T23:00Z",
+     "season": 2025,
+     "home": "WSH",
+     "away": "BKN",
+     "home_score": 112,
+     "away_score": 115
+    },
+    {
+     "id": "401705390",
+     "date": "2025-02-25T00:00Z",
+     "season": 2025,
+     "home": "WSH",
+     "away": "BKN",
+     "home_score": 107,
+     "away_score": 99
+    },
+    {
+     "id": "401705286",
+     "date": "2025-02-06T00:30Z",
+     "season": 2025,
+     "home": "BKN",
+     "away": "WSH",
+     "home_score": 102,
+     "away_score": 119
+    },
+    {
+     "id": "401585678",
+     "date": "2024-03-27T23:00Z",
+     "season": 2024,
+     "home": "WSH",
+     "away": "BKN",
+     "home_score": 119,
+     "away_score": 122
+    },
+    {
+     "id": "401585058",
+     "date": "2023-12-30T00:00Z",
+     "season": 2024,
+     "home": "WSH",
+     "away": "BKN",
+     "home_score": 110,
+     "away_score": 104
+    },
+    {
+     "id": "401616473",
+     "date": "2023-12-09T00:30Z",
+     "season": 2024,
+     "home": "BKN",
+     "away": "WSH",
+     "home_score": 124,
+     "away_score": 97
+    }
+   ]
+  },
+  "prediction": {
+   "home_points": 118.7,
+   "away_points": 114.9,
+   "home_margin": 3.8,
+   "home_win_prob": 0.606,
+   "away_win_prob": 0.394,
+   "margin_range80": [
+    -14.3,
+    22.0
+   ],
+   "total": 233.5,
+   "total_range80": [
+    209.8,
+    257.2
+   ],
+   "sigma": 14.15,
+   "total_sigma": 18.49,
+   "factors": {
+    "team_strength": 2.5,
+    "home_court": 2.0,
+    "rest": -0.0,
+    "injuries": -0.7
+   },
+   "back_to_back": {
+    "home": false,
+    "away": false
+   },
+   "injury_impact": {
+    "home": [
+     {
+      "athlete_id": "3150844",
+      "name": "Moritz Wagner",
+      "status": "Out",
+      "impact": -0.7
+     }
+    ],
+    "away": []
+   },
+   "ratings": {
+    "home": {
+     "offense": -1.3,
+     "defense": 3.0
+    },
+    "away": {
+     "offense": -1.4,
+     "defense": 5.4
+    }
+   }
+  }
+ },
+ {
+  "id": "401910150",
+  "date": "2026-12-20T20:30Z",
+  "season_type": 2,
+  "state": "pre",
+  "neutral": false,
+  "venue": "Scotiabank Arena",
+  "date_kst": "2026-12-21T05:30:00+09:00",
+  "home": {
+   "id": "28",
+   "abbr": "TOR",
+   "name": "Toronto Raptors",
+   "standing": {
+    "team_id": "28",
+    "abbr": "TOR",
+    "conference": "Eastern Conference",
+    "seed": 11,
+    "wins": 10,
+    "losses": 16,
+    "win_pct": 0.3846154,
+    "games_behind": "8.5",
+    "home": "5-8",
+    "road": "5-8",
+    "last10": "4-6",
+    "streak": "L3",
+    "ppg": 111.92308,
+    "opp_ppg": 111.69231
+   },
+   "stats": {
+    "gp": 26,
+    "record": [
+     10,
+     16
+    ],
+    "home_record": [
+     5,
+     8
+    ],
+    "away_record": [
+     5,
+     8
+    ],
+    "ppg": 111.9,
+    "opp_ppg": 111.7,
+    "avg_margin": 0.2,
+    "last10_record": [
+     4,
+     6
+    ],
+    "last10_margin": 0.3,
+    "last_game": "2026-12-17T00:30Z",
+    "pace": 99.9,
+    "ortg": 112.1,
+    "drtg": 111.9,
+    "net_rtg": 0.2
+   },
+   "rest_days": 1,
+   "injuries": [
+    {
+     "team_id": "28",
+     "team": "Toronto Raptors",
+     "athlete_id": "5093267",
+     "name": "Collin Murray-Boyles",
+     "position": "F",
+     "status": "Out",
+     "injury": "Left Lower Leg Bruise",
+     "return_date": "2026-12-18",
+     "updated": "2026-12-17T21:22Z",
+     "comment": "Murray-Boyles (shin) is questionable for Friday's game against the Warriors."
+    },
+    {
+     "team_id": "28",
+     "team": "Toronto Raptors",
+     "athlete_id": "4431893",
+     "name": "Jamison Battle",
+     "position": "F",
+     "status": "Day-To-Day",
+     "injury": "Back Soreness",
+     "return_date": "2026-12-18",
+     "updated": "2026-12-17T21:20Z",
+     "comment": "Battle (back) is questionable for Friday's game against the Warriors."
+    },
+    {
+     "team_id": "28",
+     "team": "Toronto Raptors",
+     "athlete_id": "4433134",
+     "name": "Scottie Barnes",
+     "position": "F",
+     "status": "Out",
+     "injury": "Right Knee",
+     "return_date": "2026-12-20",
+     "updated": "2026-12-17T21:18Z",
+     "comment": "Barnes (knee) is out for Friday's game against the Warriors."
+    },
+    {
+     "team_id": "28",
+     "team": "Toronto Raptors",
+     "athlete_id": "6450",
+     "name": "Kawhi Leonard",
+     "position": "F",
+     "status": "Out",
+     "injury": "Left Knee Surgery",
+     "return_date": "2027-02-26",
+     "updated": "2026-12-17T19:26Z",
+     "comment": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports."
+    },
+    {
+     "team_id": "28",
+     "team": "Toronto Raptors",
+     "athlete_id": "4411057",
+     "name": "Kevin McCullar Jr.",
+     "position": "G",
+     "status": "Day-To-Day",
+     "injury": "Hamstring",
+     "return_date": "2026-12-20",
+     "updated": "2026-12-17T16:15Z",
+     "comment": "McCullar (illness) has been transferred from the G League's Raptors 905 to Toronto and is listed as available for Wednesday's game against the Wizards."
+    },
+    {
+     "team_id": "28",
+     "team": "Toronto Raptors",
+     "athlete_id": "4431684",
+     "name": "Trayce Jackson-Davis",
+     "position": "F",
+     "status": "Out",
+     "injury": "Left Ankle Sprain",
+     "return_date": "2026-12-22",
+     "updated": "2026-12-07T15:38Z",
+     "comment": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports."
+    }
+   ],
+   "top_players": [
+    {
+     "athlete_id": "4433134",
+     "name": "Scottie Barnes",
+     "position": "F",
+     "team_id": "28",
+     "gp": 20,
+     "gs": 20,
+     "last_game": "2026-12-17",
+     "min": 35.0,
+     "pts": 28.1,
+     "reb": 6.8,
+     "ast": 5.5,
+     "stl": 1.6,
+     "blk": 1.1,
+     "tov": 2.7,
+     "plus_minus": 2.1,
+     "fg_pct": 50.7,
+     "fg3_pct": 28.6,
+     "ft_pct": 74.2,
+     "injury_status": "Out"
+    },
+    {
+     "athlete_id": "4395625",
+     "name": "RJ Barrett",
+     "position": "F",
+     "team_id": "28",
+     "gp": 17,
+     "gs": 17,
+     "last_game": "2026-12-17",
+     "min": 33.1,
+     "pts": 20.1,
+     "reb": 5.8,
+     "ast": 4.2,
+     "stl": 0.4,
+     "blk": 0.4,
+     "tov": 2.1,
+     "plus_minus": -3.1,
+     "fg_pct": 47.3,
+     "fg3_pct": 31.0,
+     "ft_pct": 60.4,
+     "injury_status": null
+    },
+    {
+     "athlete_id": "6450",
+     "name": "Kawhi Leonard",
+     "position": "F",
+     "team_id": "28",
+     "gp": 2,
+     "gs": 2,
+     "last_game": "2026-10-23",
+     "min": 26.0,
+     "pts": 19.5,
+     "reb": 7.5,
+     "ast": 1.5,
+     "stl": 3.5,
+     "blk": 0.5,
+     "tov": 2.0,
+     "plus_minus": 3.5,
+     "fg_pct": 32.4,
+     "fg3_pct": 28.6,
+     "ft_pct": 100.0,
+     "injury_status": "Out"
+    },
+    {
+     "athlete_id": "4395724",
+     "name": "Immanuel Quickley",
+     "position": "G",
+     "team_id": "28",
+     "gp": 23,
+     "gs": 23,
+     "last_game": "2026-12-17",
+     "min": 32.4,
+     "pts": 16.6,
+     "reb": 4.0,
+     "ast": 7.3,
+     "stl": 0.7,
+     "blk": 0.0,
+     "tov": 1.4,
+     "plus_minus": -0.2,
+     "fg_pct": 40.1,
+     "fg3_pct": 33.1,
+     "ft_pct": 82.9,
+     "injury_status": null
+    },
+    {
+     "athlete_id": "4684272",
+     "name": "Ja'Kobe Walter",
+     "position": "G",
+     "team_id": "28",
+     "gp": 26,
+     "gs": 22,
+     "last_game": "2026-12-17",
+     "min": 31.3,
+     "pts": 11.1,
+     "reb": 3.8,
+     "ast": 2.1,
+     "stl": 1.2,
+     "blk": 0.3,
+     "tov": 1.0,
+     "plus_minus": -1.3,
+     "fg_pct": 38.0,
+     "fg3_pct": 33.5,
+     "ft_pct": 76.9,
+     "injury_status": null
+    }
+   ]
+  },
+  "away": {
+   "id": "10",
+   "abbr": "HOU",
+   "name": "Houston Rockets",
+   "standing": {
+    "team_id": "10",
+    "abbr": "HOU",
+    "conference": "Western Conference",
+    "seed": 3,
+    "wins": 20,
+    "losses": 7,
+    "win_pct": 0.7407407,
+    "games_behind": "2.5",
+    "home": "14-2",
+    "road": "6-5",
+    "last10": "8-2",
+    "streak": "W1",
+    "ppg": 118.0,
+    "opp_ppg": 109.703705
+   },
+   "stats": {
+    "gp": 27,
+    "record": [
+     20,
+     7
+    ],
+    "home_record": [
+     14,
+     2
+    ],
+    "away_record": [
+     6,
+     5
+    ],
+    "ppg": 118.0,
+    "opp_ppg": 109.7,
+    "avg_margin": 8.3,
+    "last10_record": [
+     8,
+     2
+    ],
+    "last10_margin": 9.4,
+    "last_game": "2026-12-17T01:30Z",
+    "pace": 100.0,
+    "ortg": 118.0,
+    "drtg": 109.7,
+    "net_rtg": 8.3
+   },
+   "rest_days": 1,
+   "injuries": [
+    {
+     "team_id": "10",
+     "team": "Houston Rockets",
+     "athlete_id": "2991235",
+     "name": "Steven Adams",
+     "position": "C",
+     "status": "Day-To-Day",
+     "injury": "Back",
+     "return_date": "2026-12-18",
+     "updated": "2026-12-17T23:17Z",
+     "comment": "Adams (back) is questionable for Friday's game against Memphis."
+    }
+   ],
+   "top_players": [
+    {
+     "athlete_id": "4871144",
+     "name": "Alperen Sengun",
+     "position": "C",
+     "team_id": "10",
+     "gp": 24,
+     "gs": 24,
+     "last_game": "2026-12-17",
+     "min": 33.0,
+     "pts": 22.1,
+     "reb": 9.0,
+     "ast": 7.4,
+     "stl": 0.9,
+     "blk": 0.8,
+     "tov": 2.8,
+     "plus_minus": 9.3,
+     "fg_pct": 56.5,
+     "fg3_pct": 39.6,
+     "ft_pct": 71.5,
+     "injury_status": null
+    },
+    {
+     "athlete_id": "3202",
+     "name": "Kevin Durant",
+     "position": "F",
+     "team_id": "10",
+     "gp": 27,
+     "gs": 27,
+     "last_game": "2026-12-17",
+     "min": 33.4,
+     "pts": 21.7,
+     "reb": 5.0,
+     "ast": 4.0,
+     "stl": 0.5,
+     "blk": 0.7,
+     "tov": 2.4,
+     "plus_minus": 8.5,
+     "fg_pct": 50.8,
+     "fg3_pct": 40.2,
+     "ft_pct": 88.1,
+     "injury_status": null
+    },
+    {
+     "athlete_id": "4684740",
+     "name": "Amen Thompson",
+     "position": "G",
+     "team_id": "10",
+     "gp": 26,
+     "gs": 26,
+     "last_game": "2026-12-17",
+     "min": 32.6,
+     "pts": 17.2,
+     "reb": 7.0,
+     "ast": 3.2,
+     "stl": 0.9,
+     "blk": 0.6,
+     "tov": 1.6,
+     "plus_minus": 3.8,
+     "fg_pct": 58.7,
+     "fg3_pct": 41.2,
+     "ft_pct": 69.5,
+     "injury_status": null
+    },
+    {
+     "athlete_id": "4432639",
+     "name": "Jabari Smith Jr.",
+     "position": "F",
+     "team_id": "10",
+     "gp": 27,
+     "gs": 27,
+     "last_game": "2026-12-17",
+     "min": 32.4,
+     "pts": 15.5,
+     "reb": 6.5,
+     "ast": 2.0,
+     "stl": 0.6,
+     "blk": 0.8,
+     "tov": 0.9,
+     "plus_minus": 7.1,
+     "fg_pct": 46.8,
+     "fg3_pct": 38.6,
+     "ft_pct": 85.9,
+     "injury_status": null
+    },
+    {
+     "athlete_id": "2991230",
+     "name": "Fred VanVleet",
+     "position": "G",
+     "team_id": "10",
+     "gp": 22,
+     "gs": 22,
+     "last_game": "2026-12-17",
+     "min": 29.6,
+     "pts": 12.5,
+     "reb": 2.7,
+     "ast": 5.9,
+     "stl": 1.3,
+     "blk": 0.4,
+     "tov": 1.1,
+     "plus_minus": 8.4,
+     "fg_pct": 42.0,
+     "fg3_pct": 37.5,
+     "ft_pct": 75.0,
+     "injury_status": null
+    }
+   ]
+  },
+  "head_to_head": {
+   "games": 7,
+   "wins": 1,
+   "losses": 6,
+   "avg_margin": -10.6,
+   "recent": [
+    {
+     "id": "401910072",
+     "date": "2026-12-02T01:30Z",
+     "season": 2027,
+     "home": "HOU",
+     "away": "TOR",
+     "home_score": 119,
+     "away_score": 114
+    },
+    {
+     "id": "401810795",
+     "date": "2026-03-11T00:00Z",
+     "season": 2026,
+     "home": "HOU",
+     "away": "TOR",
+     "home_score": 113,
+     "away_score": 99
+    },
+    {
+     "id": "401809986",
+     "date": "2025-10-29T22:30Z",
+     "season": 2026,
+     "home": "TOR",
+     "away": "HOU",
+     "home_score": 121,
+     "away_score": 139
+    },
+    {
+     "id": "401705319",
+     "date": "2025-02-09T19:00Z",
+     "season": 2025,
+     "home": "HOU",
+     "away": "TOR",
+     "home_score": 94,
+     "away_score": 87
+    },
+    {
+     "id": "401704954",
+     "date": "2024-12-22T23:00Z",
+     "season": 2025,
+     "home": "TOR",
+     "away": "HOU",
+     "home_score": 110,
+     "away_score": 114
+    },
+    {
+     "id": "401585372",
+     "date": "2024-02-10T00:30Z",
+     "season": 2024,
+     "home": "TOR",
+     "away": "HOU",
+     "home_score": 107,
+     "away_score": 104
+    },
+    {
+     "id": "401585320",
+     "date": "2024-02-03T01:00Z",
+     "season": 2024,
+     "home": "HOU",
+     "away": "TOR",
+     "home_score": 135,
+     "away_score": 106
+    }
+   ]
+  },
+  "prediction": {
+   "home_points": 108.5,
+   "away_points": 114.5,
+   "home_margin": -6.0,
+   "home_win_prob": 0.336,
+   "away_win_prob": 0.664,
+   "margin_range80": [
+    -24.1,
+    12.1
+   ],
+   "total": 223.1,
+   "total_range80": [
+    199.4,
+    246.8
+   ],
+   "sigma": 14.15,
+   "total_sigma": 18.49,
+   "factors": {
+    "team_strength": -3.4,
+    "home_court": 2.0,
+    "rest": -0.0,
+    "injuries": -4.6
+   },
+   "back_to_back": {
+    "home": false,
+    "away": false
+   },
+   "injury_impact": {
+    "home": [
+     {
+      "athlete_id": "4433134",
+      "name": "Scottie Barnes",
+      "status": "Out",
+      "impact": -3.7
+     },
+     {
+      "athlete_id": "5093267",
+      "name": "Collin Murray-Boyles",
+      "status": "Out",
+      "impact": -0.8
+     },
+     {
+      "athlete_id": "4431893",
+      "name": "Jamison Battle",
+      "status": "Day-To-Day",
+      "impact": -0.2
+     }
+    ],
+    "away": [
+     {
+      "athlete_id": "2991235",
+      "name": "Steven Adams",
+      "status": "Day-To-Day",
+      "impact": -0.0
+     }
+    ]
+   },
+   "ratings": {
+    "home": {
+     "offense": 0.5,
+     "defense": -1.0
+    },
+    "away": {
+     "offense": 2.3,
+     "defense": -2.7
     }
    }
   }
