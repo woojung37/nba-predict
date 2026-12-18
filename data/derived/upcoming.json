@@ -3,16 +3,10 @@
   "id": "401910130",
   "date": "2026-12-18T00:00Z",
   "season_type": 2,
-  "state": "pre",
+  "state": "in",
   "neutral": false,
   "venue": "Gainbridge Fieldhouse",
   "date_kst": "2026-12-18T09:00:00+09:00",
-  "odds": {
-   "provider": "DraftKings",
-   "details": "POR -1.5",
-   "spread": 1.5,
-   "over_under": 227.5
-  },
   "home": {
    "id": "11",
    "abbr": "IND",
@@ -501,96 +495,26 @@
     }
    ]
   },
-  "prediction": {
+  "pre_game_prediction": {
    "home_points": 110.9,
    "away_points": 111.4,
    "home_margin": -0.5,
    "home_win_prob": 0.486,
-   "away_win_prob": 0.514,
    "margin_range80": [
     -18.6,
     17.6
    ],
-   "total": 222.3,
-   "total_range80": [
-    198.6,
-    246.0
-   ],
-   "sigma": 14.15,
-   "total_sigma": 18.49,
-   "factors": {
-    "team_strength": 0.1,
-    "home_court": 2.0,
-    "rest": -3.0,
-    "injuries": 0.3
-   },
-   "back_to_back": {
-    "home": true,
-    "away": false
-   },
-   "injury_impact": {
-    "home": [
-     {
-      "athlete_id": "4396993",
-      "name": "Tyrese Haliburton",
-      "status": "Out",
-      "impact": -2.0
-     },
-     {
-      "athlete_id": "4592829",
-      "name": "Quenton Jackson",
-      "status": "Out",
-      "impact": -0.6
-     }
-    ],
-    "away": [
-     {
-      "athlete_id": "6606",
-      "name": "Damian Lillard",
-      "status": "Out",
-      "impact": -1.9
-     },
-     {
-      "athlete_id": "3995",
-      "name": "Jrue Holiday",
-      "status": "Out",
-      "impact": -1.2
-     }
-    ]
-   },
-   "ratings": {
-    "home": {
-     "offense": 2.6,
-     "defense": 1.3
-    },
-    "away": {
-     "offense": -0.3,
-     "defense": -1.4
-    }
-   },
-   "vs_line": {
-    "spread": 1.5,
-    "over_under": 227.5,
-    "home_cover_prob": 0.528,
-    "over_prob": 0.389,
-    "provider": "DraftKings"
-   }
+   "total": 222.3
   }
  },
  {
   "id": "401910131",
   "date": "2026-12-18T00:00Z",
   "season_type": 2,
-  "state": "pre",
+  "state": "in",
   "neutral": false,
   "venue": "Xfinity Mobile Arena",
   "date_kst": "2026-12-18T09:00:00+09:00",
-  "odds": {
-   "provider": "DraftKings",
-   "details": "PHI -8.5",
-   "spread": -8.5,
-   "over_under": 225.5
-  },
   "home": {
    "id": "20",
    "abbr": "PHI",
@@ -1079,74 +1003,16 @@
     }
    ]
   },
-  "prediction": {
+  "pre_game_prediction": {
    "home_points": 115.9,
    "away_points": 108.6,
    "home_margin": 7.3,
    "home_win_prob": 0.696,
-   "away_win_prob": 0.304,
    "margin_range80": [
     -10.9,
     25.4
    ],
-   "total": 224.5,
-   "total_range80": [
-    200.8,
-    248.2
-   ],
-   "sigma": 14.15,
-   "total_sigma": 18.49,
-   "factors": {
-    "team_strength": -0.6,
-    "home_court": 2.0,
-    "rest": 3.0,
-    "injuries": 2.9
-   },
-   "back_to_back": {
-    "home": false,
-    "away": true
-   },
-   "injury_impact": {
-    "home": [
-     {
-      "athlete_id": "4432446",
-      "name": "Jabari Walker",
-      "status": "Out",
-      "impact": -0.1
-     }
-    ],
-    "away": [
-     {
-      "athlete_id": "6442",
-      "name": "Kyrie Irving",
-      "status": "Out",
-      "impact": -1.8
-     },
-     {
-      "athlete_id": "4278078",
-      "name": "P.J. Washington",
-      "status": "Out",
-      "impact": -1.2
-     }
-    ]
-   },
-   "ratings": {
-    "home": {
-     "offense": -0.4,
-     "defense": 0.3
-    },
-    "away": {
-     "offense": 0.8,
-     "defense": 1.0
-    }
-   },
-   "vs_line": {
-    "spread": -8.5,
-    "over_under": 225.5,
-    "home_cover_prob": 0.466,
-    "over_prob": 0.479,
-    "provider": "DraftKings"
-   }
+   "total": 224.5
   }
  },
  {
@@ -5094,7 +4960,7 @@
    "provider": "DraftKings",
    "details": "MIA -10.5",
    "spread": -10.5,
-   "over_under": 227.5
+   "over_under": 228.5
   },
   "home": {
    "id": "14",
@@ -5575,9 +5441,9 @@
    },
    "vs_line": {
     "spread": -10.5,
-    "over_under": 227.5,
+    "over_under": 228.5,
     "home_cover_prob": 0.446,
-    "over_prob": 0.611,
+    "over_prob": 0.591,
     "provider": "DraftKings"
    }
   }
@@ -6180,6 +6046,12 @@
   "neutral": false,
   "venue": "Fiserv Forum",
   "date_kst": "2026-12-19T10:00:00+09:00",
+  "odds": {
+   "provider": "DraftKings",
+   "details": "PHX -6.5",
+   "spread": 6.5,
+   "over_under": 227.5
+  },
   "home": {
    "id": "15",
    "abbr": "MIL",
@@ -6230,6 +6102,18 @@
    },
    "rest_days": 1,
    "injuries": [
+    {
+     "team_id": "15",
+     "team": "Milwaukee Bucks",
+     "athlete_id": "4395725",
+     "name": "Tyler Herro",
+     "position": "G",
+     "status": "Day-To-Day",
+     "injury": "Right Foot Soreness",
+     "return_date": "2026-12-18",
+     "updated": "2026-12-18T00:05Z",
+     "comment": "Herro (foot) is listed as questionable for Friday's game against the Suns."
+    },
     {
      "team_id": "15",
      "team": "Milwaukee Bucks",
@@ -6299,7 +6183,7 @@
      "fg_pct": 44.4,
      "fg3_pct": 40.1,
      "ft_pct": 85.0,
-     "injury_status": null
+     "injury_status": "Day-To-Day"
     },
     {
      "athlete_id": "4432848",
@@ -6446,7 +6330,7 @@
      "status": "Out",
      "injury": "Back Sprain",
      "return_date": "2026-12-20",
-     "updated": "2026-12-17T23:29Z",
+     "updated": "2026-12-18T00:03Z",
      "comment": "Kennard (back) won't play in Friday's game against the Bucks."
     },
     {
@@ -6657,19 +6541,19 @@
    ]
   },
   "prediction": {
-   "home_points": 112.5,
+   "home_points": 111.9,
    "away_points": 118.2,
-   "home_margin": -5.7,
-   "home_win_prob": 0.343,
-   "away_win_prob": 0.657,
+   "home_margin": -6.3,
+   "home_win_prob": 0.327,
+   "away_win_prob": 0.673,
    "margin_range80": [
-    -23.9,
-    12.4
+    -24.5,
+    11.8
    ],
-   "total": 230.7,
+   "total": 230.1,
    "total_range80": [
-    207.0,
-    254.4
+    206.4,
+    253.8
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -6677,7 +6561,7 @@
     "team_strength": -6.4,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": -1.3
+    "injuries": -1.9
    },
    "back_to_back": {
     "home": false,
@@ -6696,6 +6580,12 @@
       "name": "Kyle Kuzma",
       "status": "Out",
       "impact": -0.9
+     },
+     {
+      "athlete_id": "4395725",
+      "name": "Tyler Herro",
+      "status": "Day-To-Day",
+      "impact": -0.6
      },
      {
       "athlete_id": "3133628",
@@ -6728,6 +6618,13 @@
      "offense": -0.7,
      "defense": 0.6
     }
+   },
+   "vs_line": {
+    "spread": 6.5,
+    "over_under": 227.5,
+    "home_cover_prob": 0.505,
+    "over_prob": 0.556,
+    "provider": "DraftKings"
    }
   }
  },
@@ -7347,6 +7244,12 @@
   "neutral": false,
   "venue": "Smoothie King Center",
   "date_kst": "2026-12-19T10:00:00+09:00",
+  "odds": {
+   "provider": "DraftKings",
+   "details": "NO -8.5",
+   "spread": -8.5,
+   "over_under": 232.5
+  },
   "home": {
    "id": "3",
    "abbr": "NO",
@@ -7889,6 +7792,13 @@
      "offense": -4.8,
      "defense": 4.3
     }
+   },
+   "vs_line": {
+    "spread": -8.5,
+    "over_under": 232.5,
+    "home_cover_prob": 0.482,
+    "over_prob": 0.553,
+    "provider": "DraftKings"
    }
   }
  },
@@ -7900,6 +7810,12 @@
   "neutral": false,
   "venue": "Frost Bank Center",
   "date_kst": "2026-12-19T10:00:00+09:00",
+  "odds": {
+   "provider": "DraftKings",
+   "details": "SA -13.5",
+   "spread": -13.5,
+   "over_under": 225.5
+  },
   "home": {
    "id": "24",
    "abbr": "SA",
@@ -8411,6 +8327,13 @@
      "offense": 2.4,
      "defense": 3.5
     }
+   },
+   "vs_line": {
+    "spread": -13.5,
+    "over_under": 225.5,
+    "home_cover_prob": 0.39,
+    "over_prob": 0.583,
+    "provider": "DraftKings"
    }
   }
  },
