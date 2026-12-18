@@ -8320,20 +8320,20 @@
   "date": "2026-12-18T00:00Z",
   "season": 2027,
   "season_type": 2,
-  "state": "in",
-  "completed": false,
-  "status": "STATUS_IN_PROGRESS",
+  "state": "post",
+  "completed": true,
+  "status": "STATUS_FINAL",
   "neutral": false,
   "venue": "Gainbridge Fieldhouse",
   "home": {
    "id": "11",
    "abbr": "IND",
-   "score": 12
+   "score": 100
   },
   "away": {
    "id": "22",
    "abbr": "POR",
-   "score": 20
+   "score": 108
   }
  },
  {
@@ -8341,20 +8341,20 @@
   "date": "2026-12-18T00:00Z",
   "season": 2027,
   "season_type": 2,
-  "state": "in",
-  "completed": false,
-  "status": "STATUS_IN_PROGRESS",
+  "state": "post",
+  "completed": true,
+  "status": "STATUS_FINAL",
   "neutral": false,
   "venue": "Xfinity Mobile Arena",
   "home": {
    "id": "20",
    "abbr": "PHI",
-   "score": 23
+   "score": 111
   },
   "away": {
    "id": "6",
    "abbr": "DAL",
-   "score": 16
+   "score": 108
   }
  },
  {
@@ -8362,26 +8362,20 @@
   "date": "2026-12-18T02:00Z",
   "season": 2027,
   "season_type": 2,
-  "state": "pre",
+  "state": "in",
   "completed": false,
-  "status": "STATUS_SCHEDULED",
+  "status": "STATUS_IN_PROGRESS",
   "neutral": false,
   "venue": "Ball Arena",
   "home": {
    "id": "7",
    "abbr": "DEN",
-   "score": null
+   "score": 62
   },
   "away": {
    "id": "1",
    "abbr": "ATL",
-   "score": null
-  },
-  "odds": {
-   "provider": "DraftKings",
-   "details": "DEN -4.5",
-   "spread": -4.5,
-   "over_under": 234.5
+   "score": 49
   }
  },
  {
@@ -8406,9 +8400,9 @@
   },
   "odds": {
    "provider": "DraftKings",
-   "details": "OKC -3.5",
-   "spread": 3.5,
-   "over_under": 213.5
+   "details": "OKC -4.5",
+   "spread": 4.5,
+   "over_under": 212.5
   }
  },
  {
@@ -8433,8 +8427,8 @@
   },
   "odds": {
    "provider": "DraftKings",
-   "details": "NY -7.5",
-   "spread": 7.5,
+   "details": "NY -6.5",
+   "spread": 6.5,
    "over_under": 219.5
   }
  },
@@ -8457,6 +8451,12 @@
    "id": "9",
    "abbr": "GS",
    "score": null
+  },
+  "odds": {
+   "provider": "DraftKings",
+   "details": "TOR -1.5",
+   "spread": -1.5,
+   "over_under": 222.5
   }
  },
  {
@@ -8643,8 +8643,8 @@
   },
   "odds": {
    "provider": "DraftKings",
-   "details": "MIN -1.5",
-   "spread": -1.5,
+   "details": "MIN -2.5",
+   "spread": -2.5,
    "over_under": 223.5
   }
  },
