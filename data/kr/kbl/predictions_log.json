@@ -2081,26 +2081,32 @@
     "home": false,
     "away": false
    }
+  },
+  "result": {
+   "home_score": 90,
+   "away_score": 101,
+   "home_margin": -11,
+   "total": 191
   }
  },
  "512144": {
   "date": "2026-12-20T05:00:00+00:00",
   "home": "정관장",
   "away": "가스공사",
-  "predicted_at": "2026-12-19T09:02:55+00:00",
+  "predicted_at": "2026-12-19T11:00:01+00:00",
   "prediction": {
-   "home_points": 79.5,
-   "away_points": 78.6,
+   "home_points": 79.7,
+   "away_points": 78.8,
    "home_margin": 0.9,
    "home_win_prob": 0.526,
-   "total": 158.1,
+   "total": 158.4,
    "margin_range80": [
     -16.0,
     17.7
    ],
    "total_range80": [
-    137.7,
-    178.6
+    138.0,
+    178.9
    ],
    "sigma": 13.15,
    "total_sigma": 15.99,
@@ -2119,20 +2125,20 @@
   "date": "2026-12-20T07:30:00+00:00",
   "home": "소노",
   "away": "SK",
-  "predicted_at": "2026-12-19T09:02:55+00:00",
+  "predicted_at": "2026-12-19T11:00:01+00:00",
   "prediction": {
-   "home_points": 80.6,
-   "away_points": 75.7,
+   "home_points": 80.8,
+   "away_points": 75.9,
    "home_margin": 4.9,
    "home_win_prob": 0.645,
-   "total": 156.4,
+   "total": 156.7,
    "margin_range80": [
     -12.0,
     21.7
    ],
    "total_range80": [
-    135.9,
-    176.8
+    136.2,
+    177.1
    ],
    "sigma": 13.15,
    "total_sigma": 15.99,
@@ -2151,31 +2157,31 @@
   "date": "2026-12-20T07:30:00+00:00",
   "home": "삼성",
   "away": "KT",
-  "predicted_at": "2026-12-19T09:02:55+00:00",
+  "predicted_at": "2026-12-19T11:00:01+00:00",
   "prediction": {
-   "home_points": 79.7,
-   "away_points": 83.2,
-   "home_margin": -3.5,
-   "home_win_prob": 0.396,
-   "total": 162.9,
+   "home_points": 80.9,
+   "away_points": 80.8,
+   "home_margin": 0.0,
+   "home_win_prob": 0.501,
+   "total": 161.7,
    "margin_range80": [
-    -20.3,
-    13.4
+    -16.8,
+    16.9
    ],
    "total_range80": [
-    142.4,
-    183.4
+    141.2,
+    182.2
    ],
    "sigma": 13.15,
    "total_sigma": 15.99,
    "factors": {
-    "team_strength": -4.5,
+    "team_strength": -4.0,
     "home_court": 1.0,
-    "rest": -0.0
+    "rest": 3.0
    },
    "back_to_back": {
     "home": false,
-    "away": false
+    "away": true
    }
   }
  }
