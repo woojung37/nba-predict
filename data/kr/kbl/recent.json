@@ -1,5 +1,91 @@
 [
  {
+  "id": "512146",
+  "date": "2026-12-20T07:30:00+00:00",
+  "home": {
+   "id": 1109,
+   "name": "Seoul Thunders",
+   "ko": "삼성"
+  },
+  "away": {
+   "id": 3173,
+   "name": "Suwon KT",
+   "ko": "KT"
+  },
+  "home_score": 82,
+  "away_score": 76,
+  "sets": null,
+  "pre_game_prediction": {
+   "home_points": 80.9,
+   "away_points": 80.8,
+   "home_margin": 0.0,
+   "home_win_prob": 0.501,
+   "total": 161.7,
+   "margin_range80": [
+    -16.8,
+    16.9
+   ],
+   "total_range80": [
+    141.2,
+    182.2
+   ],
+   "sigma": 13.15,
+   "total_sigma": 15.99,
+   "factors": {
+    "team_strength": -4.0,
+    "home_court": 1.0,
+    "rest": 3.0
+   },
+   "back_to_back": {
+    "home": false,
+    "away": true
+   }
+  }
+ },
+ {
+  "id": "512145",
+  "date": "2026-12-20T07:30:00+00:00",
+  "home": {
+   "id": 1103,
+   "name": "Goyang Sono",
+   "ko": "소노"
+  },
+  "away": {
+   "id": 1108,
+   "name": "Seoul Knights",
+   "ko": "SK"
+  },
+  "home_score": 69,
+  "away_score": 72,
+  "sets": null,
+  "pre_game_prediction": {
+   "home_points": 80.8,
+   "away_points": 75.9,
+   "home_margin": 4.9,
+   "home_win_prob": 0.645,
+   "total": 156.7,
+   "margin_range80": [
+    -12.0,
+    21.7
+   ],
+   "total_range80": [
+    136.2,
+    177.1
+   ],
+   "sigma": 13.15,
+   "total_sigma": 15.99,
+   "factors": {
+    "team_strength": 0.9,
+    "home_court": 1.0,
+    "rest": 3.0
+   },
+   "back_to_back": {
+    "home": false,
+    "away": true
+   }
+  }
+ },
+ {
   "id": "512144",
   "date": "2026-12-20T05:00:00+00:00",
   "home": {
@@ -1194,92 +1280,6 @@
    "total_sigma": 15.99,
    "factors": {
     "team_strength": 0.7,
-    "home_court": 1.0,
-    "rest": -0.0
-   },
-   "back_to_back": {
-    "home": false,
-    "away": false
-   }
-  }
- },
- {
-  "id": "512116",
-  "date": "2026-12-03T10:00:00+00:00",
-  "home": {
-   "id": 1106,
-   "name": "LG Sakers",
-   "ko": "LG"
-  },
-  "away": {
-   "id": 1102,
-   "name": "Anyang JungKwanJang",
-   "ko": "정관장"
-  },
-  "home_score": 82,
-  "away_score": 79,
-  "sets": null,
-  "pre_game_prediction": {
-   "home_points": 80.4,
-   "away_points": 79.7,
-   "home_margin": 0.7,
-   "home_win_prob": 0.521,
-   "total": 160.1,
-   "margin_range80": [
-    -16.2,
-    17.5
-   ],
-   "total_range80": [
-    139.6,
-    180.6
-   ],
-   "sigma": 13.15,
-   "total_sigma": 15.99,
-   "factors": {
-    "team_strength": -0.3,
-    "home_court": 1.0,
-    "rest": -0.0
-   },
-   "back_to_back": {
-    "home": false,
-    "away": false
-   }
-  }
- },
- {
-  "id": "512115",
-  "date": "2026-12-03T10:00:00+00:00",
-  "home": {
-   "id": 1103,
-   "name": "Goyang Sono",
-   "ko": "소노"
-  },
-  "away": {
-   "id": 1108,
-   "name": "Seoul Knights",
-   "ko": "SK"
-  },
-  "home_score": 81,
-  "away_score": 73,
-  "sets": null,
-  "pre_game_prediction": {
-   "home_points": 81.6,
-   "away_points": 80.0,
-   "home_margin": 1.6,
-   "home_win_prob": 0.548,
-   "total": 161.7,
-   "margin_range80": [
-    -15.3,
-    18.5
-   ],
-   "total_range80": [
-    141.2,
-    182.2
-   ],
-   "sigma": 13.15,
-   "total_sigma": 15.99,
-   "factors": {
-    "team_strength": 0.6,
     "home_court": 1.0,
     "rest": -0.0
    },

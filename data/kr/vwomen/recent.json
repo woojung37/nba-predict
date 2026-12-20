@@ -1,5 +1,66 @@
 [
  {
+  "id": "213439",
+  "date": "2026-12-20T07:00:00+00:00",
+  "home": {
+   "id": 4452,
+   "name": "SOOP SOOPers W",
+   "ko": "SOOP SOOPers W"
+  },
+  "away": {
+   "id": 3820,
+   "name": "Daejeon JKJ W",
+   "ko": "정관장"
+  },
+  "home_score": 2,
+  "away_score": 3,
+  "sets": [
+   [
+    24,
+    26
+   ],
+   [
+    25,
+    23
+   ],
+   [
+    26,
+    24
+   ],
+   [
+    21,
+    25
+   ],
+   [
+    12,
+    15
+   ]
+  ],
+  "pre_game_prediction": {
+   "home_win_prob": 0.564,
+   "scores": {
+    "3-0": 0.153,
+    "0-3": 0.1,
+    "3-1": 0.214,
+    "1-3": 0.161,
+    "3-2": 0.196,
+    "2-3": 0.175
+   },
+   "set_win_prob": 0.535,
+   "expected_sets": 4.12,
+   "total": 175.5,
+   "total_range80": [
+    136.6,
+    214.4
+   ],
+   "total_sigma": 30.34,
+   "home_minus_1_5": 0.367,
+   "away_minus_1_5": 0.261,
+   "full_five_sets": 0.371,
+   "edge": 0.029
+  }
+ },
+ {
   "id": "213438",
   "date": "2026-12-19T07:00:00+00:00",
   "home": {
@@ -1626,59 +1687,6 @@
    "away_minus_1_5": 0.143,
    "full_five_sets": 0.324,
    "edge": 0.108
-  }
- },
- {
-  "id": "213409",
-  "date": "2026-11-15T07:00:00+00:00",
-  "home": {
-   "id": 1181,
-   "name": "Hyundai E&C Hillstate W",
-   "ko": "현대건설"
-  },
-  "away": {
-   "id": 1178,
-   "name": "Expressway Co W",
-   "ko": "한국도로공사"
-  },
-  "home_score": 0,
-  "away_score": 3,
-  "sets": [
-   [
-    18,
-    25
-   ],
-   [
-    21,
-    25
-   ],
-   [
-    18,
-    25
-   ]
-  ],
-  "pre_game_prediction": {
-   "home_win_prob": 0.376,
-   "scores": {
-    "3-0": 0.08,
-    "0-3": 0.185,
-    "3-1": 0.136,
-    "1-3": 0.239,
-    "3-2": 0.16,
-    "2-3": 0.201
-   },
-   "set_win_prob": 0.43,
-   "expected_sets": 4.1,
-   "total": 174.6,
-   "total_range80": [
-    135.7,
-    213.5
-   ],
-   "total_sigma": 30.34,
-   "home_minus_1_5": 0.216,
-   "away_minus_1_5": 0.423,
-   "full_five_sets": 0.361,
-   "edge": -0.055
   }
  }
 ]
