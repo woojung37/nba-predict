@@ -8719,20 +8719,20 @@
   "date": "2026-12-20T20:00Z",
   "season": 2027,
   "season_type": 2,
-  "state": "in",
-  "completed": false,
-  "status": "STATUS_IN_PROGRESS",
+  "state": "post",
+  "completed": true,
+  "status": "STATUS_FINAL",
   "neutral": false,
   "venue": "Barclays Center",
   "home": {
    "id": "17",
    "abbr": "BKN",
-   "score": 39
+   "score": 105
   },
   "away": {
    "id": "27",
    "abbr": "WSH",
-   "score": 43
+   "score": 102
   }
  },
  {
@@ -8740,20 +8740,20 @@
   "date": "2026-12-20T20:30Z",
   "season": 2027,
   "season_type": 2,
-  "state": "in",
-  "completed": false,
-  "status": "STATUS_IN_PROGRESS",
+  "state": "post",
+  "completed": true,
+  "status": "STATUS_FINAL",
   "neutral": false,
   "venue": "Scotiabank Arena",
   "home": {
    "id": "28",
    "abbr": "TOR",
-   "score": 26
+   "score": 108
   },
   "away": {
    "id": "10",
    "abbr": "HOU",
-   "score": 23
+   "score": 106
   }
  },
  {
@@ -8761,26 +8761,20 @@
   "date": "2026-12-20T21:00Z",
   "season": 2027,
   "season_type": 2,
-  "state": "pre",
-  "completed": false,
-  "status": "STATUS_SCHEDULED",
+  "state": "post",
+  "completed": true,
+  "status": "STATUS_FINAL",
   "neutral": false,
   "venue": "FedExForum",
   "home": {
    "id": "29",
    "abbr": "MEM",
-   "score": null
+   "score": 96
   },
   "away": {
    "id": "21",
    "abbr": "PHX",
-   "score": null
-  },
-  "odds": {
-   "provider": "DraftKings",
-   "details": "MEM -5.5",
-   "spread": -5.5,
-   "over_under": 220.5
+   "score": 105
   }
  },
  {
@@ -8788,26 +8782,20 @@
   "date": "2026-12-20T23:00Z",
   "season": 2027,
   "season_type": 2,
-  "state": "pre",
+  "state": "in",
   "completed": false,
-  "status": "STATUS_SCHEDULED",
+  "status": "STATUS_IN_PROGRESS",
   "neutral": false,
   "venue": "Rocket Arena",
   "home": {
    "id": "5",
    "abbr": "CLE",
-   "score": null
+   "score": 33
   },
   "away": {
    "id": "26",
    "abbr": "UTAH",
-   "score": null
-  },
-  "odds": {
-   "provider": "DraftKings",
-   "details": "CLE -7.5",
-   "spread": -7.5,
-   "over_under": 237.5
+   "score": 35
   }
  },
  {
@@ -8815,26 +8803,20 @@
   "date": "2026-12-20T23:00Z",
   "season": 2027,
   "season_type": 2,
-  "state": "pre",
+  "state": "in",
   "completed": false,
-  "status": "STATUS_SCHEDULED",
+  "status": "STATUS_IN_PROGRESS",
   "neutral": false,
   "venue": "Kaseya Center",
   "home": {
    "id": "14",
    "abbr": "MIA",
-   "score": null
+   "score": 45
   },
   "away": {
    "id": "23",
    "abbr": "SAC",
-   "score": null
-  },
-  "odds": {
-   "provider": "DraftKings",
-   "details": "MIA -13.5",
-   "spread": -13.5,
-   "over_under": 232.5
+   "score": 35
   }
  },
  {
@@ -8858,10 +8840,10 @@
    "score": null
   },
   "odds": {
-   "provider": "DraftKings",
-   "details": "OKC -1.5",
-   "spread": 1.5,
-   "over_under": 229.5
+   "provider": "Draft Kings",
+   "details": "ATL -1.5",
+   "spread": -1.5,
+   "over_under": 228.5
   }
  },
  {
@@ -8885,10 +8867,10 @@
    "score": null
   },
   "odds": {
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "details": "SA -10.5",
    "spread": 10.5,
-   "over_under": 224.5
+   "over_under": 225.5
   }
  },
  {
@@ -8912,10 +8894,10 @@
    "score": null
   },
   "odds": {
-   "provider": "DraftKings",
-   "details": "BOS -9.5",
-   "spread": -9.5,
-   "over_under": 214.5
+   "provider": "Draft Kings",
+   "details": "BOS -8.5",
+   "spread": -8.5,
+   "over_under": 213.5
   }
  },
  {
@@ -8939,10 +8921,10 @@
    "score": null
   },
   "odds": {
-   "provider": "DraftKings",
-   "details": "GS -3.5",
-   "spread": 3.5,
-   "over_under": 232.5
+   "provider": "Draft Kings",
+   "details": "GS -5.5",
+   "spread": 5.5,
+   "over_under": 231.5
   }
  },
  {
@@ -8966,7 +8948,7 @@
    "score": null
   },
   "odds": {
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "details": "IND -4.5",
    "spread": 4.5,
    "over_under": 224.5
@@ -9665,7 +9647,7 @@
    "score": null
   },
   "odds": {
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "details": "DEN -2.5",
    "spread": 2.5,
    "over_under": null
