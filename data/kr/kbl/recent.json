@@ -1,5 +1,48 @@
 [
  {
+  "id": "512147",
+  "date": "2026-12-21T10:00:00+00:00",
+  "home": {
+   "id": 1105,
+   "name": "KCC Egis",
+   "ko": "KCC"
+  },
+  "away": {
+   "id": 1106,
+   "name": "LG Sakers",
+   "ko": "LG"
+  },
+  "home_score": 86,
+  "away_score": 90,
+  "sets": null,
+  "pre_game_prediction": {
+   "home_points": 81.9,
+   "away_points": 85.3,
+   "home_margin": -3.4,
+   "home_win_prob": 0.399,
+   "total": 167.2,
+   "margin_range80": [
+    -20.2,
+    13.5
+   ],
+   "total_range80": [
+    146.7,
+    187.7
+   ],
+   "sigma": 13.15,
+   "total_sigma": 15.99,
+   "factors": {
+    "team_strength": -4.4,
+    "home_court": 1.0,
+    "rest": -0.0
+   },
+   "back_to_back": {
+    "home": false,
+    "away": false
+   }
+  }
+ },
+ {
   "id": "512146",
   "date": "2026-12-20T07:30:00+00:00",
   "home": {
@@ -1237,49 +1280,6 @@
    "total_sigma": 15.99,
    "factors": {
     "team_strength": 1.1,
-    "home_court": 1.0,
-    "rest": -0.0
-   },
-   "back_to_back": {
-    "home": false,
-    "away": false
-   }
-  }
- },
- {
-  "id": "512117",
-  "date": "2026-12-04T10:00:00+00:00",
-  "home": {
-   "id": 1105,
-   "name": "KCC Egis",
-   "ko": "KCC"
-  },
-  "away": {
-   "id": 1109,
-   "name": "Seoul Thunders",
-   "ko": "삼성"
-  },
-  "home_score": 93,
-  "away_score": 94,
-  "sets": null,
-  "pre_game_prediction": {
-   "home_points": 81.9,
-   "away_points": 80.2,
-   "home_margin": 1.7,
-   "home_win_prob": 0.552,
-   "total": 162.0,
-   "margin_range80": [
-    -15.1,
-    18.6
-   ],
-   "total_range80": [
-    141.5,
-    182.5
-   ],
-   "sigma": 13.15,
-   "total_sigma": 15.99,
-   "factors": {
-    "team_strength": 0.7,
     "home_court": 1.0,
     "rest": -0.0
    },
