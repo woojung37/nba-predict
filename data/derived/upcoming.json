@@ -884,16 +884,10 @@
   "id": "401910154",
   "date": "2026-12-21T00:00Z",
   "season_type": 2,
-  "state": "pre",
+  "state": "in",
   "neutral": false,
   "venue": "State Farm Arena",
   "date_kst": "2026-12-21T09:00:00+09:00",
-  "odds": {
-   "provider": "Draft Kings",
-   "details": "ATL -1.5",
-   "spread": -1.5,
-   "over_under": 228.5
-  },
   "home": {
    "id": "1",
    "abbr": "ATL",
@@ -1439,96 +1433,26 @@
     }
    ]
   },
-  "prediction": {
+  "pre_game_prediction": {
    "home_points": 108.8,
    "away_points": 111.4,
    "home_margin": -2.6,
    "home_win_prob": 0.426,
-   "away_win_prob": 0.574,
    "margin_range80": [
     -20.8,
     15.5
    ],
-   "total": 220.2,
-   "total_range80": [
-    196.5,
-    243.9
-   ],
-   "sigma": 14.15,
-   "total_sigma": 18.49,
-   "factors": {
-    "team_strength": -0.9,
-    "home_court": 2.0,
-    "rest": -3.0,
-    "injuries": -0.7
-   },
-   "back_to_back": {
-    "home": true,
-    "away": false
-   },
-   "injury_impact": {
-    "home": [
-     {
-      "athlete_id": "4701230",
-      "name": "Jalen Johnson",
-      "status": "Out",
-      "impact": -2.1
-     },
-     {
-      "athlete_id": "4397183",
-      "name": "Aaron Wiggins",
-      "status": "Out",
-      "impact": -0.5
-     }
-    ],
-    "away": [
-     {
-      "athlete_id": "4900671",
-      "name": "Ajay Mitchell",
-      "status": "Out",
-      "impact": -1.3
-     },
-     {
-      "athlete_id": "2991350",
-      "name": "Alex Caruso",
-      "status": "Out",
-      "impact": -0.6
-     }
-    ]
-   },
-   "ratings": {
-    "home": {
-     "offense": 0.5,
-     "defense": -0.7
-    },
-    "away": {
-     "offense": 0.8,
-     "defense": -1.3
-    }
-   },
-   "vs_line": {
-    "spread": -1.5,
-    "over_under": 228.5,
-    "home_cover_prob": 0.385,
-    "over_prob": 0.327,
-    "provider": "Draft Kings"
-   }
+   "total": 220.2
   }
  },
  {
   "id": "401910155",
   "date": "2026-12-21T00:00Z",
   "season_type": 2,
-  "state": "pre",
+  "state": "in",
   "neutral": false,
   "venue": "Smoothie King Center",
   "date_kst": "2026-12-21T09:00:00+09:00",
-  "odds": {
-   "provider": "Draft Kings",
-   "details": "SA -10.5",
-   "spread": 10.5,
-   "over_under": 225.5
-  },
   "home": {
    "id": "3",
    "abbr": "NO",
@@ -2041,73 +1965,16 @@
     }
    ]
   },
-  "prediction": {
+  "pre_game_prediction": {
    "home_points": 110.8,
    "away_points": 117.6,
    "home_margin": -6.8,
    "home_win_prob": 0.315,
-   "away_win_prob": 0.685,
    "margin_range80": [
     -24.9,
     11.3
    ],
-   "total": 228.3,
-   "total_range80": [
-    204.6,
-    252.0
-   ],
-   "sigma": 14.15,
-   "total_sigma": 18.49,
-   "factors": {
-    "team_strength": -11.6,
-    "home_court": 2.0,
-    "rest": -0.0,
-    "injuries": 2.8
-   },
-   "back_to_back": {
-    "home": false,
-    "away": false
-   },
-   "injury_impact": {
-    "home": [],
-    "away": [
-     {
-      "athlete_id": "6440",
-      "name": "Tobias Harris",
-      "status": "Out",
-      "impact": -1.5
-     },
-     {
-      "athlete_id": "4066259",
-      "name": "De'Aaron Fox",
-      "status": "Out",
-      "impact": -0.8
-     },
-     {
-      "athlete_id": "4395723",
-      "name": "Keldon Johnson",
-      "status": "Out",
-      "impact": -0.5
-     }
-    ]
-   },
-   "ratings": {
-    "home": {
-     "offense": 1.4,
-     "defense": 5.9
-    },
-    "away": {
-     "offense": 1.2,
-     "defense": -5.8
-    }
-   },
-   "vs_line": {
-    "spread": 10.5,
-    "over_under": 225.5,
-    "home_cover_prob": 0.603,
-    "over_prob": 0.561,
-    "provider": "Draft Kings"
-   }
+   "total": 228.3
   }
  },
  {
@@ -2119,7 +1986,7 @@
   "venue": "TD Garden",
   "date_kst": "2026-12-21T10:00:00+09:00",
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "BOS -8.5",
    "spread": -8.5,
    "over_under": 213.5
@@ -2360,30 +2227,6 @@
     {
      "team_id": "8",
      "team": "Detroit Pistons",
-     "athlete_id": "2596112",
-     "name": "Javonte Green",
-     "position": "G",
-     "status": "Out",
-     "injury": "Left Groin Strain",
-     "return_date": "2026-12-20",
-     "updated": "2026-12-19T22:36Z",
-     "comment": "Green (adductor) is questionable for Sunday's game against the Celtics."
-    },
-    {
-     "team_id": "8",
-     "team": "Detroit Pistons",
-     "athlete_id": "4278562",
-     "name": "Paul Reed",
-     "position": "F",
-     "status": "Out",
-     "injury": "Right Ankle Sprain",
-     "return_date": "2026-12-20",
-     "updated": "2026-12-19T22:32Z",
-     "comment": "Reed (ankle) is questionable to face the Celtics on Sunday."
-    },
-    {
-     "team_id": "8",
-     "team": "Detroit Pistons",
      "athlete_id": "4432166",
      "name": "Cade Cunningham",
      "position": "G",
@@ -2614,18 +2457,18 @@
   },
   "prediction": {
    "home_points": 110.1,
-   "away_points": 102.9,
-   "home_margin": 7.2,
-   "home_win_prob": 0.695,
-   "away_win_prob": 0.305,
+   "away_points": 104.2,
+   "home_margin": 5.9,
+   "home_win_prob": 0.662,
+   "away_win_prob": 0.338,
    "margin_range80": [
-    -10.9,
-    25.3
+    -12.2,
+    24.0
    ],
-   "total": 213.0,
+   "total": 214.3,
    "total_range80": [
-    189.3,
-    236.7
+    190.6,
+    238.0
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -2633,7 +2476,7 @@
     "team_strength": 4.1,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": 1.1
+    "injuries": -0.2
    },
    "back_to_back": {
     "home": false,
@@ -2650,22 +2493,10 @@
     ],
     "away": [
      {
-      "athlete_id": "4278562",
-      "name": "Paul Reed",
-      "status": "Out",
-      "impact": -1.1
-     },
-     {
       "athlete_id": "4433621",
       "name": "Jalen Duren",
       "status": "Out",
       "impact": -1.0
-     },
-     {
-      "athlete_id": "2596112",
-      "name": "Javonte Green",
-      "status": "Out",
-      "impact": -0.2
      }
     ]
    },
@@ -2682,9 +2513,9 @@
    "vs_line": {
     "spread": -8.5,
     "over_under": 213.5,
-    "home_cover_prob": 0.463,
-    "over_prob": 0.49,
-    "provider": "Draft Kings"
+    "home_cover_prob": 0.428,
+    "over_prob": 0.518,
+    "provider": "DraftKings"
    }
   }
  },
@@ -2697,10 +2528,10 @@
   "venue": "Fiserv Forum",
   "date_kst": "2026-12-21T10:00:00+09:00",
   "odds": {
-   "provider": "Draft Kings",
-   "details": "GS -5.5",
-   "spread": 5.5,
-   "over_under": 231.5
+   "provider": "DraftKings",
+   "details": "GS -6.5",
+   "spread": 6.5,
+   "over_under": 232.5
   },
   "home": {
    "id": "15",
@@ -2758,11 +2589,11 @@
      "athlete_id": "4395725",
      "name": "Tyler Herro",
      "position": "G",
-     "status": "Day-To-Day",
+     "status": "Out",
      "injury": "Back Spasms",
-     "return_date": "2026-12-20",
-     "updated": "2026-12-20T23:28Z",
-     "comment": "Herro (back) is listed as questionable for Sunday's game versus the Warriors."
+     "return_date": "2026-12-21",
+     "updated": "2026-12-21T00:06Z",
+     "comment": "Herro (back) is listed as out for Sunday's game against the Warriors."
     },
     {
      "team_id": "15",
@@ -2833,7 +2664,7 @@
      "fg_pct": 44.4,
      "fg3_pct": 40.1,
      "ft_pct": 85.0,
-     "injury_status": "Day-To-Day"
+     "injury_status": "Out"
     },
     {
      "athlete_id": "4432848",
@@ -2974,6 +2805,18 @@
     {
      "team_id": "9",
      "team": "Golden State Warriors",
+     "athlete_id": "4066436",
+     "name": "De'Anthony Melton",
+     "position": "G",
+     "status": "Out",
+     "injury": "Left Knee Soreness",
+     "return_date": "2026-12-22",
+     "updated": "2026-12-21T00:19Z",
+     "comment": "Melton (knee) is listed as questionable for Sunday's game against the Bucks."
+    },
+    {
+     "team_id": "9",
+     "team": "Golden State Warriors",
      "athlete_id": "4997536",
      "name": "Gui Santos",
      "position": "F",
@@ -2994,30 +2837,6 @@
      "return_date": "2026-12-22",
      "updated": "2026-12-20T18:51Z",
      "comment": "Green (abdomen) has been ruled out for Sunday's game against the Bucks."
-    },
-    {
-     "team_id": "9",
-     "team": "Golden State Warriors",
-     "athlete_id": "4066436",
-     "name": "De'Anthony Melton",
-     "position": "G",
-     "status": "Day-To-Day",
-     "injury": "Left Knee Soreness",
-     "return_date": "2026-12-20",
-     "updated": "2026-12-19T23:09Z",
-     "comment": "Melton (knee) is listed as questionable for Sunday's game against the Bucks."
-    },
-    {
-     "team_id": "9",
-     "team": "Golden State Warriors",
-     "athlete_id": "3975",
-     "name": "Stephen Curry",
-     "position": "G",
-     "status": "Day-To-Day",
-     "injury": "Right Elbow",
-     "return_date": "2026-12-20",
-     "updated": "2026-12-19T22:59Z",
-     "comment": "Curry (elbow) is questionable for Sunday's game against the Bucks."
     },
     {
      "team_id": "9",
@@ -3076,7 +2895,7 @@
      "fg_pct": 51.8,
      "fg3_pct": 48.0,
      "ft_pct": 98.1,
-     "injury_status": "Day-To-Day"
+     "injury_status": null
     },
     {
      "athlete_id": "5175737",
@@ -3160,7 +2979,7 @@
      "fg_pct": 38.7,
      "fg3_pct": 40.6,
      "ft_pct": 84.2,
-     "injury_status": "Day-To-Day"
+     "injury_status": "Out"
     }
    ]
   },
@@ -3227,19 +3046,19 @@
    ]
   },
   "prediction": {
-   "home_points": 113.3,
-   "away_points": 118.1,
-   "home_margin": -4.8,
-   "home_win_prob": 0.368,
-   "away_win_prob": 0.632,
+   "home_points": 112.2,
+   "away_points": 119.0,
+   "home_margin": -6.8,
+   "home_win_prob": 0.316,
+   "away_win_prob": 0.684,
    "margin_range80": [
-    -22.9,
-    13.4
+    -24.9,
+    11.3
    ],
-   "total": 231.3,
+   "total": 231.1,
    "total_range80": [
-    207.6,
-    255.0
+    207.4,
+    254.8
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -3247,7 +3066,7 @@
     "team_strength": -6.5,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": -0.2
+    "injuries": -2.3
    },
    "back_to_back": {
     "home": false,
@@ -3256,16 +3075,16 @@
    "injury_impact": {
     "home": [
      {
+      "athlete_id": "4395725",
+      "name": "Tyler Herro",
+      "status": "Out",
+      "impact": -1.7
+     },
+     {
       "athlete_id": "4432848",
       "name": "Jaime Jaquez Jr.",
       "status": "Out",
       "impact": -1.1
-     },
-     {
-      "athlete_id": "4395725",
-      "name": "Tyler Herro",
-      "status": "Day-To-Day",
-      "impact": -0.6
      },
      {
       "athlete_id": "3133628",
@@ -3276,22 +3095,16 @@
     ],
     "away": [
      {
-      "athlete_id": "3975",
-      "name": "Stephen Curry",
-      "status": "Day-To-Day",
-      "impact": -1.3
+      "athlete_id": "4066436",
+      "name": "De'Anthony Melton",
+      "status": "Out",
+      "impact": -0.6
      },
      {
       "athlete_id": "4997536",
       "name": "Gui Santos",
       "status": "Day-To-Day",
       "impact": -0.3
-     },
-     {
-      "athlete_id": "4066436",
-      "name": "De'Anthony Melton",
-      "status": "Day-To-Day",
-      "impact": -0.2
      },
      {
       "athlete_id": "6589",
@@ -3312,11 +3125,11 @@
     }
    },
    "vs_line": {
-    "spread": 5.5,
-    "over_under": 231.5,
-    "home_cover_prob": 0.52,
-    "over_prob": 0.497,
-    "provider": "Draft Kings"
+    "spread": 6.5,
+    "over_under": 232.5,
+    "home_cover_prob": 0.492,
+    "over_prob": 0.47,
+    "provider": "DraftKings"
    }
   }
  },
@@ -3329,7 +3142,7 @@
   "venue": "Intuit Dome",
   "date_kst": "2026-12-21T12:00:00+09:00",
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "IND -4.5",
    "spread": 4.5,
    "over_under": 224.5
@@ -3918,7 +3731,7 @@
     "over_under": 224.5,
     "home_cover_prob": 0.584,
     "over_prob": 0.528,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    }
   }
  },
@@ -8093,11 +7906,11 @@
      "athlete_id": "4395725",
      "name": "Tyler Herro",
      "position": "G",
-     "status": "Day-To-Day",
+     "status": "Out",
      "injury": "Back Spasms",
-     "return_date": "2026-12-20",
-     "updated": "2026-12-20T23:28Z",
-     "comment": "Herro (back) is listed as questionable for Sunday's game versus the Warriors."
+     "return_date": "2026-12-21",
+     "updated": "2026-12-21T00:06Z",
+     "comment": "Herro (back) is listed as out for Sunday's game against the Warriors."
     },
     {
      "team_id": "15",
@@ -8168,7 +7981,7 @@
      "fg_pct": 44.4,
      "fg3_pct": 40.1,
      "ft_pct": 85.0,
-     "injury_status": "Day-To-Day"
+     "injury_status": "Out"
     },
     {
      "athlete_id": "4432848",
@@ -8329,18 +8142,18 @@
   },
   "prediction": {
    "home_points": 120.4,
-   "away_points": 104.3,
-   "home_margin": 16.1,
-   "home_win_prob": 0.872,
-   "away_win_prob": 0.128,
+   "away_points": 103.2,
+   "home_margin": 17.2,
+   "home_win_prob": 0.888,
+   "away_win_prob": 0.112,
    "margin_range80": [
-    -2.0,
-    34.2
+    -0.9,
+    35.3
    ],
-   "total": 224.6,
+   "total": 223.5,
    "total_range80": [
-    200.9,
-    248.3
+    199.8,
+    247.2
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -8348,7 +8161,7 @@
     "team_strength": 14.7,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": -0.6
+    "injuries": 0.5
    },
    "back_to_back": {
     "home": false,
@@ -8377,16 +8190,16 @@
     ],
     "away": [
      {
+      "athlete_id": "4395725",
+      "name": "Tyler Herro",
+      "status": "Out",
+      "impact": -1.7
+     },
+     {
       "athlete_id": "4432848",
       "name": "Jaime Jaquez Jr.",
       "status": "Out",
       "impact": -1.1
-     },
-     {
-      "athlete_id": "4395725",
-      "name": "Tyler Herro",
-      "status": "Day-To-Day",
-      "impact": -0.6
      },
      {
       "athlete_id": "3133628",
@@ -10445,30 +10258,6 @@
     {
      "team_id": "8",
      "team": "Detroit Pistons",
-     "athlete_id": "2596112",
-     "name": "Javonte Green",
-     "position": "G",
-     "status": "Out",
-     "injury": "Left Groin Strain",
-     "return_date": "2026-12-20",
-     "updated": "2026-12-19T22:36Z",
-     "comment": "Green (adductor) is questionable for Sunday's game against the Celtics."
-    },
-    {
-     "team_id": "8",
-     "team": "Detroit Pistons",
-     "athlete_id": "4278562",
-     "name": "Paul Reed",
-     "position": "F",
-     "status": "Out",
-     "injury": "Right Ankle Sprain",
-     "return_date": "2026-12-20",
-     "updated": "2026-12-19T22:32Z",
-     "comment": "Reed (ankle) is questionable to face the Celtics on Sunday."
-    },
-    {
-     "team_id": "8",
-     "team": "Detroit Pistons",
      "athlete_id": "4432166",
      "name": "Cade Cunningham",
      "position": "G",
@@ -10663,18 +10452,18 @@
   },
   "prediction": {
    "home_points": 109.7,
-   "away_points": 109.0,
-   "home_margin": 0.7,
-   "home_win_prob": 0.52,
-   "away_win_prob": 0.48,
+   "away_points": 110.3,
+   "home_margin": -0.6,
+   "home_win_prob": 0.484,
+   "away_win_prob": 0.516,
    "margin_range80": [
-    -17.4,
-    18.8
+    -18.7,
+    17.6
    ],
-   "total": 218.7,
+   "total": 220.0,
    "total_range80": [
-    195.0,
-    242.4
+    196.3,
+    243.7
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -10682,7 +10471,7 @@
     "team_strength": -1.6,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": 0.4
+    "injuries": -0.9
    },
    "back_to_back": {
     "home": false,
@@ -10705,22 +10494,10 @@
     ],
     "away": [
      {
-      "athlete_id": "4278562",
-      "name": "Paul Reed",
-      "status": "Out",
-      "impact": -1.1
-     },
-     {
       "athlete_id": "4433621",
       "name": "Jalen Duren",
       "status": "Out",
       "impact": -1.0
-     },
-     {
-      "athlete_id": "2596112",
-      "name": "Javonte Green",
-      "status": "Out",
-      "impact": -0.2
      }
     ]
    },
@@ -10797,6 +10574,18 @@
     {
      "team_id": "9",
      "team": "Golden State Warriors",
+     "athlete_id": "4066436",
+     "name": "De'Anthony Melton",
+     "position": "G",
+     "status": "Out",
+     "injury": "Left Knee Soreness",
+     "return_date": "2026-12-22",
+     "updated": "2026-12-21T00:19Z",
+     "comment": "Melton (knee) is listed as questionable for Sunday's game against the Bucks."
+    },
+    {
+     "team_id": "9",
+     "team": "Golden State Warriors",
      "athlete_id": "4997536",
      "name": "Gui Santos",
      "position": "F",
@@ -10817,30 +10606,6 @@
      "return_date": "2026-12-22",
      "updated": "2026-12-20T18:51Z",
      "comment": "Green (abdomen) has been ruled out for Sunday's game against the Bucks."
-    },
-    {
-     "team_id": "9",
-     "team": "Golden State Warriors",
-     "athlete_id": "4066436",
-     "name": "De'Anthony Melton",
-     "position": "G",
-     "status": "Day-To-Day",
-     "injury": "Left Knee Soreness",
-     "return_date": "2026-12-20",
-     "updated": "2026-12-19T23:09Z",
-     "comment": "Melton (knee) is listed as questionable for Sunday's game against the Bucks."
-    },
-    {
-     "team_id": "9",
-     "team": "Golden State Warriors",
-     "athlete_id": "3975",
-     "name": "Stephen Curry",
-     "position": "G",
-     "status": "Day-To-Day",
-     "injury": "Right Elbow",
-     "return_date": "2026-12-20",
-     "updated": "2026-12-19T22:59Z",
-     "comment": "Curry (elbow) is questionable for Sunday's game against the Bucks."
     },
     {
      "team_id": "9",
@@ -10899,7 +10664,7 @@
      "fg_pct": 51.8,
      "fg3_pct": 48.0,
      "ft_pct": 98.1,
-     "injury_status": "Day-To-Day"
+     "injury_status": null
     },
     {
      "athlete_id": "5175737",
@@ -10983,7 +10748,7 @@
      "fg_pct": 38.7,
      "fg3_pct": 40.6,
      "ft_pct": 84.2,
-     "injury_status": "Day-To-Day"
+     "injury_status": "Out"
     }
    ]
   },
@@ -11317,19 +11082,19 @@
    ]
   },
   "prediction": {
-   "home_points": 113.9,
+   "home_points": 114.8,
    "away_points": 114.0,
-   "home_margin": -0.0,
-   "home_win_prob": 0.499,
-   "away_win_prob": 0.501,
+   "home_margin": 0.9,
+   "home_win_prob": 0.525,
+   "away_win_prob": 0.475,
    "margin_range80": [
-    -18.2,
-    18.1
+    -17.3,
+    19.0
    ],
-   "total": 227.9,
+   "total": 228.8,
    "total_range80": [
-    204.2,
-    251.6
+    205.1,
+    252.5
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -11337,7 +11102,7 @@
     "team_strength": -1.9,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": -0.2
+    "injuries": 0.7
    },
    "back_to_back": {
     "home": false,
@@ -11346,22 +11111,16 @@
    "injury_impact": {
     "home": [
      {
-      "athlete_id": "3975",
-      "name": "Stephen Curry",
-      "status": "Day-To-Day",
-      "impact": -1.3
+      "athlete_id": "4066436",
+      "name": "De'Anthony Melton",
+      "status": "Out",
+      "impact": -0.6
      },
      {
       "athlete_id": "4997536",
       "name": "Gui Santos",
       "status": "Day-To-Day",
       "impact": -0.3
-     },
-     {
-      "athlete_id": "4066436",
-      "name": "De'Anthony Melton",
-      "status": "Day-To-Day",
-      "impact": -0.2
      },
      {
       "athlete_id": "6589",
