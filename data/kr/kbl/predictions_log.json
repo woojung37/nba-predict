@@ -2245,7 +2245,7 @@
   "date": "2026-12-22T10:00:00+00:00",
   "home": "삼성",
   "away": "현대모비스",
-  "predicted_at": "2026-12-21T21:03:09+00:00",
+  "predicted_at": "2026-12-22T02:23:26+00:00",
   "prediction": {
    "home_points": 80.7,
    "away_points": 81.6,
@@ -2264,6 +2264,38 @@
    "total_sigma": 15.99,
    "factors": {
     "team_strength": -1.9,
+    "home_court": 1.0,
+    "rest": -0.0
+   },
+   "back_to_back": {
+    "home": false,
+    "away": false
+   }
+  }
+ },
+ "512149": {
+  "date": "2026-12-23T10:00:00+00:00",
+  "home": "소노",
+  "away": "가스공사",
+  "predicted_at": "2026-12-22T02:23:26+00:00",
+  "prediction": {
+   "home_points": 80.3,
+   "away_points": 82.7,
+   "home_margin": -2.4,
+   "home_win_prob": 0.428,
+   "total": 163.0,
+   "margin_range80": [
+    -19.3,
+    14.5
+   ],
+   "total_range80": [
+    142.5,
+    183.5
+   ],
+   "sigma": 13.15,
+   "total_sigma": 15.99,
+   "factors": {
+    "team_strength": -3.4,
     "home_court": 1.0,
     "rest": -0.0
    },
