@@ -1,525 +1,5 @@
 [
  {
-  "id": "401910169",
-  "date": "2026-12-23T00:00Z",
-  "season_type": 2,
-  "state": "in",
-  "neutral": false,
-  "venue": "Capital One Arena",
-  "date_kst": "2026-12-23T09:00:00+09:00",
-  "home": {
-   "id": "27",
-   "abbr": "WSH",
-   "name": "Washington Wizards",
-   "standing": {
-    "team_id": "27",
-    "abbr": "WSH",
-    "conference": "Eastern Conference",
-    "seed": 14,
-    "wins": 10,
-    "losses": 19,
-    "win_pct": 0.3448276,
-    "games_behind": "11",
-    "home": "5-8",
-    "road": "5-11",
-    "last10": "3-7",
-    "streak": "L1",
-    "ppg": 108.793106,
-    "opp_ppg": 115.17242
-   },
-   "stats": {
-    "gp": 29,
-    "record": [
-     10,
-     19
-    ],
-    "home_record": [
-     5,
-     8
-    ],
-    "away_record": [
-     5,
-     11
-    ],
-    "ppg": 108.8,
-    "opp_ppg": 115.2,
-    "avg_margin": -6.4,
-    "last10_record": [
-     3,
-     7
-    ],
-    "last10_margin": -7.9,
-    "last_game": "2026-12-20T20:00Z",
-    "pace": 100.8,
-    "ortg": 107.9,
-    "drtg": 114.3,
-    "net_rtg": -6.4
-   },
-   "rest_days": 1,
-   "injuries": [
-    {
-     "team_id": "27",
-     "team": "Washington Wizards",
-     "athlete_id": "4997537",
-     "name": "Tristan Vukcevic",
-     "position": "F",
-     "status": "Out",
-     "injury": "Left Hip Pinched Nerve",
-     "return_date": "2026-12-26",
-     "updated": "2026-12-02T20:48Z",
-     "comment": "Vukcevic (hip) has been ruled out for Thursday's game at Miami."
-    },
-    {
-     "team_id": "27",
-     "team": "Washington Wizards",
-     "athlete_id": "4432907",
-     "name": "Justin Champagnie",
-     "position": "F",
-     "status": "Out",
-     "injury": "Right Foot Not Specified",
-     "return_date": "2027-02-25",
-     "updated": "2026-10-28T18:38Z",
-     "comment": "Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic."
-    },
-    {
-     "team_id": "27",
-     "team": "Washington Wizards",
-     "athlete_id": "4606840",
-     "name": "Jamir Watkins",
-     "position": "G",
-     "status": "Out",
-     "injury": "Left Knee Surgery",
-     "return_date": "2027-04-02",
-     "updated": "2026-07-30T20:11Z",
-     "comment": "The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL."
-    }
-   ],
-   "top_players": [
-    {
-     "athlete_id": "6583",
-     "name": "Anthony Davis",
-     "position": "F",
-     "team_id": "27",
-     "gp": 25,
-     "gs": 25,
-     "last_game": "2026-12-20",
-     "min": 34.7,
-     "pts": 24.7,
-     "reb": 11.1,
-     "ast": 2.6,
-     "stl": 1.2,
-     "blk": 1.5,
-     "tov": 1.8,
-     "plus_minus": -3.3,
-     "fg_pct": 52.0,
-     "fg3_pct": 30.6,
-     "ft_pct": 82.7,
-     "injury_status": null
-    },
-    {
-     "athlete_id": "4277905",
-     "name": "Trae Young",
-     "position": "G",
-     "team_id": "27",
-     "gp": 29,
-     "gs": 29,
-     "last_game": "2026-12-20",
-     "min": 34.1,
-     "pts": 17.4,
-     "reb": 2.7,
-     "ast": 8.9,
-     "stl": 1.1,
-     "blk": 0.2,
-     "tov": 2.7,
-     "plus_minus": -2.9,
-     "fg_pct": 39.3,
-     "fg3_pct": 35.9,
-     "ft_pct": 85.5,
-     "injury_status": null
-    },
-    {
-     "athlete_id": "5174563",
-     "name": "Kyshawn George",
-     "position": "F",
-     "team_id": "27",
-     "gp": 29,
-     "gs": 29,
-     "last_game": "2026-12-20",
-     "min": 33.6,
-     "pts": 17.1,
-     "reb": 4.8,
-     "ast": 4.2,
-     "stl": 1.0,
-     "blk": 1.3,
-     "tov": 2.7,
-     "plus_minus": -3.5,
-     "fg_pct": 46.3,
-     "fg3_pct": 39.3,
-     "ft_pct": 78.0,
-     "injury_status": null
-    },
-    {
-     "athlete_id": "5142718",
-     "name": "AJ Dybantsa",
-     "position": "F",
-     "team_id": "27",
-     "gp": 25,
-     "gs": 25,
-     "last_game": "2026-12-20",
-     "min": 34.5,
-     "pts": 16.8,
-     "reb": 7.4,
-     "ast": 3.1,
-     "stl": 1.0,
-     "blk": 0.4,
-     "tov": 2.4,
-     "plus_minus": -5.1,
-     "fg_pct": 41.4,
-     "fg3_pct": 29.5,
-     "ft_pct": 75.2,
-     "injury_status": null
-    },
-    {
-     "athlete_id": "5160992",
-     "name": "Alex Sarr",
-     "position": "C",
-     "team_id": "27",
-     "gp": 28,
-     "gs": 28,
-     "last_game": "2026-12-20",
-     "min": 26.4,
-     "pts": 10.4,
-     "reb": 6.2,
-     "ast": 1.6,
-     "stl": 0.7,
-     "blk": 1.4,
-     "tov": 1.1,
-     "plus_minus": -3.2,
-     "fg_pct": 49.6,
-     "fg3_pct": 35.1,
-     "ft_pct": 68.0,
-     "injury_status": null
-    }
-   ]
-  },
-  "away": {
-   "id": "28",
-   "abbr": "TOR",
-   "name": "Toronto Raptors",
-   "standing": {
-    "team_id": "28",
-    "abbr": "TOR",
-    "conference": "Eastern Conference",
-    "seed": 9,
-    "wins": 12,
-    "losses": 16,
-    "win_pct": 0.42857143,
-    "games_behind": "8.5",
-    "home": "7-8",
-    "road": "5-8",
-    "last10": "5-5",
-    "streak": "W2",
-    "ppg": 111.89286,
-    "opp_ppg": 111.5
-   },
-   "stats": {
-    "gp": 28,
-    "record": [
-     12,
-     16
-    ],
-    "home_record": [
-     7,
-     8
-    ],
-    "away_record": [
-     5,
-     8
-    ],
-    "ppg": 111.9,
-    "opp_ppg": 111.5,
-    "avg_margin": 0.4,
-    "last10_record": [
-     5,
-     5
-    ],
-    "last10_margin": -1.1,
-    "last_game": "2026-12-20T20:30Z",
-    "pace": 99.8,
-    "ortg": 112.1,
-    "drtg": 111.7,
-    "net_rtg": 0.4
-   },
-   "rest_days": 1,
-   "injuries": [
-    {
-     "team_id": "28",
-     "team": "Toronto Raptors",
-     "athlete_id": "3134908",
-     "name": "Jakob Poeltl",
-     "position": "C",
-     "status": "Out",
-     "injury": "Right Oblique Strain",
-     "return_date": "2026-12-23",
-     "updated": "2026-12-22T22:42Z",
-     "comment": "Poeltl (oblique) has been ruled out for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports."
-    },
-    {
-     "team_id": "28",
-     "team": "Toronto Raptors",
-     "athlete_id": "4431684",
-     "name": "Trayce Jackson-Davis",
-     "position": "F",
-     "status": "Out",
-     "injury": "Left Ankle Sprain",
-     "return_date": "2026-12-28",
-     "updated": "2026-12-21T21:33Z",
-     "comment": "Jackson-Davis (ankle) has been ruled out for Tuesday's game at Washington, Blake Murphy of Sportsnet.ca reports."
-    },
-    {
-     "team_id": "28",
-     "team": "Toronto Raptors",
-     "athlete_id": "4433134",
-     "name": "Scottie Barnes",
-     "position": "F",
-     "status": "Out",
-     "injury": "Right Knee",
-     "return_date": "2026-12-28",
-     "updated": "2026-12-20T19:05Z",
-     "comment": "Head coach Darko Rajakovic said Sunday that Barnes will miss at least one more week due to a right knee hyperextension, though he avoided structural damage, per NBA reporter Marc Stein."
-    },
-    {
-     "team_id": "28",
-     "team": "Toronto Raptors",
-     "athlete_id": "6450",
-     "name": "Kawhi Leonard",
-     "position": "F",
-     "status": "Out",
-     "injury": "Left Knee Surgery",
-     "return_date": "2027-02-26",
-     "updated": "2026-12-17T19:26Z",
-     "comment": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports."
-    }
-   ],
-   "top_players": [
-    {
-     "athlete_id": "4433134",
-     "name": "Scottie Barnes",
-     "position": "F",
-     "team_id": "28",
-     "gp": 20,
-     "gs": 20,
-     "last_game": "2026-12-17",
-     "min": 35.0,
-     "pts": 28.1,
-     "reb": 6.8,
-     "ast": 5.5,
-     "stl": 1.6,
-     "blk": 1.1,
-     "tov": 2.7,
-     "plus_minus": 2.1,
-     "fg_pct": 50.7,
-     "fg3_pct": 28.6,
-     "ft_pct": 74.2,
-     "injury_status": "Out"
-    },
-    {
-     "athlete_id": "4395625",
-     "name": "RJ Barrett",
-     "position": "F",
-     "team_id": "28",
-     "gp": 19,
-     "gs": 19,
-     "last_game": "2026-12-20",
-     "min": 33.5,
-     "pts": 19.8,
-     "reb": 6.1,
-     "ast": 4.3,
-     "stl": 0.6,
-     "blk": 0.4,
-     "tov": 2.2,
-     "plus_minus": -2.5,
-     "fg_pct": 46.3,
-     "fg3_pct": 27.6,
-     "ft_pct": 62.1,
-     "injury_status": null
-    },
-    {
-     "athlete_id": "6450",
-     "name": "Kawhi Leonard",
-     "position": "F",
-     "team_id": "28",
-     "gp": 2,
-     "gs": 2,
-     "last_game": "2026-10-23",
-     "min": 26.0,
-     "pts": 19.5,
-     "reb": 7.5,
-     "ast": 1.5,
-     "stl": 3.5,
-     "blk": 0.5,
-     "tov": 2.0,
-     "plus_minus": 3.5,
-     "fg_pct": 32.4,
-     "fg3_pct": 28.6,
-     "ft_pct": 100.0,
-     "injury_status": "Out"
-    },
-    {
-     "athlete_id": "4395724",
-     "name": "Immanuel Quickley",
-     "position": "G",
-     "team_id": "28",
-     "gp": 25,
-     "gs": 25,
-     "last_game": "2026-12-20",
-     "min": 32.5,
-     "pts": 17.2,
-     "reb": 3.8,
-     "ast": 7.2,
-     "stl": 0.8,
-     "blk": 0.0,
-     "tov": 1.6,
-     "plus_minus": -0.1,
-     "fg_pct": 40.7,
-     "fg3_pct": 33.9,
-     "ft_pct": 85.1,
-     "injury_status": null
-    },
-    {
-     "athlete_id": "4684272",
-     "name": "Ja'Kobe Walter",
-     "position": "G",
-     "team_id": "28",
-     "gp": 28,
-     "gs": 22,
-     "last_game": "2026-12-20",
-     "min": 31.4,
-     "pts": 11.5,
-     "reb": 3.9,
-     "ast": 2.1,
-     "stl": 1.2,
-     "blk": 0.2,
-     "tov": 0.9,
-     "plus_minus": -0.2,
-     "fg_pct": 39.0,
-     "fg3_pct": 34.5,
-     "ft_pct": 76.4,
-     "injury_status": null
-    }
-   ]
-  },
-  "head_to_head": {
-   "games": 13,
-   "wins": 4,
-   "losses": 9,
-   "avg_margin": -8.4,
-   "recent": [
-    {
-     "id": "401910012",
-     "date": "2026-11-19T00:30Z",
-     "season": 2027,
-     "home": "TOR",
-     "away": "WSH",
-     "home_score": 99,
-     "away_score": 103
-    },
-    {
-     "id": "401909846",
-     "date": "2026-10-23T23:00Z",
-     "season": 2027,
-     "home": "WSH",
-     "away": "TOR",
-     "home_score": 102,
-     "away_score": 112
-    },
-    {
-     "id": "401810720",
-     "date": "2026-03-01T00:00Z",
-     "season": 2026,
-     "home": "WSH",
-     "away": "TOR",
-     "home_score": 125,
-     "away_score": 134
-    },
-    {
-     "id": "401810280",
-     "date": "2025-12-27T00:00Z",
-     "season": 2026,
-     "home": "WSH",
-     "away": "TOR",
-     "home_score": 138,
-     "away_score": 117
-    },
-    {
-     "id": "401809792",
-     "date": "2025-11-22T00:30Z",
-     "season": 2026,
-     "home": "TOR",
-     "away": "WSH",
-     "home_score": 140,
-     "away_score": 110
-    },
-    {
-     "id": "401705605",
-     "date": "2025-03-24T23:00Z",
-     "season": 2025,
-     "home": "WSH",
-     "away": "TOR",
-     "home_score": 104,
-     "away_score": 112
-    },
-    {
-     "id": "401705498",
-     "date": "2025-03-10T23:30Z",
-     "season": 2025,
-     "home": "TOR",
-     "away": "WSH",
-     "home_score": 119,
-     "away_score": 104
-    },
-    {
-     "id": "401705481",
-     "date": "2025-03-09T00:30Z",
-     "season": 2025,
-     "home": "TOR",
-     "away": "WSH",
-     "home_score": 117,
-     "away_score": 118
-    },
-    {
-     "id": "401705231",
-     "date": "2025-01-30T00:00Z",
-     "season": 2025,
-     "home": "WSH",
-     "away": "TOR",
-     "home_score": 82,
-     "away_score": 106
-    },
-    {
-     "id": "401585765",
-     "date": "2024-04-07T22:00Z",
-     "season": 2024,
-     "home": "TOR",
-     "away": "WSH",
-     "home_score": 130,
-     "away_score": 122
-    }
-   ]
-  },
-  "pre_game_prediction": {
-   "home_points": 111.9,
-   "away_points": 114.1,
-   "home_margin": -2.1,
-   "home_win_prob": 0.44,
-   "margin_range80": [
-    -20.3,
-    16.0
-   ],
-   "total": 226.0
-  }
- },
- {
   "id": "401910170",
   "date": "2026-12-23T01:00Z",
   "season_type": 2,
@@ -1048,10 +528,10 @@
   "venue": "Chase Center",
   "date_kst": "2026-12-23T12:30:00+09:00",
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "DAL -3.5",
    "spread": 3.5,
-   "over_under": 221.5
+   "over_under": 222.5
   },
   "home": {
    "id": "9",
@@ -1106,14 +586,14 @@
     {
      "team_id": "9",
      "team": "Golden State Warriors",
-     "athlete_id": "4397886",
-     "name": "Charles Bassey",
-     "position": "C",
-     "status": "Day-To-Day",
-     "injury": "Illness",
-     "return_date": "2026-12-22",
-     "updated": "2026-12-22T20:27Z",
-     "comment": "Bassey (illness) is expected to play Tuesday against Dallas."
+     "athlete_id": "4066436",
+     "name": "De'Anthony Melton",
+     "position": "G",
+     "status": "Out",
+     "injury": "Left Knee Soreness",
+     "return_date": "2026-12-23",
+     "updated": "2026-12-23T02:39Z",
+     "comment": "Melton (knee) has been ruled out for Tuesday's game against the Mavericks."
     },
     {
      "team_id": "9",
@@ -1150,30 +630,6 @@
      "return_date": "2026-12-23",
      "updated": "2026-12-22T20:21Z",
      "comment": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com."
-    },
-    {
-     "team_id": "9",
-     "team": "Golden State Warriors",
-     "athlete_id": "3134903",
-     "name": "Gary Payton II",
-     "position": "G",
-     "status": "Day-To-Day",
-     "injury": "Left Ankle Sprain",
-     "return_date": "2026-12-22",
-     "updated": "2026-12-22T01:28Z",
-     "comment": "Payton is questionable for Tuesday's game against the Mavericks due to a left ankle sprain."
-    },
-    {
-     "team_id": "9",
-     "team": "Golden State Warriors",
-     "athlete_id": "4066436",
-     "name": "De'Anthony Melton",
-     "position": "G",
-     "status": "Out",
-     "injury": "Left Knee Soreness",
-     "return_date": "2026-12-22",
-     "updated": "2026-12-22T01:25Z",
-     "comment": "Melton (knee) is questionable for Tuesday's game against the Mavericks, Anthony Slater of ESPN.com reports."
     },
     {
      "team_id": "9",
@@ -1385,18 +841,6 @@
     {
      "team_id": "6",
      "team": "Dallas Mavericks",
-     "athlete_id": "4278594",
-     "name": "Naji Marshall",
-     "position": "F",
-     "status": "Day-To-Day",
-     "injury": "Right Shoulder Stinger",
-     "return_date": "2026-12-22",
-     "updated": "2026-12-22T00:38Z",
-     "comment": "Marshall (shoulder) is listed as questionable for Tuesday's game against the Warriors, Mike Curtis of The Dallas Morning News reports."
-    },
-    {
-     "team_id": "6",
-     "team": "Dallas Mavericks",
      "athlete_id": "5105806",
      "name": "Jett Howard",
      "position": "G",
@@ -1405,18 +849,6 @@
      "return_date": "2026-12-23",
      "updated": "2026-12-22T00:36Z",
      "comment": "Howard (knee) will remain on the inactive list for Tuesday's game against the Warriors."
-    },
-    {
-     "team_id": "6",
-     "team": "Dallas Mavericks",
-     "athlete_id": "5279129",
-     "name": "Sergio de Larrea",
-     "position": "F",
-     "status": "Out",
-     "injury": "Right Knee Strain",
-     "return_date": "2026-12-22",
-     "updated": "2026-12-22T00:35Z",
-     "comment": "De Larrea (knee) is probable for Tuesday's game against the Warriors."
     },
     {
      "team_id": "6",
@@ -1538,7 +970,7 @@
      "fg_pct": 44.9,
      "fg3_pct": 28.6,
      "ft_pct": 76.8,
-     "injury_status": "Day-To-Day"
+     "injury_status": null
     },
     {
      "athlete_id": "4278049",
@@ -1662,19 +1094,19 @@
    ]
   },
   "prediction": {
-   "home_points": 110.8,
-   "away_points": 112.0,
-   "home_margin": -1.3,
-   "home_win_prob": 0.465,
-   "away_win_prob": 0.535,
+   "home_points": 111.1,
+   "away_points": 112.2,
+   "home_margin": -1.1,
+   "home_win_prob": 0.468,
+   "away_win_prob": 0.532,
    "margin_range80": [
-    -19.4,
-    16.9
+    -19.3,
+    17.0
    ],
-   "total": 222.8,
+   "total": 223.2,
    "total_range80": [
-    199.1,
-    246.5
+    199.5,
+    246.9
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -1682,7 +1114,7 @@
     "team_strength": -1.5,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": -1.8
+    "injuries": -1.6
    },
    "back_to_back": {
     "home": false,
@@ -1703,22 +1135,10 @@
       "impact": -0.6
      },
      {
-      "athlete_id": "4397886",
-      "name": "Charles Bassey",
-      "status": "Day-To-Day",
-      "impact": -0.3
-     },
-     {
       "athlete_id": "6589",
       "name": "Draymond Green",
       "status": "Out",
       "impact": -0.2
-     },
-     {
-      "athlete_id": "3134903",
-      "name": "Gary Payton II",
-      "status": "Day-To-Day",
-      "impact": -0.0
      }
     ],
     "away": [
@@ -1733,12 +1153,6 @@
       "name": "P.J. Washington",
       "status": "Out",
       "impact": -1.2
-     },
-     {
-      "athlete_id": "4278594",
-      "name": "Naji Marshall",
-      "status": "Day-To-Day",
-      "impact": -0.2
      }
     ]
    },
@@ -1754,10 +1168,10 @@
    },
    "vs_line": {
     "spread": 3.5,
-    "over_under": 221.5,
-    "home_cover_prob": 0.563,
-    "over_prob": 0.528,
-    "provider": "Draft Kings"
+    "over_under": 222.5,
+    "home_cover_prob": 0.567,
+    "over_prob": 0.516,
+    "provider": "DraftKings"
    }
   }
  },
@@ -2303,10 +1717,10 @@
     -20.8,
     15.5
    ],
-   "total": 220.7,
+   "total": 220.5,
    "total_range80": [
-    197.0,
-    244.4
+    196.8,
+    244.2
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -2350,7 +1764,7 @@
      "defense": -0.3
     },
     "away": {
-     "offense": -0.2,
+     "offense": -0.1,
      "defense": -4.0
     }
    }
@@ -2365,10 +1779,10 @@
   "venue": "Kia Center",
   "date_kst": "2026-12-24T09:00:00+09:00",
   "odds": {
-   "provider": "Draft Kings",
-   "details": "ORL -2.5",
-   "spread": -2.5,
-   "over_under": 206.5
+   "provider": "DraftKings",
+   "details": "ORL -3.5",
+   "spread": -3.5,
+   "over_under": 207.5
   },
   "home": {
    "id": "19",
@@ -2609,7 +2023,7 @@
     "team_id": "30",
     "abbr": "CHA",
     "conference": "Eastern Conference",
-    "seed": 13,
+    "seed": 14,
     "wins": 10,
     "losses": 18,
     "win_pct": 0.35714287,
@@ -2883,7 +2297,7 @@
    ]
   },
   "prediction": {
-   "home_points": 105.0,
+   "home_points": 104.9,
    "away_points": 101.3,
    "home_margin": 3.7,
    "home_win_prob": 0.602,
@@ -2892,10 +2306,10 @@
     -14.5,
     21.8
    ],
-   "total": 206.3,
+   "total": 206.2,
    "total_range80": [
-    182.6,
-    230.0
+    182.5,
+    229.9
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -2944,11 +2358,11 @@
     }
    },
    "vs_line": {
-    "spread": -2.5,
-    "over_under": 206.5,
-    "home_cover_prob": 0.533,
-    "over_prob": 0.497,
-    "provider": "Draft Kings"
+    "spread": -3.5,
+    "over_under": 207.5,
+    "home_cover_prob": 0.504,
+    "over_prob": 0.472,
+    "provider": "DraftKings"
    }
   }
  },
@@ -2968,26 +2382,26 @@
     "team_id": "27",
     "abbr": "WSH",
     "conference": "Eastern Conference",
-    "seed": 14,
-    "wins": 10,
+    "seed": 13,
+    "wins": 11,
     "losses": 19,
-    "win_pct": 0.3448276,
-    "games_behind": "11",
-    "home": "5-8",
+    "win_pct": 0.36666667,
+    "games_behind": "10.5",
+    "home": "6-8",
     "road": "5-11",
-    "last10": "3-7",
-    "streak": "L1",
-    "ppg": 108.793106,
-    "opp_ppg": 115.17242
+    "last10": "4-6",
+    "streak": "W1",
+    "ppg": 108.8,
+    "opp_ppg": 114.73333
    },
    "stats": {
-    "gp": 29,
+    "gp": 30,
     "record": [
-     10,
+     11,
      19
     ],
     "home_record": [
-     5,
+     6,
      8
     ],
     "away_record": [
@@ -2995,18 +2409,18 @@
      11
     ],
     "ppg": 108.8,
-    "opp_ppg": 115.2,
-    "avg_margin": -6.4,
+    "opp_ppg": 114.7,
+    "avg_margin": -5.9,
     "last10_record": [
-     3,
-     7
+     4,
+     6
     ],
-    "last10_margin": -7.9,
-    "last_game": "2026-12-20T20:00Z",
-    "pace": 100.8,
-    "ortg": 107.9,
-    "drtg": 114.3,
-    "net_rtg": -6.4
+    "last10_margin": -4.7,
+    "last_game": "2026-12-23T00:00Z",
+    "pace": 100.7,
+    "ortg": 108.0,
+    "drtg": 113.9,
+    "net_rtg": -5.9
    },
    "rest_days": 0,
    "injuries": [
@@ -3053,41 +2467,20 @@
      "name": "Anthony Davis",
      "position": "F",
      "team_id": "27",
-     "gp": 25,
-     "gs": 25,
-     "last_game": "2026-12-20",
-     "min": 34.7,
-     "pts": 24.7,
-     "reb": 11.1,
-     "ast": 2.6,
+     "gp": 26,
+     "gs": 26,
+     "last_game": "2026-12-23",
+     "min": 34.6,
+     "pts": 24.3,
+     "reb": 11.3,
+     "ast": 2.5,
      "stl": 1.2,
-     "blk": 1.5,
+     "blk": 1.6,
      "tov": 1.8,
-     "plus_minus": -3.3,
-     "fg_pct": 52.0,
-     "fg3_pct": 30.6,
-     "ft_pct": 82.7,
-     "injury_status": null
-    },
-    {
-     "athlete_id": "4277905",
-     "name": "Trae Young",
-     "position": "G",
-     "team_id": "27",
-     "gp": 29,
-     "gs": 29,
-     "last_game": "2026-12-20",
-     "min": 34.1,
-     "pts": 17.4,
-     "reb": 2.7,
-     "ast": 8.9,
-     "stl": 1.1,
-     "blk": 0.2,
-     "tov": 2.7,
      "plus_minus": -2.9,
-     "fg_pct": 39.3,
-     "fg3_pct": 35.9,
-     "ft_pct": 85.5,
+     "fg_pct": 52.4,
+     "fg3_pct": 32.0,
+     "ft_pct": 82.9,
      "injury_status": null
     },
     {
@@ -3095,20 +2488,41 @@
      "name": "Kyshawn George",
      "position": "F",
      "team_id": "27",
-     "gp": 29,
-     "gs": 29,
-     "last_game": "2026-12-20",
-     "min": 33.6,
-     "pts": 17.1,
+     "gp": 30,
+     "gs": 30,
+     "last_game": "2026-12-23",
+     "min": 33.7,
+     "pts": 17.3,
      "reb": 4.8,
      "ast": 4.2,
      "stl": 1.0,
      "blk": 1.3,
+     "tov": 2.8,
+     "plus_minus": -2.8,
+     "fg_pct": 46.4,
+     "fg3_pct": 39.1,
+     "ft_pct": 79.3,
+     "injury_status": null
+    },
+    {
+     "athlete_id": "4277905",
+     "name": "Trae Young",
+     "position": "G",
+     "team_id": "27",
+     "gp": 30,
+     "gs": 30,
+     "last_game": "2026-12-23",
+     "min": 34.1,
+     "pts": 17.3,
+     "reb": 2.7,
+     "ast": 9.0,
+     "stl": 1.1,
+     "blk": 0.2,
      "tov": 2.7,
-     "plus_minus": -3.5,
-     "fg_pct": 46.3,
-     "fg3_pct": 39.3,
-     "ft_pct": 78.0,
+     "plus_minus": -2.7,
+     "fg_pct": 39.5,
+     "fg3_pct": 35.5,
+     "ft_pct": 84.8,
      "injury_status": null
     },
     {
@@ -3116,20 +2530,20 @@
      "name": "AJ Dybantsa",
      "position": "F",
      "team_id": "27",
-     "gp": 25,
-     "gs": 25,
-     "last_game": "2026-12-20",
+     "gp": 26,
+     "gs": 26,
+     "last_game": "2026-12-23",
      "min": 34.5,
-     "pts": 16.8,
+     "pts": 17.1,
      "reb": 7.4,
-     "ast": 3.1,
+     "ast": 3.2,
      "stl": 1.0,
-     "blk": 0.4,
+     "blk": 0.5,
      "tov": 2.4,
-     "plus_minus": -5.1,
-     "fg_pct": 41.4,
-     "fg3_pct": 29.5,
-     "ft_pct": 75.2,
+     "plus_minus": -4.2,
+     "fg_pct": 42.1,
+     "fg3_pct": 29.3,
+     "ft_pct": 74.8,
      "injury_status": null
     },
     {
@@ -3137,20 +2551,20 @@
      "name": "Alex Sarr",
      "position": "C",
      "team_id": "27",
-     "gp": 28,
-     "gs": 28,
-     "last_game": "2026-12-20",
+     "gp": 29,
+     "gs": 29,
+     "last_game": "2026-12-23",
      "min": 26.4,
-     "pts": 10.4,
-     "reb": 6.2,
+     "pts": 10.5,
+     "reb": 6.1,
      "ast": 1.6,
      "stl": 0.7,
      "blk": 1.4,
      "tov": 1.1,
-     "plus_minus": -3.2,
-     "fg_pct": 49.6,
-     "fg3_pct": 35.1,
-     "ft_pct": 68.0,
+     "plus_minus": -3.0,
+     "fg_pct": 49.8,
+     "fg3_pct": 36.4,
+     "ft_pct": 65.4,
      "injury_status": null
     }
    ]
@@ -3449,30 +2863,30 @@
    ]
   },
   "prediction": {
-   "home_points": 116.5,
-   "away_points": 118.5,
-   "home_margin": -2.0,
-   "home_win_prob": 0.444,
-   "away_win_prob": 0.556,
+   "home_points": 113.3,
+   "away_points": 117.9,
+   "home_margin": -4.6,
+   "home_win_prob": 0.373,
+   "away_win_prob": 0.627,
    "margin_range80": [
-    -20.1,
-    16.1
+    -22.7,
+    13.5
    ],
-   "total": 235.0,
+   "total": 231.3,
    "total_range80": [
-    211.3,
-    258.7
+    207.6,
+    255.0
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
    "factors": {
-    "team_strength": -4.2,
+    "team_strength": -3.8,
     "home_court": 2.0,
-    "rest": -0.0,
+    "rest": -3.0,
     "injuries": 0.2
    },
    "back_to_back": {
-    "home": false,
+    "home": true,
     "away": false
    },
    "injury_impact": {
@@ -3488,8 +2902,8 @@
    },
    "ratings": {
     "home": {
-     "offense": -1.8,
-     "defense": 4.4
+     "offense": -1.9,
+     "defense": 3.9
     },
     "away": {
      "offense": 1.2,
@@ -3507,9 +2921,9 @@
   "venue": "TD Garden",
   "date_kst": "2026-12-24T09:30:00+09:00",
   "odds": {
-   "provider": "Draft Kings",
-   "details": "BOS -9.5",
-   "spread": -9.5,
+   "provider": "DraftKings",
+   "details": "BOS -10.5",
+   "spread": -10.5,
    "over_under": 217.5
   },
   "home": {
@@ -3965,7 +3379,7 @@
    ]
   },
   "prediction": {
-   "home_points": 114.3,
+   "home_points": 114.2,
    "away_points": 104.8,
    "home_margin": 9.5,
    "home_win_prob": 0.748,
@@ -3974,10 +3388,10 @@
     -8.7,
     27.6
    ],
-   "total": 219.1,
+   "total": 219.0,
    "total_range80": [
-    195.4,
-    242.8
+    195.3,
+    242.7
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -4026,11 +3440,11 @@
     }
    },
    "vs_line": {
-    "spread": -9.5,
+    "spread": -10.5,
     "over_under": 217.5,
-    "home_cover_prob": 0.499,
-    "over_prob": 0.535,
-    "provider": "Draft Kings"
+    "home_cover_prob": 0.471,
+    "over_prob": 0.532,
+    "provider": "DraftKings"
    }
   }
  },
@@ -4043,10 +3457,10 @@
   "venue": "Barclays Center",
   "date_kst": "2026-12-24T09:30:00+09:00",
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "SA -11.5",
    "spread": 11.5,
-   "over_under": 216.5
+   "over_under": 215.5
   },
   "home": {
    "id": "17",
@@ -4502,7 +3916,7 @@
   },
   "prediction": {
    "home_points": 106.2,
-   "away_points": 114.2,
+   "away_points": 114.1,
    "home_margin": -7.9,
    "home_win_prob": 0.287,
    "away_win_prob": 0.713,
@@ -4510,10 +3924,10 @@
     -26.1,
     10.2
    ],
-   "total": 220.4,
+   "total": 220.3,
    "total_range80": [
-    196.7,
-    244.1
+    196.6,
+    244.0
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -4554,7 +3968,7 @@
    "ratings": {
     "home": {
      "offense": -2.1,
-     "defense": 1.2
+     "defense": 1.3
     },
     "away": {
      "offense": 1.1,
@@ -4563,10 +3977,10 @@
    },
    "vs_line": {
     "spread": 11.5,
-    "over_under": 216.5,
+    "over_under": 215.5,
     "home_cover_prob": 0.599,
-    "over_prob": 0.584,
-    "provider": "Draft Kings"
+    "over_prob": 0.602,
+    "provider": "DraftKings"
    }
   }
  },
@@ -4578,6 +3992,12 @@
   "neutral": false,
   "venue": "Kaseya Center",
   "date_kst": "2026-12-24T09:30:00+09:00",
+  "odds": {
+   "provider": "DraftKings",
+   "details": "MIA -8.5",
+   "spread": -8.5,
+   "over_under": 237.5
+  },
   "home": {
    "id": "14",
    "abbr": "MIA",
@@ -5031,7 +4451,7 @@
   },
   "prediction": {
    "home_points": 123.4,
-   "away_points": 116.6,
+   "away_points": 116.5,
    "home_margin": 6.9,
    "home_win_prob": 0.687,
    "away_win_prob": 0.313,
@@ -5039,10 +4459,10 @@
     -11.2,
     25.0
    ],
-   "total": 240.0,
+   "total": 239.9,
    "total_range80": [
-    216.3,
-    263.7
+    216.2,
+    263.6
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -5070,12 +4490,19 @@
    "ratings": {
     "home": {
      "offense": 4.4,
-     "defense": 2.3
+     "defense": 2.4
     },
     "away": {
      "offense": 2.5,
      "defense": 3.9
     }
+   },
+   "vs_line": {
+    "spread": -8.5,
+    "over_under": 237.5,
+    "home_cover_prob": 0.455,
+    "over_prob": 0.551,
+    "provider": "DraftKings"
    }
   }
  },
@@ -5087,6 +4514,12 @@
   "neutral": false,
   "venue": "Madison Square Garden",
   "date_kst": "2026-12-24T09:30:00+09:00",
+  "odds": {
+   "provider": "DraftKings",
+   "details": "NY -8.5",
+   "spread": -8.5,
+   "over_under": 223.5
+  },
   "home": {
    "id": "18",
    "abbr": "NY",
@@ -5552,8 +4985,8 @@
    ]
   },
   "prediction": {
-   "home_points": 114.0,
-   "away_points": 107.3,
+   "home_points": 113.9,
+   "away_points": 107.2,
    "home_margin": 6.7,
    "home_win_prob": 0.683,
    "away_win_prob": 0.317,
@@ -5561,10 +4994,10 @@
     -11.4,
     24.9
    ],
-   "total": 221.3,
+   "total": 221.1,
    "total_range80": [
-    197.6,
-    245.0
+    197.4,
+    244.8
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -5604,13 +5037,20 @@
    },
    "ratings": {
     "home": {
-     "offense": -4.3,
+     "offense": -4.2,
      "defense": -6.0
     },
     "away": {
      "offense": 1.4,
-     "defense": 5.0
+     "defense": 5.1
     }
+   },
+   "vs_line": {
+    "spread": -8.5,
+    "over_under": 223.5,
+    "home_cover_prob": 0.451,
+    "over_prob": 0.449,
+    "provider": "DraftKings"
    }
   }
  },
@@ -5623,7 +5063,7 @@
   "venue": "Xfinity Mobile Arena",
   "date_kst": "2026-12-24T09:30:00+09:00",
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "HOU -5.5",
    "spread": 5.5,
    "over_under": 224.5
@@ -6102,8 +5542,8 @@
    ]
   },
   "prediction": {
-   "home_points": 105.8,
-   "away_points": 114.3,
+   "home_points": 105.7,
+   "away_points": 114.2,
    "home_margin": -8.5,
    "home_win_prob": 0.275,
    "away_win_prob": 0.725,
@@ -6111,10 +5551,10 @@
     -26.6,
     9.7
    ],
-   "total": 220.1,
+   "total": 219.9,
    "total_range80": [
-    196.4,
-    243.8
+    196.2,
+    243.6
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -6178,8 +5618,8 @@
     "spread": 5.5,
     "over_under": 224.5,
     "home_cover_prob": 0.417,
-    "over_prob": 0.405,
-    "provider": "Draft Kings"
+    "over_prob": 0.402,
+    "provider": "DraftKings"
    }
   }
  },
@@ -6456,21 +5896,21 @@
     "conference": "Eastern Conference",
     "seed": 9,
     "wins": 12,
-    "losses": 16,
-    "win_pct": 0.42857143,
-    "games_behind": "8.5",
+    "losses": 17,
+    "win_pct": 0.41379312,
+    "games_behind": "9",
     "home": "7-8",
-    "road": "5-8",
-    "last10": "5-5",
-    "streak": "W2",
-    "ppg": 111.89286,
-    "opp_ppg": 111.5
+    "road": "5-9",
+    "last10": "4-6",
+    "streak": "L1",
+    "ppg": 111.55173,
+    "opp_ppg": 111.413795
    },
    "stats": {
-    "gp": 28,
+    "gp": 29,
     "record": [
      12,
-     16
+     17
     ],
     "home_record": [
      7,
@@ -6478,21 +5918,21 @@
     ],
     "away_record": [
      5,
-     8
+     9
     ],
-    "ppg": 111.9,
-    "opp_ppg": 111.5,
-    "avg_margin": 0.4,
+    "ppg": 111.6,
+    "opp_ppg": 111.4,
+    "avg_margin": 0.1,
     "last10_record": [
-     5,
-     5
+     4,
+     6
     ],
-    "last10_margin": -1.1,
-    "last_game": "2026-12-20T20:30Z",
+    "last10_margin": -3.1,
+    "last_game": "2026-12-23T00:00Z",
     "pace": 99.8,
-    "ortg": 112.1,
-    "drtg": 111.7,
-    "net_rtg": 0.4
+    "ortg": 111.8,
+    "drtg": 111.6,
+    "net_rtg": 0.2
    },
    "rest_days": 0,
    "injuries": [
@@ -6568,27 +6008,6 @@
      "injury_status": "Out"
     },
     {
-     "athlete_id": "4395625",
-     "name": "RJ Barrett",
-     "position": "F",
-     "team_id": "28",
-     "gp": 19,
-     "gs": 19,
-     "last_game": "2026-12-20",
-     "min": 33.5,
-     "pts": 19.8,
-     "reb": 6.1,
-     "ast": 4.3,
-     "stl": 0.6,
-     "blk": 0.4,
-     "tov": 2.2,
-     "plus_minus": -2.5,
-     "fg_pct": 46.3,
-     "fg3_pct": 27.6,
-     "ft_pct": 62.1,
-     "injury_status": null
-    },
-    {
      "athlete_id": "6450",
      "name": "Kawhi Leonard",
      "position": "F",
@@ -6610,45 +6029,66 @@
      "injury_status": "Out"
     },
     {
+     "athlete_id": "4395625",
+     "name": "RJ Barrett",
+     "position": "F",
+     "team_id": "28",
+     "gp": 20,
+     "gs": 20,
+     "last_game": "2026-12-23",
+     "min": 33.5,
+     "pts": 19.3,
+     "reb": 6.0,
+     "ast": 4.2,
+     "stl": 0.6,
+     "blk": 0.3,
+     "tov": 2.3,
+     "plus_minus": -3.4,
+     "fg_pct": 45.2,
+     "fg3_pct": 27.7,
+     "ft_pct": 62.1,
+     "injury_status": null
+    },
+    {
      "athlete_id": "4395724",
      "name": "Immanuel Quickley",
      "position": "G",
      "team_id": "28",
-     "gp": 25,
-     "gs": 25,
-     "last_game": "2026-12-20",
-     "min": 32.5,
-     "pts": 17.2,
-     "reb": 3.8,
+     "gp": 26,
+     "gs": 26,
+     "last_game": "2026-12-23",
+     "min": 32.6,
+     "pts": 18.0,
+     "reb": 3.7,
      "ast": 7.2,
      "stl": 0.8,
      "blk": 0.0,
-     "tov": 1.6,
-     "plus_minus": -0.1,
-     "fg_pct": 40.7,
-     "fg3_pct": 33.9,
-     "ft_pct": 85.1,
+     "tov": 1.5,
+     "plus_minus": 0.4,
+     "fg_pct": 40.6,
+     "fg3_pct": 34.0,
+     "ft_pct": 87.3,
      "injury_status": null
     },
     {
-     "athlete_id": "4684272",
-     "name": "Ja'Kobe Walter",
-     "position": "G",
+     "athlete_id": "5093267",
+     "name": "Collin Murray-Boyles",
+     "position": "F",
      "team_id": "28",
-     "gp": 28,
-     "gs": 22,
-     "last_game": "2026-12-20",
-     "min": 31.4,
-     "pts": 11.5,
-     "reb": 3.9,
-     "ast": 2.1,
-     "stl": 1.2,
-     "blk": 0.2,
-     "tov": 0.9,
-     "plus_minus": -0.2,
-     "fg_pct": 39.0,
-     "fg3_pct": 34.5,
-     "ft_pct": 76.4,
+     "gp": 23,
+     "gs": 10,
+     "last_game": "2026-12-23",
+     "min": 24.5,
+     "pts": 11.3,
+     "reb": 5.5,
+     "ast": 2.0,
+     "stl": 1.7,
+     "blk": 1.4,
+     "tov": 1.7,
+     "plus_minus": 2.1,
+     "fg_pct": 47.4,
+     "fg3_pct": 31.6,
+     "ft_pct": 82.3,
      "injury_status": null
     }
    ]
@@ -6725,31 +6165,31 @@
    ]
   },
   "prediction": {
-   "home_points": 112.1,
-   "away_points": 106.8,
-   "home_margin": 5.3,
-   "home_win_prob": 0.647,
-   "away_win_prob": 0.353,
+   "home_points": 111.9,
+   "away_points": 103.2,
+   "home_margin": 8.7,
+   "home_win_prob": 0.731,
+   "away_win_prob": 0.269,
    "margin_range80": [
-    -12.8,
-    23.5
+    -9.4,
+    26.9
    ],
-   "total": 218.9,
+   "total": 215.1,
    "total_range80": [
-    195.2,
-    242.6
+    191.4,
+    238.8
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
    "factors": {
-    "team_strength": 0.7,
+    "team_strength": 1.1,
     "home_court": 2.0,
-    "rest": -0.0,
+    "rest": 3.0,
     "injuries": 2.6
    },
    "back_to_back": {
     "home": false,
-    "away": false
+    "away": true
    },
    "injury_impact": {
     "home": [
@@ -6790,11 +6230,11 @@
    "ratings": {
     "home": {
      "offense": 0.7,
-     "defense": -2.1
+     "defense": -2.0
     },
     "away": {
-     "offense": 0.7,
-     "defense": -1.4
+     "offense": 0.2,
+     "defense": -1.5
     }
    }
   }
@@ -6808,10 +6248,10 @@
   "venue": "Fiserv Forum",
   "date_kst": "2026-12-24T10:00:00+09:00",
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "MIN -10.5",
    "spread": 10.5,
-   "over_under": 230.5
+   "over_under": 229.5
   },
   "home": {
    "id": "15",
@@ -7323,8 +6763,8 @@
    ]
   },
   "prediction": {
-   "home_points": 109.0,
-   "away_points": 120.4,
+   "home_points": 108.9,
+   "away_points": 120.3,
    "home_margin": -11.4,
    "home_win_prob": 0.21,
    "away_win_prob": 0.79,
@@ -7332,10 +6772,10 @@
     -29.6,
     6.7
    ],
-   "total": 229.3,
+   "total": 229.2,
    "total_range80": [
-    205.6,
-    253.0
+    205.5,
+    252.9
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -7394,19 +6834,19 @@
    "ratings": {
     "home": {
      "offense": -1.2,
-     "defense": 6.8
+     "defense": 6.9
     },
     "away": {
      "offense": 1.8,
-     "defense": -1.7
+     "defense": -1.6
     }
    },
    "vs_line": {
     "spread": 10.5,
-    "over_under": 230.5,
+    "over_under": 229.5,
     "home_cover_prob": 0.474,
-    "over_prob": 0.475,
-    "provider": "Draft Kings"
+    "over_prob": 0.493,
+    "provider": "DraftKings"
    }
   }
  },
@@ -7943,7 +7383,7 @@
    ]
   },
   "prediction": {
-   "home_points": 113.7,
+   "home_points": 113.6,
    "away_points": 117.3,
    "home_margin": -3.7,
    "home_win_prob": 0.398,
@@ -7952,10 +7392,10 @@
     -21.8,
     14.5
    ],
-   "total": 231.0,
+   "total": 230.8,
    "total_range80": [
-    207.3,
-    254.7
+    207.2,
+    254.5
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -7988,7 +7428,7 @@
    },
    "ratings": {
     "home": {
-     "offense": -0.3,
+     "offense": -0.2,
      "defense": 4.9
     },
     "away": {
@@ -8007,9 +7447,9 @@
   "venue": "Mortgage Matchup Center",
   "date_kst": "2026-12-24T11:00:00+09:00",
   "odds": {
-   "provider": "Draft Kings",
-   "details": "PHX -2.5",
-   "spread": -2.5,
+   "provider": "DraftKings",
+   "details": "PHX -3.5",
+   "spread": -3.5,
    "over_under": 225.5
   },
   "home": {
@@ -8525,8 +7965,8 @@
    ]
   },
   "prediction": {
-   "home_points": 113.5,
-   "away_points": 112.4,
+   "home_points": 113.4,
+   "away_points": 112.3,
    "home_margin": 1.1,
    "home_win_prob": 0.53,
    "away_win_prob": 0.47,
@@ -8534,10 +7974,10 @@
     -17.1,
     19.2
    ],
-   "total": 225.9,
+   "total": 225.7,
    "total_range80": [
-    202.2,
-    249.6
+    202.0,
+    249.4
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -8604,11 +8044,11 @@
     }
    },
    "vs_line": {
-    "spread": -2.5,
+    "spread": -3.5,
     "over_under": 225.5,
-    "home_cover_prob": 0.459,
-    "over_prob": 0.508,
-    "provider": "Draft Kings"
+    "home_cover_prob": 0.431,
+    "over_prob": 0.505,
+    "provider": "DraftKings"
    }
   }
  },
@@ -8621,10 +8061,10 @@
   "venue": "crypto.com Arena",
   "date_kst": "2026-12-24T12:00:00+09:00",
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "LAL -4.5",
    "spread": -4.5,
-   "over_under": 235.5
+   "over_under": 233.5
   },
   "home": {
    "id": "13",
@@ -8857,7 +8297,7 @@
      "injury": "Right Thumb Sprain",
      "return_date": "2026-12-25",
      "updated": "2026-12-23T01:03Z",
-     "comment": "Brazile (thumb) is out for Monday's game against the Clippers."
+     "comment": "Brazile (thumb) will remain on the inactive list for Wednesday's game against the Lakers."
     }
    ],
    "top_players": [
@@ -9067,7 +8507,7 @@
    ]
   },
   "prediction": {
-   "home_points": 120.0,
+   "home_points": 119.9,
    "away_points": 113.7,
    "home_margin": 6.2,
    "home_win_prob": 0.67,
@@ -9076,10 +8516,10 @@
     -11.9,
     24.4
    ],
-   "total": 233.7,
+   "total": 233.6,
    "total_range80": [
-    210.0,
-    257.4
+    209.9,
+    257.3
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -9106,20 +8546,20 @@
    },
    "ratings": {
     "home": {
-     "offense": 2.3,
+     "offense": 2.4,
      "defense": -2.0
     },
     "away": {
-     "offense": 2.7,
+     "offense": 2.8,
      "defense": 2.5
     }
    },
    "vs_line": {
     "spread": -4.5,
-    "over_under": 235.5,
+    "over_under": 233.5,
     "home_cover_prob": 0.549,
-    "over_prob": 0.461,
-    "provider": "Draft Kings"
+    "over_prob": 0.501,
+    "provider": "DraftKings"
    }
   }
  },
@@ -9184,14 +8624,50 @@
     {
      "team_id": "23",
      "team": "Sacramento Kings",
+     "athlete_id": "4395650",
+     "name": "Leaky Black",
+     "position": "F",
+     "status": "Day-To-Day",
+     "injury": "Left Ankle Soreness",
+     "return_date": "2026-12-23",
+     "updated": "2026-12-23T01:25Z",
+     "comment": "Black (ankle) is listed as doubtful for Wednesday's game against Dallas."
+    },
+    {
+     "team_id": "23",
+     "team": "Sacramento Kings",
+     "athlete_id": "3155942",
+     "name": "Domantas Sabonis",
+     "position": "F",
+     "status": "Day-To-Day",
+     "injury": "Left Thigh Soreness",
+     "return_date": "2026-12-23",
+     "updated": "2026-12-23T01:21Z",
+     "comment": "Sabonis (thigh) is listed as questionable for Wednesday's game against Dallas."
+    },
+    {
+     "team_id": "23",
+     "team": "Sacramento Kings",
      "athlete_id": "4594327",
      "name": "Keegan Murray",
      "position": "F",
      "status": "Out",
      "injury": "Left Ankle",
+     "return_date": "2026-12-27",
+     "updated": "2026-12-23T01:21Z",
+     "comment": "Murray (ankle) has been ruled out for Wednesday's game against the Mavericks."
+    },
+    {
+     "team_id": "23",
+     "team": "Sacramento Kings",
+     "athlete_id": "4279318",
+     "name": "Daeqwon Plowden",
+     "position": "G",
+     "status": "Day-To-Day",
+     "injury": "Left Shoulder Soreness",
      "return_date": "2026-12-23",
-     "updated": "2026-12-21T17:51Z",
-     "comment": "Murray (ankle) has been ruled out for Monday's game against the Magic."
+     "updated": "2026-12-23T01:20Z",
+     "comment": "Plowden is questionable to play Wednesday against the Mavs due to left shoulder soreness."
     },
     {
      "team_id": "23",
@@ -9289,7 +8765,7 @@
      "fg_pct": 59.6,
      "fg3_pct": 33.3,
      "ft_pct": 75.2,
-     "injury_status": null
+     "injury_status": "Day-To-Day"
     },
     {
      "athlete_id": "4594327",
@@ -9379,18 +8855,6 @@
     {
      "team_id": "6",
      "team": "Dallas Mavericks",
-     "athlete_id": "4278594",
-     "name": "Naji Marshall",
-     "position": "F",
-     "status": "Day-To-Day",
-     "injury": "Right Shoulder Stinger",
-     "return_date": "2026-12-22",
-     "updated": "2026-12-22T00:38Z",
-     "comment": "Marshall (shoulder) is listed as questionable for Tuesday's game against the Warriors, Mike Curtis of The Dallas Morning News reports."
-    },
-    {
-     "team_id": "6",
-     "team": "Dallas Mavericks",
      "athlete_id": "5105806",
      "name": "Jett Howard",
      "position": "G",
@@ -9399,18 +8863,6 @@
      "return_date": "2026-12-23",
      "updated": "2026-12-22T00:36Z",
      "comment": "Howard (knee) will remain on the inactive list for Tuesday's game against the Warriors."
-    },
-    {
-     "team_id": "6",
-     "team": "Dallas Mavericks",
-     "athlete_id": "5279129",
-     "name": "Sergio de Larrea",
-     "position": "F",
-     "status": "Out",
-     "injury": "Right Knee Strain",
-     "return_date": "2026-12-22",
-     "updated": "2026-12-22T00:35Z",
-     "comment": "De Larrea (knee) is probable for Tuesday's game against the Warriors."
     },
     {
      "team_id": "6",
@@ -9532,7 +8984,7 @@
      "fg_pct": 44.9,
      "fg3_pct": 28.6,
      "ft_pct": 76.8,
-     "injury_status": "Day-To-Day"
+     "injury_status": null
     },
     {
      "athlete_id": "4278049",
@@ -9656,19 +9108,19 @@
    ]
   },
   "prediction": {
-   "home_points": 110.8,
-   "away_points": 116.2,
-   "home_margin": -5.4,
-   "home_win_prob": 0.352,
-   "away_win_prob": 0.648,
+   "home_points": 110.1,
+   "away_points": 116.3,
+   "home_margin": -6.2,
+   "home_win_prob": 0.331,
+   "away_win_prob": 0.669,
    "margin_range80": [
-    -23.5,
-    12.7
+    -24.3,
+    11.9
    ],
-   "total": 227.0,
+   "total": 226.4,
    "total_range80": [
-    203.3,
-    250.7
+    202.7,
+    250.1
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -9676,7 +9128,7 @@
     "team_strength": -10.0,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": 2.6
+    "injuries": 1.8
    },
    "back_to_back": {
     "home": false,
@@ -9684,6 +9136,12 @@
    },
    "injury_impact": {
     "home": [
+     {
+      "athlete_id": "3155942",
+      "name": "Domantas Sabonis",
+      "status": "Day-To-Day",
+      "impact": -0.6
+     },
      {
       "athlete_id": "4594327",
       "name": "Keegan Murray",
@@ -9703,19 +9161,13 @@
       "name": "P.J. Washington",
       "status": "Out",
       "impact": -1.2
-     },
-     {
-      "athlete_id": "4278594",
-      "name": "Naji Marshall",
-      "status": "Day-To-Day",
-      "impact": -0.2
      }
     ]
    },
    "ratings": {
     "home": {
-     "offense": -4.4,
-     "defense": 4.8
+     "offense": -4.3,
+     "defense": 4.9
     },
     "away": {
      "offense": 1.4,
@@ -9791,8 +9243,8 @@
      "status": "Out",
      "injury": "Illness",
      "return_date": "2026-12-26",
-     "updated": "2026-12-23T01:06Z",
-     "comment": "Jackson (illness) has been ruled out for Monday's game against Denver."
+     "updated": "2026-12-23T01:07Z",
+     "comment": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports."
     },
     {
      "team_id": "12",
@@ -9992,14 +9444,14 @@
     {
      "team_id": "9",
      "team": "Golden State Warriors",
-     "athlete_id": "4397886",
-     "name": "Charles Bassey",
-     "position": "C",
-     "status": "Day-To-Day",
-     "injury": "Illness",
-     "return_date": "2026-12-22",
-     "updated": "2026-12-22T20:27Z",
-     "comment": "Bassey (illness) is expected to play Tuesday against Dallas."
+     "athlete_id": "4066436",
+     "name": "De'Anthony Melton",
+     "position": "G",
+     "status": "Out",
+     "injury": "Left Knee Soreness",
+     "return_date": "2026-12-23",
+     "updated": "2026-12-23T02:39Z",
+     "comment": "Melton (knee) has been ruled out for Tuesday's game against the Mavericks."
     },
     {
      "team_id": "9",
@@ -10036,30 +9488,6 @@
      "return_date": "2026-12-23",
      "updated": "2026-12-22T20:21Z",
      "comment": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com."
-    },
-    {
-     "team_id": "9",
-     "team": "Golden State Warriors",
-     "athlete_id": "3134903",
-     "name": "Gary Payton II",
-     "position": "G",
-     "status": "Day-To-Day",
-     "injury": "Left Ankle Sprain",
-     "return_date": "2026-12-22",
-     "updated": "2026-12-22T01:28Z",
-     "comment": "Payton is questionable for Tuesday's game against the Mavericks due to a left ankle sprain."
-    },
-    {
-     "team_id": "9",
-     "team": "Golden State Warriors",
-     "athlete_id": "4066436",
-     "name": "De'Anthony Melton",
-     "position": "G",
-     "status": "Out",
-     "injury": "Left Knee Soreness",
-     "return_date": "2026-12-22",
-     "updated": "2026-12-22T01:25Z",
-     "comment": "Melton (knee) is questionable for Tuesday's game against the Mavericks, Anthony Slater of ESPN.com reports."
     },
     {
      "team_id": "9",
@@ -10306,18 +9734,18 @@
   },
   "prediction": {
    "home_points": 111.1,
-   "away_points": 110.4,
-   "home_margin": 0.7,
-   "home_win_prob": 0.52,
-   "away_win_prob": 0.48,
+   "away_points": 110.7,
+   "home_margin": 0.4,
+   "home_win_prob": 0.51,
+   "away_win_prob": 0.49,
    "margin_range80": [
-    -17.4,
-    18.8
+    -17.8,
+    18.5
    ],
-   "total": 221.6,
+   "total": 221.8,
    "total_range80": [
-    197.9,
-    245.3
+    198.1,
+    245.5
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -10325,7 +9753,7 @@
     "team_strength": -5.9,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": 4.5
+    "injuries": 4.2
    },
    "back_to_back": {
     "home": false,
@@ -10360,22 +9788,10 @@
       "impact": -0.6
      },
      {
-      "athlete_id": "4397886",
-      "name": "Charles Bassey",
-      "status": "Day-To-Day",
-      "impact": -0.3
-     },
-     {
       "athlete_id": "6589",
       "name": "Draymond Green",
       "status": "Out",
       "impact": -0.2
-     },
-     {
-      "athlete_id": "3134903",
-      "name": "Gary Payton II",
-      "status": "Day-To-Day",
-      "impact": -0.0
      }
     ]
    },
