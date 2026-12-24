@@ -847,18 +847,6 @@
     {
      "team_id": "30",
      "team": "Charlotte Hornets",
-     "athlete_id": "3135045",
-     "name": "Grayson Allen",
-     "position": "G",
-     "status": "Day-To-Day",
-     "injury": "Undisclosed",
-     "return_date": "2026-12-23",
-     "updated": "2026-12-24T00:21Z",
-     "comment": "Allen (undisclosed) exited to the locker room in the first quarter of Wednesday's game against the Magic, Jason Beede of the Orlando Sentinel reports."
-    },
-    {
-     "team_id": "30",
-     "team": "Charlotte Hornets",
      "athlete_id": "4433249",
      "name": "Moussa Diabate",
      "position": "F",
@@ -964,7 +952,7 @@
      "fg_pct": 45.6,
      "fg3_pct": 43.1,
      "ft_pct": 88.6,
-     "injury_status": "Day-To-Day"
+     "injury_status": null
     },
     {
      "athlete_id": "4433249",
@@ -3943,16 +3931,10 @@
   "id": "401910180",
   "date": "2026-12-24T01:00Z",
   "season_type": 2,
-  "state": "pre",
+  "state": "in",
   "neutral": false,
   "venue": "FedExForum",
   "date_kst": "2026-12-24T10:00:00+09:00",
-  "odds": {
-   "provider": "DraftKings",
-   "details": "MEM -6.5",
-   "spread": -6.5,
-   "over_under": 218.5
-  },
   "home": {
    "id": "29",
    "abbr": "MEM",
@@ -4474,96 +4456,26 @@
     }
    ]
   },
-  "prediction": {
+  "pre_game_prediction": {
    "home_points": 112.9,
    "away_points": 102.9,
    "home_margin": 9.9,
    "home_win_prob": 0.759,
-   "away_win_prob": 0.241,
    "margin_range80": [
     -8.2,
     28.1
    ],
-   "total": 215.8,
-   "total_range80": [
-    192.1,
-    239.5
-   ],
-   "sigma": 14.15,
-   "total_sigma": 18.49,
-   "factors": {
-    "team_strength": 1.1,
-    "home_court": 2.0,
-    "rest": 3.0,
-    "injuries": 3.8
-   },
-   "back_to_back": {
-    "home": false,
-    "away": true
-   },
-   "injury_impact": {
-    "home": [
-     {
-      "athlete_id": "4065733",
-      "name": "Ty Jerome",
-      "status": "Out",
-      "impact": -1.6
-     }
-    ],
-    "away": [
-     {
-      "athlete_id": "4433134",
-      "name": "Scottie Barnes",
-      "status": "Out",
-      "impact": -3.7
-     },
-     {
-      "athlete_id": "3134908",
-      "name": "Jakob Poeltl",
-      "status": "Out",
-      "impact": -1.3
-     },
-     {
-      "athlete_id": "4431893",
-      "name": "Jamison Battle",
-      "status": "Out",
-      "impact": -0.5
-     }
-    ]
-   },
-   "ratings": {
-    "home": {
-     "offense": 0.7,
-     "defense": -2.1
-    },
-    "away": {
-     "offense": 0.1,
-     "defense": -1.5
-    }
-   },
-   "vs_line": {
-    "spread": -6.5,
-    "over_under": 218.5,
-    "home_cover_prob": 0.596,
-    "over_prob": 0.443,
-    "provider": "DraftKings"
-   }
+   "total": 215.8
   }
  },
  {
   "id": "401910181",
   "date": "2026-12-24T01:00Z",
   "season_type": 2,
-  "state": "pre",
+  "state": "in",
   "neutral": false,
   "venue": "Fiserv Forum",
   "date_kst": "2026-12-24T10:00:00+09:00",
-  "odds": {
-   "provider": "DraftKings",
-   "details": "MIN -11.5",
-   "spread": 11.5,
-   "over_under": 227.5
-  },
   "home": {
    "id": "15",
    "abbr": "MIL",
@@ -5061,102 +4973,26 @@
     }
    ]
   },
-  "prediction": {
+  "pre_game_prediction": {
    "home_points": 109.1,
    "away_points": 120.2,
    "home_margin": -11.1,
    "home_win_prob": 0.216,
-   "away_win_prob": 0.784,
    "margin_range80": [
     -29.2,
     7.0
    ],
-   "total": 229.3,
-   "total_range80": [
-    205.6,
-    253.0
-   ],
-   "sigma": 14.15,
-   "total_sigma": 18.49,
-   "factors": {
-    "team_strength": -11.4,
-    "home_court": 2.0,
-    "rest": -0.0,
-    "injuries": -1.7
-   },
-   "back_to_back": {
-    "home": false,
-    "away": false
-   },
-   "injury_impact": {
-    "home": [
-     {
-      "athlete_id": "4395725",
-      "name": "Tyler Herro",
-      "status": "Out",
-      "impact": -1.7
-     },
-     {
-      "athlete_id": "4432848",
-      "name": "Jaime Jaquez Jr.",
-      "status": "Out",
-      "impact": -1.1
-     },
-     {
-      "athlete_id": "3133628",
-      "name": "Myles Turner",
-      "status": "Out",
-      "impact": -0.5
-     }
-    ],
-    "away": [
-     {
-      "athlete_id": "4432847",
-      "name": "Terrence Shannon Jr.",
-      "status": "Out",
-      "impact": -1.2
-     },
-     {
-      "athlete_id": "5279133",
-      "name": "Joan Beringer",
-      "status": "Out",
-      "impact": -0.5
-     }
-    ]
-   },
-   "ratings": {
-    "home": {
-     "offense": -1.2,
-     "defense": 6.8
-    },
-    "away": {
-     "offense": 1.7,
-     "defense": -1.7
-    }
-   },
-   "vs_line": {
-    "spread": 11.5,
-    "over_under": 227.5,
-    "home_cover_prob": 0.511,
-    "over_prob": 0.54,
-    "provider": "DraftKings"
-   }
+   "total": 229.3
   }
  },
  {
   "id": "401910182",
   "date": "2026-12-24T01:00Z",
   "season_type": 2,
-  "state": "pre",
+  "state": "in",
   "neutral": false,
   "venue": "Smoothie King Center",
   "date_kst": "2026-12-24T10:00:00+09:00",
-  "odds": {
-   "provider": "DraftKings",
-   "details": "OKC -2.5",
-   "spread": 2.5,
-   "over_under": 226.5
-  },
   "home": {
    "id": "3",
    "abbr": "NO",
@@ -5693,74 +5529,16 @@
     }
    ]
   },
-  "prediction": {
+  "pre_game_prediction": {
    "home_points": 112.0,
    "away_points": 114.8,
    "home_margin": -2.8,
    "home_win_prob": 0.421,
-   "away_win_prob": 0.579,
    "margin_range80": [
     -21.0,
     15.3
    ],
-   "total": 226.7,
-   "total_range80": [
-    203.0,
-    250.4
-   ],
-   "sigma": 14.15,
-   "total_sigma": 18.49,
-   "factors": {
-    "team_strength": -7.2,
-    "home_court": 2.0,
-    "rest": 3.0,
-    "injuries": -0.7
-   },
-   "back_to_back": {
-    "home": false,
-    "away": true
-   },
-   "injury_impact": {
-    "home": [
-     {
-      "athlete_id": "4395628",
-      "name": "Zion Williamson",
-      "status": "Out",
-      "impact": -2.6
-     }
-    ],
-    "away": [
-     {
-      "athlete_id": "4900671",
-      "name": "Ajay Mitchell",
-      "status": "Out",
-      "impact": -1.3
-     },
-     {
-      "athlete_id": "2991350",
-      "name": "Alex Caruso",
-      "status": "Out",
-      "impact": -0.6
-     }
-    ]
-   },
-   "ratings": {
-    "home": {
-     "offense": -0.3,
-     "defense": 4.9
-    },
-    "away": {
-     "offense": 1.5,
-     "defense": -0.5
-    }
-   },
-   "vs_line": {
-    "spread": 2.5,
-    "over_under": 226.5,
-    "home_cover_prob": 0.491,
-    "over_prob": 0.505,
-    "provider": "DraftKings"
-   }
+   "total": 226.7
   }
  },
  {
@@ -5772,7 +5550,7 @@
   "venue": "Mortgage Matchup Center",
   "date_kst": "2026-12-24T11:00:00+09:00",
   "odds": {
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "details": "PHX -1.5",
    "spread": -1.5,
    "over_under": 224.5
@@ -5866,18 +5644,6 @@
     {
      "team_id": "21",
      "team": "Phoenix Suns",
-     "athlete_id": "4066383",
-     "name": "Miles Bridges",
-     "position": "F",
-     "status": "Day-To-Day",
-     "injury": "Foot",
-     "return_date": "2026-12-23",
-     "updated": "2026-12-23T17:16Z",
-     "comment": "Bridges (foot/ankle) is listed as questionable for Wednesday's game versus Indiana."
-    },
-    {
-     "team_id": "21",
-     "team": "Phoenix Suns",
      "athlete_id": "4701232",
      "name": "Mark Williams",
      "position": "C",
@@ -5950,7 +5716,7 @@
      "fg_pct": 49.4,
      "fg3_pct": 35.4,
      "ft_pct": 83.6,
-     "injury_status": "Day-To-Day"
+     "injury_status": null
     },
     {
      "athlete_id": "3907497",
@@ -6049,62 +5815,14 @@
     {
      "team_id": "11",
      "team": "Indiana Pacers",
-     "athlete_id": "3133603",
-     "name": "Kelly Oubre Jr.",
-     "position": "G",
-     "status": "Day-To-Day",
-     "injury": "Illness",
-     "return_date": "2026-12-23",
-     "updated": "2026-12-23T19:18Z",
-     "comment": "Oubre (illness) is questionable for Wednesday's game against the Suns."
-    },
-    {
-     "team_id": "11",
-     "team": "Indiana Pacers",
-     "athlete_id": "2530530",
-     "name": "T.J. McConnell",
-     "position": "G",
-     "status": "Day-To-Day",
-     "injury": "Left Hamstring",
-     "return_date": "2026-12-23",
-     "updated": "2026-12-23T00:13Z",
-     "comment": "McConnell (hamstring) is listed as questionable for Wednesday's game in Phoenix."
-    },
-    {
-     "team_id": "11",
-     "team": "Indiana Pacers",
-     "athlete_id": "5157066",
-     "name": "Johnny Furphy",
-     "position": "G",
-     "status": "Day-To-Day",
-     "injury": "Left Knee",
-     "return_date": "2026-12-23",
-     "updated": "2026-12-23T00:10Z",
-     "comment": "Furphy (knee) is listed as questionable for Wednesday's game against the Suns."
-    },
-    {
-     "team_id": "11",
-     "team": "Indiana Pacers",
      "athlete_id": "5105854",
      "name": "Braden Smith",
      "position": "G",
-     "status": "Day-To-Day",
+     "status": "Out",
      "injury": "Not Specified Illness",
-     "return_date": "2026-12-23",
-     "updated": "2026-12-23T00:05Z",
+     "return_date": "2026-12-26",
+     "updated": "2026-12-24T01:04Z",
      "comment": "Smith (illness) is listed as questionable for Wednesday's game against the Suns."
-    },
-    {
-     "team_id": "11",
-     "team": "Indiana Pacers",
-     "athlete_id": "4017837",
-     "name": "Ivica Zubac",
-     "position": "C",
-     "status": "Day-To-Day",
-     "injury": "Left Ankle Soreness",
-     "return_date": "2026-12-23",
-     "updated": "2026-12-23T00:03Z",
-     "comment": "Zubac is questionable to face the Suns on Wednesday due to left ankle soreness."
     },
     {
      "team_id": "11",
@@ -6226,7 +5944,7 @@
      "fg_pct": 48.4,
      "fg3_pct": 35.2,
      "ft_pct": 75.3,
-     "injury_status": "Day-To-Day"
+     "injury_status": null
     },
     {
      "athlete_id": "4396909",
@@ -6314,19 +6032,19 @@
    ]
   },
   "prediction": {
-   "home_points": 113.1,
-   "away_points": 112.1,
-   "home_margin": 1.0,
-   "home_win_prob": 0.528,
-   "away_win_prob": 0.472,
+   "home_points": 113.6,
+   "away_points": 113.3,
+   "home_margin": 0.3,
+   "home_win_prob": 0.509,
+   "away_win_prob": 0.491,
    "margin_range80": [
-    -17.1,
-    19.1
+    -17.8,
+    18.4
    ],
-   "total": 225.1,
+   "total": 226.9,
    "total_range80": [
-    201.4,
-    248.8
+    203.2,
+    250.6
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -6334,7 +6052,7 @@
     "team_strength": -1.6,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": 0.6
+    "injuries": -0.1
    },
    "back_to_back": {
     "home": false,
@@ -6353,12 +6071,6 @@
       "name": "Collin Gillespie",
       "status": "Out",
       "impact": -1.2
-     },
-     {
-      "athlete_id": "4066383",
-      "name": "Miles Bridges",
-      "status": "Day-To-Day",
-      "impact": -0.6
      }
     ],
     "away": [
@@ -6369,28 +6081,10 @@
       "impact": -2.0
      },
      {
-      "athlete_id": "4017837",
-      "name": "Ivica Zubac",
-      "status": "Day-To-Day",
-      "impact": -0.6
-     },
-     {
       "athlete_id": "4592829",
       "name": "Quenton Jackson",
       "status": "Out",
       "impact": -0.6
-     },
-     {
-      "athlete_id": "3133603",
-      "name": "Kelly Oubre Jr.",
-      "status": "Day-To-Day",
-      "impact": -0.5
-     },
-     {
-      "athlete_id": "2530530",
-      "name": "T.J. McConnell",
-      "status": "Day-To-Day",
-      "impact": -0.2
      }
     ]
    },
@@ -6407,9 +6101,9 @@
    "vs_line": {
     "spread": -1.5,
     "over_under": 224.5,
-    "home_cover_prob": 0.486,
-    "over_prob": 0.514,
-    "provider": "DraftKings"
+    "home_cover_prob": 0.467,
+    "over_prob": 0.552,
+    "provider": "Draft Kings"
    }
   }
  },
@@ -6422,7 +6116,7 @@
   "venue": "crypto.com Arena",
   "date_kst": "2026-12-24T12:00:00+09:00",
   "odds": {
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "details": "LAL -3.5",
    "spread": -3.5,
    "over_under": 233.5
@@ -6920,7 +6614,7 @@
     "over_under": 233.5,
     "home_cover_prob": 0.577,
     "over_prob": 0.511,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    }
   }
  },
@@ -6933,7 +6627,7 @@
   "venue": "Golden 1 Center",
   "date_kst": "2026-12-24T12:00:00+09:00",
   "odds": {
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "details": "DAL -7.5",
    "spread": 7.5,
    "over_under": 226.5
@@ -6991,6 +6685,18 @@
     {
      "team_id": "23",
      "team": "Sacramento Kings",
+     "athlete_id": "4594327",
+     "name": "Keegan Murray",
+     "position": "F",
+     "status": "Out",
+     "injury": "Left Ankle",
+     "return_date": "2026-12-31",
+     "updated": "2026-12-24T01:01Z",
+     "comment": "Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports."
+    },
+    {
+     "team_id": "23",
+     "team": "Sacramento Kings",
      "athlete_id": "4395650",
      "name": "Leaky Black",
      "position": "F",
@@ -6999,18 +6705,6 @@
      "return_date": "2026-12-27",
      "updated": "2026-12-23T21:22Z",
      "comment": "Black (ankle) is listed as out for Wednesday's game against Dallas."
-    },
-    {
-     "team_id": "23",
-     "team": "Sacramento Kings",
-     "athlete_id": "4594327",
-     "name": "Keegan Murray",
-     "position": "F",
-     "status": "Out",
-     "injury": "Left Ankle",
-     "return_date": "2026-12-27",
-     "updated": "2026-12-23T01:21Z",
-     "comment": "Murray (ankle) has been ruled out for Wednesday's game against the Mavericks."
     },
     {
      "team_id": "23",
@@ -7546,7 +7240,7 @@
     "over_under": 226.5,
     "home_cover_prob": 0.63,
     "over_prob": 0.475,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    }
   }
  },
@@ -7559,7 +7253,7 @@
   "venue": "Intuit Dome",
   "date_kst": "2026-12-24T12:30:00+09:00",
   "odds": {
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "details": "GS -4.5",
    "spread": 4.5,
    "over_under": 228.5
@@ -8196,7 +7890,7 @@
     "over_under": 228.5,
     "home_cover_prob": 0.669,
     "over_prob": 0.369,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    }
   }
  },
@@ -8209,7 +7903,7 @@
   "venue": "Madison Square Garden",
   "date_kst": "2026-12-26T02:00:00+09:00",
   "odds": {
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "details": "SA -3.5",
    "spread": 3.5,
    "over_under": 214.5
@@ -8792,7 +8486,7 @@
     "over_under": 214.5,
     "home_cover_prob": 0.501,
     "over_prob": 0.418,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    }
   }
  },
@@ -8805,7 +8499,7 @@
   "venue": "TD Garden",
   "date_kst": "2026-12-26T04:30:00+09:00",
   "odds": {
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "details": "BOS -6.5",
    "spread": -6.5,
    "over_under": 226.5
@@ -9283,7 +8977,7 @@
     "over_under": 226.5,
     "home_cover_prob": 0.532,
     "over_prob": 0.561,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    }
   }
  },
@@ -9296,7 +8990,7 @@
   "venue": "crypto.com Arena",
   "date_kst": "2026-12-26T07:00:00+09:00",
   "odds": {
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "details": "LAL -7.5",
    "spread": -7.5,
    "over_under": 226.5
@@ -9788,7 +9482,7 @@
     "over_under": 226.5,
     "home_cover_prob": 0.641,
     "over_prob": 0.426,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    }
   }
  },
@@ -9801,7 +9495,7 @@
   "venue": "Target Center",
   "date_kst": "2026-12-26T10:00:00+09:00",
   "odds": {
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "details": "MIN -3.5",
    "spread": -3.5,
    "over_under": 226.5
@@ -10426,7 +10120,7 @@
     "over_under": 226.5,
     "home_cover_prob": 0.506,
     "over_prob": 0.492,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    }
   }
  },
@@ -10439,7 +10133,7 @@
   "venue": "Chase Center",
   "date_kst": "2026-12-26T12:30:00+09:00",
   "odds": {
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "details": "DEN -1.5",
    "spread": 1.5,
    "over_under": 234.5
@@ -11034,7 +10728,7 @@
     "over_under": 234.5,
     "home_cover_prob": 0.492,
     "over_prob": 0.465,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    }
   }
  }
