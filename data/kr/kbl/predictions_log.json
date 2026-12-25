@@ -2397,7 +2397,7 @@
   "date": "2026-12-25T05:00:00+00:00",
   "home": "소노",
   "away": "현대모비스",
-  "predicted_at": "2026-12-24T21:03:11+00:00",
+  "predicted_at": "2026-12-25T00:43:27+00:00",
   "prediction": {
    "home_points": 85.4,
    "away_points": 83.0,
@@ -2429,7 +2429,7 @@
   "date": "2026-12-25T05:00:00+00:00",
   "home": "LG",
   "away": "가스공사",
-  "predicted_at": "2026-12-24T21:03:11+00:00",
+  "predicted_at": "2026-12-25T00:43:27+00:00",
   "prediction": {
    "home_points": 83.0,
    "away_points": 81.4,
@@ -2461,7 +2461,7 @@
   "date": "2026-12-25T07:30:00+00:00",
   "home": "SK",
   "away": "삼성",
-  "predicted_at": "2026-12-24T21:03:11+00:00",
+  "predicted_at": "2026-12-25T00:43:27+00:00",
   "prediction": {
    "home_points": 81.2,
    "away_points": 77.8,
@@ -2480,6 +2480,70 @@
    "total_sigma": 15.99,
    "factors": {
     "team_strength": 2.4,
+    "home_court": 1.0,
+    "rest": -0.0
+   },
+   "back_to_back": {
+    "home": false,
+    "away": false
+   }
+  }
+ },
+ "512155": {
+  "date": "2026-12-26T05:00:00+00:00",
+  "home": "DB",
+  "away": "정관장",
+  "predicted_at": "2026-12-25T00:43:27+00:00",
+  "prediction": {
+   "home_points": 79.3,
+   "away_points": 82.2,
+   "home_margin": -2.8,
+   "home_win_prob": 0.415,
+   "total": 161.5,
+   "margin_range80": [
+    -19.7,
+    14.0
+   ],
+   "total_range80": [
+    141.0,
+    182.0
+   ],
+   "sigma": 13.15,
+   "total_sigma": 15.99,
+   "factors": {
+    "team_strength": -3.8,
+    "home_court": 1.0,
+    "rest": -0.0
+   },
+   "back_to_back": {
+    "home": false,
+    "away": false
+   }
+  }
+ },
+ "512156": {
+  "date": "2026-12-26T07:30:00+00:00",
+  "home": "KT",
+  "away": "KCC",
+  "predicted_at": "2026-12-25T00:43:27+00:00",
+  "prediction": {
+   "home_points": 87.0,
+   "away_points": 86.0,
+   "home_margin": 1.0,
+   "home_win_prob": 0.53,
+   "total": 172.9,
+   "margin_range80": [
+    -15.9,
+    17.8
+   ],
+   "total_range80": [
+    152.5,
+    193.4
+   ],
+   "sigma": 13.15,
+   "total_sigma": 15.99,
+   "factors": {
+    "team_strength": -0.0,
     "home_court": 1.0,
     "rest": -0.0
    },
