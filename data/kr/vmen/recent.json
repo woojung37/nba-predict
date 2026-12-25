@@ -1,5 +1,62 @@
 [
  {
+  "id": "213316",
+  "date": "2026-12-24T10:00:00+00:00",
+  "home": {
+   "id": 1172,
+   "name": "KB Stars",
+   "ko": "KB손해보험"
+  },
+  "away": {
+   "id": 1175,
+   "name": "Samsung Blue Fangs",
+   "ko": "삼성화재"
+  },
+  "home_score": 3,
+  "away_score": 1,
+  "sets": [
+   [
+    25,
+    22
+   ],
+   [
+    21,
+    25
+   ],
+   [
+    25,
+    21
+   ],
+   [
+    25,
+    22
+   ]
+  ],
+  "pre_game_prediction": {
+   "home_win_prob": 0.288,
+   "scores": {
+    "3-0": 0.055,
+    "0-3": 0.238,
+    "3-1": 0.102,
+    "1-3": 0.272,
+    "3-2": 0.131,
+    "2-3": 0.202
+   },
+   "set_win_prob": 0.38,
+   "expected_sets": 4.04,
+   "total": 173.3,
+   "total_range80": [
+    130.7,
+    216.0
+   ],
+   "total_sigma": 33.26,
+   "home_minus_1_5": 0.157,
+   "away_minus_1_5": 0.51,
+   "full_five_sets": 0.333,
+   "edge": -0.124
+  }
+ },
+ {
   "id": "213315",
   "date": "2026-12-23T10:00:00+00:00",
   "home": {
@@ -1658,63 +1715,6 @@
    "away_minus_1_5": 0.191,
    "full_five_sets": 0.351,
    "edge": 0.094
-  }
- },
- {
-  "id": "213286",
-  "date": "2026-11-19T10:00:00+00:00",
-  "home": {
-   "id": 1172,
-   "name": "KB Stars",
-   "ko": "KB손해보험"
-  },
-  "away": {
-   "id": 1171,
-   "name": "KAL Jumbos",
-   "ko": "대한항공"
-  },
-  "home_score": 1,
-  "away_score": 3,
-  "sets": [
-   [
-    20,
-    25
-   ],
-   [
-    25,
-    27
-   ],
-   [
-    25,
-    21
-   ],
-   [
-    20,
-    25
-   ]
-  ],
-  "pre_game_prediction": {
-   "home_win_prob": 0.394,
-   "scores": {
-    "3-0": 0.086,
-    "0-3": 0.174,
-    "3-1": 0.144,
-    "1-3": 0.231,
-    "3-2": 0.164,
-    "2-3": 0.201
-   },
-   "set_win_prob": 0.441,
-   "expected_sets": 4.1,
-   "total": 176.2,
-   "total_range80": [
-    133.6,
-    218.8
-   ],
-   "total_sigma": 33.26,
-   "home_minus_1_5": 0.23,
-   "away_minus_1_5": 0.405,
-   "full_five_sets": 0.365,
-   "edge": -0.061
   }
  }
 ]
