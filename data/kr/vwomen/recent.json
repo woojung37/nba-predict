@@ -1,5 +1,58 @@
 [
  {
+  "id": "213443",
+  "date": "2026-12-25T07:00:00+00:00",
+  "home": {
+   "id": 3820,
+   "name": "Daejeon JKJ W",
+   "ko": "정관장"
+  },
+  "away": {
+   "id": 1179,
+   "name": "GS Caltex W",
+   "ko": "GS칼텍스"
+  },
+  "home_score": 0,
+  "away_score": 3,
+  "sets": [
+   [
+    16,
+    25
+   ],
+   [
+    14,
+    25
+   ],
+   [
+    16,
+    25
+   ]
+  ],
+  "pre_game_prediction": {
+   "home_win_prob": 0.392,
+   "scores": {
+    "3-0": 0.085,
+    "0-3": 0.176,
+    "3-1": 0.143,
+    "1-3": 0.232,
+    "3-2": 0.164,
+    "2-3": 0.2
+   },
+   "set_win_prob": 0.44,
+   "expected_sets": 4.1,
+   "total": 174.9,
+   "total_range80": [
+    136.0,
+    213.7
+   ],
+   "total_sigma": 30.34,
+   "home_minus_1_5": 0.228,
+   "away_minus_1_5": 0.408,
+   "full_five_sets": 0.364,
+   "edge": -0.046
+  }
+ },
+ {
   "id": "213442",
   "date": "2026-12-24T10:00:00+00:00",
   "home": {
@@ -1626,63 +1679,6 @@
    "away_minus_1_5": 0.351,
    "full_five_sets": 0.373,
    "edge": -0.022
-  }
- },
- {
-  "id": "213413",
-  "date": "2026-11-20T10:00:00+00:00",
-  "home": {
-   "id": 1178,
-   "name": "Expressway Co W",
-   "ko": "한국도로공사"
-  },
-  "away": {
-   "id": 1182,
-   "name": "IBK W",
-   "ko": "IBK기업은행"
-  },
-  "home_score": 3,
-  "away_score": 1,
-  "sets": [
-   [
-    25,
-    23
-   ],
-   [
-    21,
-    25
-   ],
-   [
-    25,
-    20
-   ],
-   [
-    25,
-    20
-   ]
-  ],
-  "pre_game_prediction": {
-   "home_win_prob": 0.715,
-   "scores": {
-    "3-0": 0.242,
-    "0-3": 0.053,
-    "3-1": 0.274,
-    "1-3": 0.1,
-    "3-2": 0.199,
-    "2-3": 0.132
-   },
-   "set_win_prob": 0.624,
-   "expected_sets": 4.03,
-   "total": 171.9,
-   "total_range80": [
-    133.0,
-    210.7
-   ],
-   "total_sigma": 30.34,
-   "home_minus_1_5": 0.516,
-   "away_minus_1_5": 0.153,
-   "full_five_sets": 0.331,
-   "edge": 0.099
   }
  }
 ]
