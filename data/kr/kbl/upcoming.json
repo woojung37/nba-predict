@@ -90,5 +90,143 @@
    "away": 14
   },
   "low_confidence": false
+ },
+ {
+  "id": "512157",
+  "date": "2026-12-27T05:00:00+00:00",
+  "status": "NS",
+  "home": {
+   "id": 3081,
+   "name": "KoGas",
+   "ko": "가스공사"
+  },
+  "away": {
+   "id": 1109,
+   "name": "Seoul Thunders",
+   "ko": "삼성"
+  },
+  "prediction": {
+   "home_points": 86.6,
+   "away_points": 80.0,
+   "home_margin": 6.5,
+   "home_win_prob": 0.691,
+   "total": 166.6,
+   "margin_range80": [
+    -10.3,
+    23.4
+   ],
+   "total_range80": [
+    146.1,
+    187.1
+   ],
+   "sigma": 13.15,
+   "total_sigma": 15.99,
+   "factors": {
+    "team_strength": 5.5,
+    "home_court": 1.0,
+    "rest": -0.0
+   },
+   "back_to_back": {
+    "home": false,
+    "away": false
+   }
+  },
+  "data_games": {
+   "home": 12,
+   "away": 14
+  },
+  "low_confidence": false
+ },
+ {
+  "id": "512158",
+  "date": "2026-12-27T05:00:00+00:00",
+  "status": "NS",
+  "home": {
+   "id": 1108,
+   "name": "Seoul Knights",
+   "ko": "SK"
+  },
+  "away": {
+   "id": 1107,
+   "name": "Mobis Phoebus",
+   "ko": "현대모비스"
+  },
+  "prediction": {
+   "home_points": 81.6,
+   "away_points": 79.7,
+   "home_margin": 1.9,
+   "home_win_prob": 0.557,
+   "total": 161.3,
+   "margin_range80": [
+    -15.0,
+    18.7
+   ],
+   "total_range80": [
+    140.9,
+    181.8
+   ],
+   "sigma": 13.15,
+   "total_sigma": 15.99,
+   "factors": {
+    "team_strength": 0.9,
+    "home_court": 1.0,
+    "rest": -0.0
+   },
+   "back_to_back": {
+    "home": false,
+    "away": false
+   }
+  },
+  "data_games": {
+   "home": 16,
+   "away": 14
+  },
+  "low_confidence": false
+ },
+ {
+  "id": "512159",
+  "date": "2026-12-27T07:30:00+00:00",
+  "status": "NS",
+  "home": {
+   "id": 1106,
+   "name": "LG Sakers",
+   "ko": "LG"
+  },
+  "away": {
+   "id": 1103,
+   "name": "Goyang Sono",
+   "ko": "소노"
+  },
+  "prediction": {
+   "home_points": 83.7,
+   "away_points": 80.1,
+   "home_margin": 3.6,
+   "home_win_prob": 0.608,
+   "total": 163.9,
+   "margin_range80": [
+    -13.2,
+    20.5
+   ],
+   "total_range80": [
+    143.4,
+    184.4
+   ],
+   "sigma": 13.15,
+   "total_sigma": 15.99,
+   "factors": {
+    "team_strength": 2.6,
+    "home_court": 1.0,
+    "rest": -0.0
+   },
+   "back_to_back": {
+    "home": false,
+    "away": false
+   }
+  },
+  "data_games": {
+   "home": 14,
+   "away": 12
+  },
+  "low_confidence": false
  }
 ]

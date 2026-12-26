@@ -9538,20 +9538,20 @@
   "date": "2026-12-25T19:30Z",
   "season": 2027,
   "season_type": 2,
-  "state": "in",
-  "completed": false,
-  "status": "STATUS_HALFTIME",
+  "state": "post",
+  "completed": true,
+  "status": "STATUS_FINAL",
   "neutral": false,
   "venue": "TD Garden",
   "home": {
    "id": "2",
    "abbr": "BOS",
-   "score": 60
+   "score": 131
   },
   "away": {
    "id": "14",
    "abbr": "MIA",
-   "score": 41
+   "score": 85
   }
  },
  {
@@ -9559,26 +9559,20 @@
   "date": "2026-12-25T22:00Z",
   "season": 2027,
   "season_type": 2,
-  "state": "pre",
+  "state": "in",
   "completed": false,
-  "status": "STATUS_SCHEDULED",
+  "status": "STATUS_IN_PROGRESS",
   "neutral": false,
   "venue": "crypto.com Arena",
   "home": {
    "id": "13",
    "abbr": "LAL",
-   "score": null
+   "score": 93
   },
   "away": {
    "id": "20",
    "abbr": "PHI",
-   "score": null
-  },
-  "odds": {
-   "provider": "DraftKings",
-   "details": "LAL -1.5",
-   "spread": -1.5,
-   "over_under": 218.5
+   "score": 117
   }
  },
  {
@@ -9602,7 +9596,7 @@
    "score": null
   },
   "odds": {
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "details": "MIN -4.5",
    "spread": -4.5,
    "over_under": 223.5
@@ -9629,7 +9623,7 @@
    "score": null
   },
   "odds": {
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "details": "DEN -4.5",
    "spread": 4.5,
    "over_under": 235.5
