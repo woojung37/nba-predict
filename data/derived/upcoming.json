@@ -2910,7 +2910,7 @@
    "provider": "Draft Kings",
    "details": "DET -3.5",
    "spread": 3.5,
-   "over_under": 226.5
+   "over_under": 225.5
   },
   "home": {
    "id": "4",
@@ -3469,9 +3469,9 @@
    },
    "vs_line": {
     "spread": 3.5,
-    "over_under": 226.5,
+    "over_under": 225.5,
     "home_cover_prob": 0.568,
-    "over_prob": 0.578,
+    "over_prob": 0.599,
     "provider": "Draft Kings"
    }
   }
@@ -4132,7 +4132,7 @@
    "provider": "Draft Kings",
    "details": "MEM -8.5",
    "spread": 8.5,
-   "over_under": 220.5
+   "over_under": 219.5
   },
   "home": {
    "id": "12",
@@ -4733,9 +4733,9 @@
    },
    "vs_line": {
     "spread": 8.5,
-    "over_under": 220.5,
+    "over_under": 219.5,
     "home_cover_prob": 0.499,
-    "over_prob": 0.545,
+    "over_prob": 0.566,
     "provider": "Draft Kings"
    }
   }
@@ -11484,6 +11484,540 @@
     "away": {
      "offense": 2.0,
      "defense": -2.0
+    }
+   }
+  }
+ },
+ {
+  "id": "401910207",
+  "date": "2026-12-29T00:30Z",
+  "season_type": 2,
+  "state": "pre",
+  "neutral": false,
+  "venue": "Scotiabank Arena",
+  "date_kst": "2026-12-29T09:30:00+09:00",
+  "home": {
+   "id": "28",
+   "abbr": "TOR",
+   "name": "Toronto Raptors",
+   "standing": {
+    "team_id": "28",
+    "abbr": "TOR",
+    "conference": "Eastern Conference",
+    "seed": 11,
+    "wins": 12,
+    "losses": 18,
+    "win_pct": 0.4,
+    "games_behind": "10.5",
+    "home": "7-8",
+    "road": "5-10",
+    "last10": "4-6",
+    "streak": "L2",
+    "ppg": 111.3,
+    "opp_ppg": 112.4
+   },
+   "stats": {
+    "gp": 30,
+    "record": [
+     12,
+     18
+    ],
+    "home_record": [
+     7,
+     8
+    ],
+    "away_record": [
+     5,
+     10
+    ],
+    "ppg": 111.3,
+    "opp_ppg": 112.4,
+    "avg_margin": -1.1,
+    "last10_record": [
+     4,
+     6
+    ],
+    "last10_margin": -6.3,
+    "last_game": "2026-12-24T01:00Z",
+    "pace": 99.7,
+    "ortg": 111.6,
+    "drtg": 112.7,
+    "net_rtg": -1.1
+   },
+   "rest_days": 1,
+   "injuries": [
+    {
+     "team_id": "28",
+     "team": "Toronto Raptors",
+     "athlete_id": "4431893",
+     "name": "Jamison Battle",
+     "position": "F",
+     "status": "Day-To-Day",
+     "injury": "Left Ankle",
+     "return_date": "2026-12-26",
+     "updated": "2026-12-25T22:11Z",
+     "comment": "Battle (ankle) is considered questionable for Saturday's game against the Magic."
+    },
+    {
+     "team_id": "28",
+     "team": "Toronto Raptors",
+     "athlete_id": "3134908",
+     "name": "Jakob Poeltl",
+     "position": "C",
+     "status": "Out",
+     "injury": "Right Oblique Strain",
+     "return_date": "2026-12-26",
+     "updated": "2026-12-25T21:55Z",
+     "comment": "Poeltl (oblique) is questionable for Saturday's game against Orlando."
+    },
+    {
+     "team_id": "28",
+     "team": "Toronto Raptors",
+     "athlete_id": "4431684",
+     "name": "Trayce Jackson-Davis",
+     "position": "F",
+     "status": "Out",
+     "injury": "Left Ankle Sprain",
+     "return_date": "2026-12-28",
+     "updated": "2026-12-21T21:33Z",
+     "comment": "Jackson-Davis (ankle) has been ruled out for Tuesday's game at Washington, Blake Murphy of Sportsnet.ca reports."
+    },
+    {
+     "team_id": "28",
+     "team": "Toronto Raptors",
+     "athlete_id": "4433134",
+     "name": "Scottie Barnes",
+     "position": "F",
+     "status": "Out",
+     "injury": "Right Knee",
+     "return_date": "2026-12-28",
+     "updated": "2026-12-20T19:05Z",
+     "comment": "Head coach Darko Rajakovic said Sunday that Barnes will miss at least one more week due to a right knee hyperextension, though he avoided structural damage, per NBA reporter Marc Stein."
+    },
+    {
+     "team_id": "28",
+     "team": "Toronto Raptors",
+     "athlete_id": "6450",
+     "name": "Kawhi Leonard",
+     "position": "F",
+     "status": "Out",
+     "injury": "Left Knee Surgery",
+     "return_date": "2027-02-26",
+     "updated": "2026-12-17T19:26Z",
+     "comment": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports."
+    }
+   ],
+   "top_players": [
+    {
+     "athlete_id": "4433134",
+     "name": "Scottie Barnes",
+     "position": "F",
+     "team_id": "28",
+     "gp": 20,
+     "gs": 20,
+     "last_game": "2026-12-17",
+     "min": 35.0,
+     "pts": 28.1,
+     "reb": 6.8,
+     "ast": 5.5,
+     "stl": 1.6,
+     "blk": 1.1,
+     "tov": 2.7,
+     "plus_minus": 2.1,
+     "fg_pct": 50.7,
+     "fg3_pct": 28.6,
+     "ft_pct": 74.2,
+     "injury_status": "Out"
+    },
+    {
+     "athlete_id": "6450",
+     "name": "Kawhi Leonard",
+     "position": "F",
+     "team_id": "28",
+     "gp": 2,
+     "gs": 2,
+     "last_game": "2026-10-23",
+     "min": 26.0,
+     "pts": 19.5,
+     "reb": 7.5,
+     "ast": 1.5,
+     "stl": 3.5,
+     "blk": 0.5,
+     "tov": 2.0,
+     "plus_minus": 3.5,
+     "fg_pct": 32.4,
+     "fg3_pct": 28.6,
+     "ft_pct": 100.0,
+     "injury_status": "Out"
+    },
+    {
+     "athlete_id": "4395625",
+     "name": "RJ Barrett",
+     "position": "F",
+     "team_id": "28",
+     "gp": 21,
+     "gs": 21,
+     "last_game": "2026-12-24",
+     "min": 33.3,
+     "pts": 19.3,
+     "reb": 5.9,
+     "ast": 4.1,
+     "stl": 0.6,
+     "blk": 0.3,
+     "tov": 2.3,
+     "plus_minus": -3.6,
+     "fg_pct": 45.3,
+     "fg3_pct": 27.8,
+     "ft_pct": 62.5,
+     "injury_status": null
+    },
+    {
+     "athlete_id": "4395724",
+     "name": "Immanuel Quickley",
+     "position": "G",
+     "team_id": "28",
+     "gp": 27,
+     "gs": 27,
+     "last_game": "2026-12-24",
+     "min": 32.1,
+     "pts": 17.8,
+     "reb": 3.7,
+     "ast": 7.0,
+     "stl": 0.8,
+     "blk": 0.0,
+     "tov": 1.5,
+     "plus_minus": -0.3,
+     "fg_pct": 40.7,
+     "fg3_pct": 34.2,
+     "ft_pct": 87.7,
+     "injury_status": null
+    },
+    {
+     "athlete_id": "5093267",
+     "name": "Collin Murray-Boyles",
+     "position": "F",
+     "team_id": "28",
+     "gp": 24,
+     "gs": 11,
+     "last_game": "2026-12-24",
+     "min": 24.5,
+     "pts": 11.4,
+     "reb": 5.5,
+     "ast": 2.1,
+     "stl": 1.8,
+     "blk": 1.3,
+     "tov": 1.8,
+     "plus_minus": 0.7,
+     "fg_pct": 48.3,
+     "fg3_pct": 33.3,
+     "ft_pct": 80.5,
+     "injury_status": null
+    }
+   ]
+  },
+  "away": {
+   "id": "3",
+   "abbr": "NO",
+   "name": "New Orleans Pelicans",
+   "standing": {
+    "team_id": "3",
+    "abbr": "NO",
+    "conference": "Western Conference",
+    "seed": 13,
+    "wins": 8,
+    "losses": 24,
+    "win_pct": 0.25,
+    "games_behind": "18.5",
+    "home": "4-15",
+    "road": "4-9",
+    "last10": "1-9",
+    "streak": "L6",
+    "ppg": 112.34375,
+    "opp_ppg": 118.625
+   },
+   "stats": {
+    "gp": 32,
+    "record": [
+     8,
+     24
+    ],
+    "home_record": [
+     4,
+     15
+    ],
+    "away_record": [
+     4,
+     9
+    ],
+    "ppg": 112.3,
+    "opp_ppg": 118.6,
+    "avg_margin": -6.3,
+    "last10_record": [
+     1,
+     9
+    ],
+    "last10_margin": -5.5,
+    "last_game": "2026-12-24T01:00Z",
+    "pace": 103.9,
+    "ortg": 108.1,
+    "drtg": 114.2,
+    "net_rtg": -6.1
+   },
+   "rest_days": 1,
+   "injuries": [
+    {
+     "team_id": "3",
+     "team": "New Orleans Pelicans",
+     "athlete_id": "4997538",
+     "name": "Karlo Matkovic",
+     "position": "F",
+     "status": "Out",
+     "injury": "Left Achilles Soreness",
+     "return_date": "2026-12-26",
+     "updated": "2026-12-25T22:48Z",
+     "comment": "Matkovic (Achilles) is listed as questionable for Saturday's game against Brooklyn."
+    },
+    {
+     "team_id": "3",
+     "team": "New Orleans Pelicans",
+     "athlete_id": "4683634",
+     "name": "Bennedict Mathurin",
+     "position": "G",
+     "status": "Out",
+     "injury": "Left Foot Plantar Fasciitis",
+     "return_date": "2026-12-26",
+     "updated": "2026-12-25T22:45Z",
+     "comment": "Mathurin (foot) is questionable for Saturday's game against the Nets."
+    }
+   ],
+   "top_players": [
+    {
+     "athlete_id": "4395628",
+     "name": "Zion Williamson",
+     "position": "F",
+     "team_id": "3",
+     "gp": 28,
+     "gs": 28,
+     "last_game": "2026-12-22",
+     "min": 33.7,
+     "pts": 22.5,
+     "reb": 5.5,
+     "ast": 3.0,
+     "stl": 1.5,
+     "blk": 0.9,
+     "tov": 2.3,
+     "plus_minus": -0.8,
+     "fg_pct": 57.6,
+     "fg3_pct": 43.8,
+     "ft_pct": 75.4,
+     "injury_status": null
+    },
+    {
+     "athlete_id": "4278104",
+     "name": "Michael Porter Jr.",
+     "position": "F",
+     "team_id": "3",
+     "gp": 29,
+     "gs": 29,
+     "last_game": "2026-12-24",
+     "min": 33.2,
+     "pts": 19.3,
+     "reb": 7.1,
+     "ast": 1.9,
+     "stl": 1.0,
+     "blk": 0.3,
+     "tov": 1.9,
+     "plus_minus": -2.3,
+     "fg_pct": 44.9,
+     "fg3_pct": 37.5,
+     "ft_pct": 77.8,
+     "injury_status": null
+    },
+    {
+     "athlete_id": "5144091",
+     "name": "Jeremiah Fears",
+     "position": "G",
+     "team_id": "3",
+     "gp": 32,
+     "gs": 32,
+     "last_game": "2026-12-24",
+     "min": 31.2,
+     "pts": 15.2,
+     "reb": 4.5,
+     "ast": 5.3,
+     "stl": 1.3,
+     "blk": 0.5,
+     "tov": 2.6,
+     "plus_minus": -4.5,
+     "fg_pct": 40.8,
+     "fg3_pct": 28.2,
+     "ft_pct": 82.3,
+     "injury_status": null
+    },
+    {
+     "athlete_id": "4397136",
+     "name": "Saddiq Bey",
+     "position": "F",
+     "team_id": "3",
+     "gp": 32,
+     "gs": 8,
+     "last_game": "2026-12-24",
+     "min": 28.7,
+     "pts": 14.1,
+     "reb": 4.4,
+     "ast": 2.3,
+     "stl": 1.0,
+     "blk": 0.3,
+     "tov": 0.8,
+     "plus_minus": -3.1,
+     "fg_pct": 41.4,
+     "fg3_pct": 34.2,
+     "ft_pct": 84.6,
+     "injury_status": null
+    },
+    {
+     "athlete_id": "4437244",
+     "name": "Jalen Green",
+     "position": "G",
+     "team_id": "3",
+     "gp": 29,
+     "gs": 27,
+     "last_game": "2026-12-24",
+     "min": 28.5,
+     "pts": 14.1,
+     "reb": 3.6,
+     "ast": 3.2,
+     "stl": 1.0,
+     "blk": 0.4,
+     "tov": 2.1,
+     "plus_minus": -5.2,
+     "fg_pct": 41.1,
+     "fg3_pct": 29.9,
+     "ft_pct": 72.2,
+     "injury_status": null
+    }
+   ]
+  },
+  "head_to_head": {
+   "games": 6,
+   "wins": 3,
+   "losses": 3,
+   "avg_margin": -7.0,
+   "recent": [
+    {
+     "id": "401810926",
+     "date": "2026-03-28T00:30Z",
+     "season": 2026,
+     "home": "TOR",
+     "away": "NO",
+     "home_score": 119,
+     "away_score": 106
+    },
+    {
+     "id": "401810803",
+     "date": "2026-03-12T00:00Z",
+     "season": 2026,
+     "home": "NO",
+     "away": "TOR",
+     "home_score": 122,
+     "away_score": 111
+    },
+    {
+     "id": "401705220",
+     "date": "2025-01-28T00:30Z",
+     "season": 2025,
+     "home": "TOR",
+     "away": "NO",
+     "home_score": 113,
+     "away_score": 104
+    },
+    {
+     "id": "401704861",
+     "date": "2024-11-28T01:00Z",
+     "season": 2025,
+     "home": "NO",
+     "away": "TOR",
+     "home_score": 93,
+     "away_score": 119
+    },
+    {
+     "id": "401585518",
+     "date": "2024-03-06T00:30Z",
+     "season": 2024,
+     "home": "TOR",
+     "away": "NO",
+     "home_score": 98,
+     "away_score": 139
+    },
+    {
+     "id": "401585346",
+     "date": "2024-02-06T01:00Z",
+     "season": 2024,
+     "home": "NO",
+     "away": "TOR",
+     "home_score": 138,
+     "away_score": 100
+    }
+   ]
+  },
+  "prediction": {
+   "home_points": 114.8,
+   "away_points": 111.9,
+   "home_margin": 2.8,
+   "home_win_prob": 0.579,
+   "away_win_prob": 0.421,
+   "margin_range80": [
+    -15.3,
+    21.0
+   ],
+   "total": 226.7,
+   "total_range80": [
+    203.0,
+    250.4
+   ],
+   "sigma": 14.15,
+   "total_sigma": 18.49,
+   "factors": {
+    "team_strength": 5.9,
+    "home_court": 2.0,
+    "rest": -0.0,
+    "injuries": -5.1
+   },
+   "back_to_back": {
+    "home": false,
+    "away": false
+   },
+   "injury_impact": {
+    "home": [
+     {
+      "athlete_id": "4433134",
+      "name": "Scottie Barnes",
+      "status": "Out",
+      "impact": -3.7
+     },
+     {
+      "athlete_id": "3134908",
+      "name": "Jakob Poeltl",
+      "status": "Out",
+      "impact": -1.3
+     },
+     {
+      "athlete_id": "4431893",
+      "name": "Jamison Battle",
+      "status": "Day-To-Day",
+      "impact": -0.2
+     }
+    ],
+    "away": []
+   },
+   "ratings": {
+    "home": {
+     "offense": 0.2,
+     "defense": -0.2
+    },
+    "away": {
+     "offense": -0.9,
+     "defense": 4.6
     }
    }
   }
