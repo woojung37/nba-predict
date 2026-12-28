@@ -2701,7 +2701,7 @@
   "date": "2026-12-28T10:00:00+00:00",
   "home": "DB",
   "away": "KT",
-  "predicted_at": "2026-12-27T21:02:59+00:00",
+  "predicted_at": "2026-12-28T00:13:51+00:00",
   "prediction": {
    "home_points": 81.4,
    "away_points": 81.6,
@@ -2720,6 +2720,38 @@
    "total_sigma": 15.99,
    "factors": {
     "team_strength": -1.1,
+    "home_court": 1.0,
+    "rest": -0.0
+   },
+   "back_to_back": {
+    "home": false,
+    "away": false
+   }
+  }
+ },
+ "512161": {
+  "date": "2026-12-29T10:00:00+00:00",
+  "home": "정관장",
+  "away": "LG",
+  "predicted_at": "2026-12-28T00:13:51+00:00",
+  "prediction": {
+   "home_points": 80.3,
+   "away_points": 78.4,
+   "home_margin": 1.9,
+   "home_win_prob": 0.558,
+   "total": 158.7,
+   "margin_range80": [
+    -14.9,
+    18.8
+   ],
+   "total_range80": [
+    138.2,
+    179.2
+   ],
+   "sigma": 13.15,
+   "total_sigma": 15.99,
+   "factors": {
+    "team_strength": 0.9,
     "home_court": 1.0,
     "rest": -0.0
    },

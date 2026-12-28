@@ -44,5 +44,51 @@
    "away": 13
   },
   "low_confidence": false
+ },
+ {
+  "id": "512161",
+  "date": "2026-12-29T10:00:00+00:00",
+  "status": "NS",
+  "home": {
+   "id": 1102,
+   "name": "Anyang JungKwanJang",
+   "ko": "정관장"
+  },
+  "away": {
+   "id": 1106,
+   "name": "LG Sakers",
+   "ko": "LG"
+  },
+  "prediction": {
+   "home_points": 80.3,
+   "away_points": 78.4,
+   "home_margin": 1.9,
+   "home_win_prob": 0.558,
+   "total": 158.7,
+   "margin_range80": [
+    -14.9,
+    18.8
+   ],
+   "total_range80": [
+    138.2,
+    179.2
+   ],
+   "sigma": 13.15,
+   "total_sigma": 15.99,
+   "factors": {
+    "team_strength": 0.9,
+    "home_court": 1.0,
+    "rest": -0.0
+   },
+   "back_to_back": {
+    "home": false,
+    "away": false
+   }
+  },
+  "data_games": {
+   "home": 15,
+   "away": 15
+  },
+  "low_confidence": false
  }
 ]
