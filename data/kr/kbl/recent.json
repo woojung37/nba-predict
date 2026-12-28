@@ -1,5 +1,48 @@
 [
  {
+  "id": "512160",
+  "date": "2026-12-28T10:00:00+00:00",
+  "home": {
+   "id": 1111,
+   "name": "Wonju DB",
+   "ko": "DB"
+  },
+  "away": {
+   "id": 3173,
+   "name": "Suwon KT",
+   "ko": "KT"
+  },
+  "home_score": 75,
+  "away_score": 104,
+  "sets": null,
+  "pre_game_prediction": {
+   "home_points": 81.4,
+   "away_points": 81.6,
+   "home_margin": -0.1,
+   "home_win_prob": 0.496,
+   "total": 163.0,
+   "margin_range80": [
+    -17.0,
+    16.7
+   ],
+   "total_range80": [
+    142.5,
+    183.5
+   ],
+   "sigma": 13.15,
+   "total_sigma": 15.99,
+   "factors": {
+    "team_strength": -1.1,
+    "home_court": 1.0,
+    "rest": -0.0
+   },
+   "back_to_back": {
+    "home": false,
+    "away": false
+   }
+  }
+ },
+ {
   "id": "512159",
   "date": "2026-12-27T07:30:00+00:00",
   "home": {
@@ -1237,49 +1280,6 @@
    "total_sigma": 15.99,
    "factors": {
     "team_strength": 4.1,
-    "home_court": 1.0,
-    "rest": -0.0
-   },
-   "back_to_back": {
-    "home": false,
-    "away": false
-   }
-  }
- },
- {
-  "id": "512130",
-  "date": "2026-12-12T05:00:00+00:00",
-  "home": {
-   "id": 1102,
-   "name": "Anyang JungKwanJang",
-   "ko": "정관장"
-  },
-  "away": {
-   "id": 1103,
-   "name": "Goyang Sono",
-   "ko": "소노"
-  },
-  "home_score": 81,
-  "away_score": 76,
-  "sets": null,
-  "pre_game_prediction": {
-   "home_points": 84.1,
-   "away_points": 79.4,
-   "home_margin": 4.6,
-   "home_win_prob": 0.638,
-   "total": 163.5,
-   "margin_range80": [
-    -12.2,
-    21.5
-   ],
-   "total_range80": [
-    143.0,
-    184.0
-   ],
-   "sigma": 13.15,
-   "total_sigma": 15.99,
-   "factors": {
-    "team_strength": 3.6,
     "home_court": 1.0,
     "rest": -0.0
    },
