@@ -1218,7 +1218,7 @@
    "provider": "DraftKings",
    "details": "BOS -11.5",
    "spread": 11.5,
-   "over_under": 226.5
+   "over_under": 224.5
   },
   "home": {
    "id": "4",
@@ -1717,9 +1717,9 @@
    },
    "vs_line": {
     "spread": 11.5,
-    "over_under": 226.5,
+    "over_under": 224.5,
     "home_cover_prob": 0.507,
-    "over_prob": 0.452,
+    "over_prob": 0.495,
     "provider": "DraftKings"
    }
   }
@@ -8258,6 +8258,601 @@
     "away": {
      "offense": -4.6,
      "defense": -5.5
+    }
+   }
+  }
+ },
+ {
+  "id": "401910235",
+  "date": "2027-01-01T22:00Z",
+  "season_type": 2,
+  "state": "pre",
+  "neutral": false,
+  "venue": "Capital One Arena",
+  "date_kst": "2027-01-02T07:00:00+09:00",
+  "home": {
+   "id": "27",
+   "abbr": "WSH",
+   "name": "Washington Wizards",
+   "standing": {
+    "team_id": "27",
+    "abbr": "WSH",
+    "conference": "Eastern Conference",
+    "seed": 14,
+    "wins": 12,
+    "losses": 21,
+    "win_pct": 0.36363637,
+    "games_behind": "12.5",
+    "home": "7-9",
+    "road": "5-12",
+    "last10": "4-6",
+    "streak": "L1",
+    "ppg": 109.181816,
+    "opp_ppg": 115.242424
+   },
+   "stats": {
+    "gp": 33,
+    "record": [
+     12,
+     21
+    ],
+    "home_record": [
+     7,
+     9
+    ],
+    "away_record": [
+     5,
+     12
+    ],
+    "ppg": 109.2,
+    "opp_ppg": 115.2,
+    "avg_margin": -6.1,
+    "last10_record": [
+     4,
+     6
+    ],
+    "last10_margin": -5.6,
+    "last_game": "2026-12-27T23:00Z",
+    "pace": 101.1,
+    "ortg": 108.0,
+    "drtg": 114.0,
+    "net_rtg": -6.0
+   },
+   "rest_days": 1,
+   "injuries": [
+    {
+     "team_id": "27",
+     "team": "Washington Wizards",
+     "athlete_id": "5174563",
+     "name": "Kyshawn George",
+     "position": "F",
+     "status": "Day-To-Day",
+     "injury": "Right Groin Soreness",
+     "return_date": "2026-12-30",
+     "updated": "2026-12-29T22:08Z",
+     "comment": "George (groin) is questionable for Wednesday's game against Toronto."
+    },
+    {
+     "team_id": "27",
+     "team": "Washington Wizards",
+     "athlete_id": "5144126",
+     "name": "Will Riley",
+     "position": "G",
+     "status": "Day-To-Day",
+     "injury": "Head",
+     "return_date": "2026-12-30",
+     "updated": "2026-12-29T22:06Z",
+     "comment": "Riley (migraine) is listed as questionable for Wednesday's game at Toronto."
+    },
+    {
+     "team_id": "27",
+     "team": "Washington Wizards",
+     "athlete_id": "3102531",
+     "name": "Kristaps Porzingis",
+     "position": "C",
+     "status": "Out",
+     "injury": "Illness",
+     "return_date": "2027-01-15",
+     "updated": "2026-12-29T18:50Z",
+     "comment": "Porzingis (illness) was traded to the Wizards as part of Washington's deal with the Warriors centered around Anthony Davis, per Josh Robbins of The Athletic."
+    },
+    {
+     "team_id": "27",
+     "team": "Washington Wizards",
+     "athlete_id": "4432171",
+     "name": "Moses Moody",
+     "position": "G",
+     "status": "Out",
+     "injury": "Left Knee Surgery",
+     "return_date": "2027-01-15",
+     "updated": "2026-12-29T18:35Z",
+     "comment": "Moody was traded by the Warriors to Washington as part of the deal for Anthony Davis, per Brett Siegel of ClutchPoints.com."
+    },
+    {
+     "team_id": "27",
+     "team": "Washington Wizards",
+     "athlete_id": "6589",
+     "name": "Draymond Green",
+     "position": "PF",
+     "status": "Day-To-Day",
+     "injury": "Not Injury Related",
+     "return_date": "2026-12-30",
+     "updated": "2026-12-29T18:30Z",
+     "comment": "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN."
+    },
+    {
+     "team_id": "27",
+     "team": "Washington Wizards",
+     "athlete_id": "4997537",
+     "name": "Tristan Vukcevic",
+     "position": "F",
+     "status": "Out",
+     "injury": "Left Hip Pinched Nerve",
+     "return_date": "2027-01-05",
+     "updated": "2026-12-27T17:43Z",
+     "comment": "Vukcevic (hip) has been ruled out for Sunday's game at Cleveland."
+    },
+    {
+     "team_id": "27",
+     "team": "Washington Wizards",
+     "athlete_id": "4432907",
+     "name": "Justin Champagnie",
+     "position": "F",
+     "status": "Out",
+     "injury": "Right Foot Not Specified",
+     "return_date": "2027-02-25",
+     "updated": "2026-10-28T18:38Z",
+     "comment": "Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic."
+    },
+    {
+     "team_id": "27",
+     "team": "Washington Wizards",
+     "athlete_id": "4606840",
+     "name": "Jamir Watkins",
+     "position": "G",
+     "status": "Out",
+     "injury": "Left Knee Surgery",
+     "return_date": "2027-04-02",
+     "updated": "2026-07-30T20:11Z",
+     "comment": "The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL."
+    }
+   ],
+   "top_players": [
+    {
+     "athlete_id": "6583",
+     "name": "Anthony Davis",
+     "position": "F",
+     "team_id": "27",
+     "gp": 27,
+     "gs": 27,
+     "last_game": "2026-12-27",
+     "min": 34.6,
+     "pts": 24.2,
+     "reb": 11.3,
+     "ast": 2.4,
+     "stl": 1.1,
+     "blk": 1.6,
+     "tov": 1.9,
+     "plus_minus": -3.8,
+     "fg_pct": 52.6,
+     "fg3_pct": 33.3,
+     "ft_pct": 82.9,
+     "injury_status": null
+    },
+    {
+     "athlete_id": "5174563",
+     "name": "Kyshawn George",
+     "position": "F",
+     "team_id": "27",
+     "gp": 31,
+     "gs": 31,
+     "last_game": "2026-12-24",
+     "min": 33.8,
+     "pts": 17.6,
+     "reb": 4.7,
+     "ast": 4.2,
+     "stl": 1.0,
+     "blk": 1.2,
+     "tov": 2.8,
+     "plus_minus": -3.0,
+     "fg_pct": 47.1,
+     "fg3_pct": 39.5,
+     "ft_pct": 76.9,
+     "injury_status": "Day-To-Day"
+    },
+    {
+     "athlete_id": "4277905",
+     "name": "Trae Young",
+     "position": "G",
+     "team_id": "27",
+     "gp": 33,
+     "gs": 33,
+     "last_game": "2026-12-27",
+     "min": 34.1,
+     "pts": 17.4,
+     "reb": 2.8,
+     "ast": 9.1,
+     "stl": 1.2,
+     "blk": 0.2,
+     "tov": 2.8,
+     "plus_minus": -2.4,
+     "fg_pct": 39.3,
+     "fg3_pct": 35.8,
+     "ft_pct": 85.9,
+     "injury_status": null
+    },
+    {
+     "athlete_id": "5142718",
+     "name": "AJ Dybantsa",
+     "position": "F",
+     "team_id": "27",
+     "gp": 29,
+     "gs": 29,
+     "last_game": "2026-12-27",
+     "min": 34.4,
+     "pts": 17.2,
+     "reb": 7.0,
+     "ast": 3.2,
+     "stl": 1.0,
+     "blk": 0.5,
+     "tov": 2.5,
+     "plus_minus": -5.2,
+     "fg_pct": 42.4,
+     "fg3_pct": 27.8,
+     "ft_pct": 77.5,
+     "injury_status": null
+    },
+    {
+     "athlete_id": "5160992",
+     "name": "Alex Sarr",
+     "position": "C",
+     "team_id": "27",
+     "gp": 32,
+     "gs": 32,
+     "last_game": "2026-12-27",
+     "min": 26.8,
+     "pts": 10.7,
+     "reb": 6.1,
+     "ast": 1.6,
+     "stl": 0.8,
+     "blk": 1.6,
+     "tov": 1.0,
+     "plus_minus": -2.8,
+     "fg_pct": 48.7,
+     "fg3_pct": 38.5,
+     "ft_pct": 61.8,
+     "injury_status": null
+    }
+   ]
+  },
+  "away": {
+   "id": "24",
+   "abbr": "SA",
+   "name": "San Antonio Spurs",
+   "standing": {
+    "team_id": "24",
+    "abbr": "SA",
+    "conference": "Western Conference",
+    "seed": 1,
+    "wins": 29,
+    "losses": 6,
+    "win_pct": 0.82857144,
+    "games_behind": "-",
+    "home": "13-4",
+    "road": "16-2",
+    "last10": "9-1",
+    "streak": "W6",
+    "ppg": 115.6,
+    "opp_ppg": 104.91428
+   },
+   "stats": {
+    "gp": 36,
+    "record": [
+     29,
+     7
+    ],
+    "home_record": [
+     13,
+     4
+    ],
+    "away_record": [
+     16,
+     3
+    ],
+    "ppg": 114.7,
+    "opp_ppg": 104.6,
+    "avg_margin": 10.1,
+    "last10_record": [
+     9,
+     1
+    ],
+    "last10_margin": 10.7,
+    "last_game": "2026-12-30T01:00Z",
+    "pace": 100.6,
+    "ortg": 114.1,
+    "drtg": 104.0,
+    "net_rtg": 10.1
+   },
+   "rest_days": 0,
+   "injuries": [
+    {
+     "team_id": "24",
+     "team": "San Antonio Spurs",
+     "athlete_id": "5105337",
+     "name": "Maliq Brown",
+     "position": "F",
+     "status": "Day-To-Day",
+     "injury": "Left Lower Leg",
+     "return_date": "2026-12-29",
+     "updated": "2026-12-22T16:11Z",
+     "comment": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns."
+    },
+    {
+     "team_id": "24",
+     "team": "San Antonio Spurs",
+     "athlete_id": "5101845",
+     "name": "Jayden Quaintance",
+     "position": "F",
+     "status": "Out",
+     "injury": "Right Knee Surgery",
+     "return_date": "2027-01-01",
+     "updated": "2026-12-14T22:27Z",
+     "comment": "Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports."
+    },
+    {
+     "team_id": "24",
+     "team": "San Antonio Spurs",
+     "athlete_id": "4066259",
+     "name": "De'Aaron Fox",
+     "position": "G",
+     "status": "Out",
+     "injury": "Right Hamstring Strain",
+     "return_date": "2027-01-06",
+     "updated": "2026-12-14T17:28Z",
+     "comment": "Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports."
+    },
+    {
+     "team_id": "24",
+     "team": "San Antonio Spurs",
+     "athlete_id": "4395723",
+     "name": "Keldon Johnson",
+     "position": "F",
+     "status": "Out",
+     "injury": "Right Hamstring Strain",
+     "return_date": "2027-01-01",
+     "updated": "2026-12-10T16:22Z",
+     "comment": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports."
+    }
+   ],
+   "top_players": [
+    {
+     "athlete_id": "5104157",
+     "name": "Victor Wembanyama",
+     "position": "F",
+     "team_id": "24",
+     "gp": 32,
+     "gs": 32,
+     "last_game": "2026-12-30",
+     "min": 32.0,
+     "pts": 31.7,
+     "reb": 12.6,
+     "ast": 2.8,
+     "stl": 1.3,
+     "blk": 3.6,
+     "tov": 2.3,
+     "plus_minus": 13.4,
+     "fg_pct": 52.2,
+     "fg3_pct": 33.2,
+     "ft_pct": 79.5,
+     "injury_status": null
+    },
+    {
+     "athlete_id": "5037871",
+     "name": "Dylan Harper",
+     "position": "G",
+     "team_id": "24",
+     "gp": 29,
+     "gs": 27,
+     "last_game": "2026-12-30",
+     "min": 30.9,
+     "pts": 18.8,
+     "reb": 4.9,
+     "ast": 4.9,
+     "stl": 0.8,
+     "blk": 0.1,
+     "tov": 1.8,
+     "plus_minus": 9.4,
+     "fg_pct": 50.3,
+     "fg3_pct": 29.2,
+     "ft_pct": 81.7,
+     "injury_status": null
+    },
+    {
+     "athlete_id": "4845367",
+     "name": "Stephon Castle",
+     "position": "G",
+     "team_id": "24",
+     "gp": 35,
+     "gs": 35,
+     "last_game": "2026-12-30",
+     "min": 31.6,
+     "pts": 17.6,
+     "reb": 5.1,
+     "ast": 6.8,
+     "stl": 1.2,
+     "blk": 0.4,
+     "tov": 2.6,
+     "plus_minus": 8.6,
+     "fg_pct": 43.1,
+     "fg3_pct": 38.2,
+     "ft_pct": 74.3,
+     "injury_status": null
+    },
+    {
+     "athlete_id": "4066259",
+     "name": "De'Aaron Fox",
+     "position": "G",
+     "team_id": "24",
+     "gp": 23,
+     "gs": 23,
+     "last_game": "2026-12-12",
+     "min": 29.3,
+     "pts": 12.3,
+     "reb": 4.1,
+     "ast": 5.7,
+     "stl": 0.9,
+     "blk": 0.4,
+     "tov": 2.4,
+     "plus_minus": 10.7,
+     "fg_pct": 45.5,
+     "fg3_pct": 27.0,
+     "ft_pct": 83.0,
+     "injury_status": "Out"
+    },
+    {
+     "athlete_id": "4395630",
+     "name": "Devin Vassell",
+     "position": "G",
+     "team_id": "24",
+     "gp": 33,
+     "gs": 33,
+     "last_game": "2026-12-30",
+     "min": 31.6,
+     "pts": 12.0,
+     "reb": 3.9,
+     "ast": 3.1,
+     "stl": 1.5,
+     "blk": 0.5,
+     "tov": 0.8,
+     "plus_minus": 8.8,
+     "fg_pct": 41.4,
+     "fg3_pct": 34.9,
+     "ft_pct": 86.4,
+     "injury_status": null
+    }
+   ]
+  },
+  "head_to_head": {
+   "games": 6,
+   "wins": 1,
+   "losses": 5,
+   "avg_margin": -9.0,
+   "recent": [
+    {
+     "id": "401810254",
+     "date": "2025-12-22T00:00Z",
+     "season": 2026,
+     "home": "WSH",
+     "away": "SA",
+     "home_score": 113,
+     "away_score": 124
+    },
+    {
+     "id": "401810225",
+     "date": "2025-12-19T01:00Z",
+     "season": 2026,
+     "home": "SA",
+     "away": "WSH",
+     "home_score": 119,
+     "away_score": 94
+    },
+    {
+     "id": "401705323",
+     "date": "2025-02-11T00:00Z",
+     "season": 2025,
+     "home": "WSH",
+     "away": "SA",
+     "home_score": 121,
+     "away_score": 131
+    },
+    {
+     "id": "401704790",
+     "date": "2024-11-14T01:00Z",
+     "season": 2025,
+     "home": "SA",
+     "away": "WSH",
+     "home_score": 139,
+     "away_score": 130
+    },
+    {
+     "id": "401585293",
+     "date": "2024-01-30T01:00Z",
+     "season": 2024,
+     "home": "SA",
+     "away": "WSH",
+     "home_score": 113,
+     "away_score": 118
+    },
+    {
+     "id": "401585222",
+     "date": "2024-01-21T00:00Z",
+     "season": 2024,
+     "home": "WSH",
+     "away": "SA",
+     "home_score": 127,
+     "away_score": 131
+    }
+   ]
+  },
+  "prediction": {
+   "home_points": 105.1,
+   "away_points": 117.6,
+   "home_margin": -12.5,
+   "home_win_prob": 0.189,
+   "away_win_prob": 0.811,
+   "margin_range80": [
+    -30.6,
+    5.6
+   ],
+   "total": 222.7,
+   "total_range80": [
+    199.0,
+    246.4
+   ],
+   "sigma": 14.15,
+   "total_sigma": 18.49,
+   "factors": {
+    "team_strength": -14.7,
+    "home_court": 2.0,
+    "rest": -0.0,
+    "injuries": 0.2
+   },
+   "back_to_back": {
+    "home": false,
+    "away": false
+   },
+   "injury_impact": {
+    "home": [
+     {
+      "athlete_id": "5174563",
+      "name": "Kyshawn George",
+      "status": "Day-To-Day",
+      "impact": -0.5
+     },
+     {
+      "athlete_id": "5144126",
+      "name": "Will Riley",
+      "status": "Day-To-Day",
+      "impact": -0.1
+     }
+    ],
+    "away": [
+     {
+      "athlete_id": "4066259",
+      "name": "De'Aaron Fox",
+      "status": "Out",
+      "impact": -0.8
+     }
+    ]
+   },
+   "ratings": {
+    "home": {
+     "offense": -1.3,
+     "defense": 4.2
+    },
+    "away": {
+     "offense": 1.3,
+     "defense": -7.9
     }
    }
   }
