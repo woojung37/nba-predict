@@ -10315,20 +10315,20 @@
   "date": "2026-12-31T00:00Z",
   "season": 2027,
   "season_type": 2,
-  "state": "in",
-  "completed": false,
-  "status": "STATUS_IN_PROGRESS",
+  "state": "post",
+  "completed": true,
+  "status": "STATUS_FINAL",
   "neutral": false,
   "venue": "Little Caesars Arena",
   "home": {
    "id": "8",
    "abbr": "DET",
-   "score": 68
+   "score": 115
   },
   "away": {
    "id": "3",
    "abbr": "NO",
-   "score": 62
+   "score": 97
   }
  },
  {
@@ -10344,12 +10344,12 @@
   "home": {
    "id": "28",
    "abbr": "TOR",
-   "score": 59
+   "score": 107
   },
   "away": {
    "id": "27",
    "abbr": "WSH",
-   "score": 48
+   "score": 95
   }
  },
  {
@@ -10359,18 +10359,18 @@
   "season_type": 2,
   "state": "in",
   "completed": false,
-  "status": "STATUS_END_PERIOD",
+  "status": "STATUS_IN_PROGRESS",
   "neutral": false,
   "venue": "United Center",
   "home": {
    "id": "4",
    "abbr": "CHI",
-   "score": 26
+   "score": 90
   },
   "away": {
    "id": "2",
    "abbr": "BOS",
-   "score": 28
+   "score": 97
   }
  },
  {
@@ -10378,26 +10378,20 @@
   "date": "2026-12-31T02:00Z",
   "season": 2027,
   "season_type": 2,
-  "state": "pre",
+  "state": "in",
   "completed": false,
-  "status": "STATUS_SCHEDULED",
+  "status": "STATUS_IN_PROGRESS",
   "neutral": false,
   "venue": "Mortgage Matchup Center",
   "home": {
    "id": "21",
    "abbr": "PHX",
-   "score": null
+   "score": 50
   },
   "away": {
    "id": "20",
    "abbr": "PHI",
-   "score": null
-  },
-  "odds": {
-   "provider": "Draft Kings",
-   "details": "PHX -3.5",
-   "spread": -3.5,
-   "over_under": 221.5
+   "score": 49
   }
  },
  {
@@ -10405,26 +10399,20 @@
   "date": "2026-12-31T02:00Z",
   "season": 2027,
   "season_type": 2,
-  "state": "pre",
+  "state": "in",
   "completed": false,
-  "status": "STATUS_SCHEDULED",
+  "status": "STATUS_IN_PROGRESS",
   "neutral": false,
   "venue": "Delta Center",
   "home": {
    "id": "26",
    "abbr": "UTAH",
-   "score": null
+   "score": 38
   },
   "away": {
    "id": "18",
    "abbr": "NY",
-   "score": null
-  },
-  "odds": {
-   "provider": "Draft Kings",
-   "details": "NY -5.5",
-   "spread": 5.5,
-   "over_under": 224.5
+   "score": 55
   }
  },
  {
@@ -10448,10 +10436,10 @@
    "score": null
   },
   "odds": {
-   "provider": "Draft Kings",
-   "details": "HOU -4.5",
-   "spread": 4.5,
-   "over_under": 220.5
+   "provider": "DraftKings",
+   "details": "HOU -5.5",
+   "spread": 5.5,
+   "over_under": 222.5
   }
  },
  {
@@ -10475,10 +10463,10 @@
    "score": null
   },
   "odds": {
-   "provider": "Draft Kings",
-   "details": "SA -9.5",
-   "spread": 9.5,
-   "over_under": 209.5
+   "provider": "DraftKings",
+   "details": "SA -8.5",
+   "spread": 8.5,
+   "over_under": 208.5
   }
  },
  {
@@ -10502,7 +10490,7 @@
    "score": null
   },
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "ATL -9.5",
    "spread": -9.5,
    "over_under": 228.5
@@ -10529,7 +10517,7 @@
    "score": null
   },
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "CLE -11.5",
    "spread": -11.5,
    "over_under": 229.5
@@ -10556,10 +10544,10 @@
    "score": null
   },
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "IND -2.5",
    "spread": -2.5,
-   "over_under": 218.5
+   "over_under": 217.5
   }
  },
  {
@@ -10583,7 +10571,7 @@
    "score": null
   },
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "DEN -1.5",
    "spread": 1.5,
    "over_under": 229.5
@@ -10608,6 +10596,12 @@
    "id": "17",
    "abbr": "BKN",
    "score": null
+  },
+  "odds": {
+   "provider": "DraftKings",
+   "details": "BKN -4.5",
+   "spread": 4.5,
+   "over_under": 225.5
   }
  },
  {
@@ -10631,10 +10625,10 @@
    "score": null
   },
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "LAL -12.5",
    "spread": 12.5,
-   "over_under": 227.5
+   "over_under": 226.5
   }
  },
  {
@@ -10658,10 +10652,10 @@
    "score": null
   },
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "OKC -2.5",
    "spread": -2.5,
-   "over_under": 230.5
+   "over_under": 229.5
   }
  },
  {
