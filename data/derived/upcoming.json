@@ -980,16 +980,10 @@
   "id": "401910234",
   "date": "2027-01-01T02:00Z",
   "season_type": 2,
-  "state": "pre",
+  "state": "in",
   "neutral": false,
   "venue": "Mortgage Matchup Center",
   "date_kst": "2027-01-01T11:00:00+09:00",
-  "odds": {
-   "provider": "DraftKings",
-   "details": "NY -1.5",
-   "spread": 1.5,
-   "over_under": 215.5
-  },
   "home": {
    "id": "21",
    "abbr": "PHX",
@@ -1478,80 +1472,16 @@
     }
    ]
   },
-  "prediction": {
+  "pre_game_prediction": {
    "home_points": 104.0,
    "away_points": 103.9,
    "home_margin": 0.1,
    "home_win_prob": 0.504,
-   "away_win_prob": 0.496,
    "margin_range80": [
     -18.0,
     18.3
    ],
-   "total": 207.8,
-   "total_range80": [
-    184.2,
-    231.5
-   ],
-   "sigma": 14.15,
-   "total_sigma": 18.49,
-   "factors": {
-    "team_strength": -2.5,
-    "home_court": 2.0,
-    "rest": -0.0,
-    "injuries": 0.6
-   },
-   "back_to_back": {
-    "home": true,
-    "away": true
-   },
-   "injury_impact": {
-    "home": [
-     {
-      "athlete_id": "3155526",
-      "name": "Dillon Brooks",
-      "status": "Out",
-      "impact": -1.6
-     },
-     {
-      "athlete_id": "3907497",
-      "name": "Dejounte Murray",
-      "status": "Out",
-      "impact": -0.2
-     }
-    ],
-    "away": [
-     {
-      "athlete_id": "3934719",
-      "name": "OG Anunoby",
-      "status": "Out",
-      "impact": -1.5
-     },
-     {
-      "athlete_id": "3914044",
-      "name": "Landry Shamet",
-      "status": "Out",
-      "impact": -0.9
-     }
-    ]
-   },
-   "ratings": {
-    "home": {
-     "offense": -1.2,
-     "defense": 0.3
-    },
-    "away": {
-     "offense": -4.6,
-     "defense": -5.6
-    }
-   },
-   "vs_line": {
-    "spread": 1.5,
-    "over_under": 215.5,
-    "home_cover_prob": 0.546,
-    "over_prob": 0.34,
-    "provider": "DraftKings"
-   }
+   "total": 207.8
   }
  },
  {
@@ -3337,6 +3267,12 @@
   "neutral": false,
   "venue": "Fiserv Forum",
   "date_kst": "2027-01-02T10:00:00+09:00",
+  "odds": {
+   "provider": "DraftKings",
+   "details": "PHI -11.5",
+   "spread": 11.5,
+   "over_under": 224.5
+  },
   "home": {
    "id": "15",
    "abbr": "MIL",
@@ -3903,6 +3839,13 @@
      "offense": 0.8,
      "defense": 0.0
     }
+   },
+   "vs_line": {
+    "spread": 11.5,
+    "over_under": 224.5,
+    "home_cover_prob": 0.478,
+    "over_prob": 0.576,
+    "provider": "DraftKings"
    }
   }
  },
@@ -3916,8 +3859,8 @@
   "date_kst": "2027-01-02T10:30:00+09:00",
   "odds": {
    "provider": "DraftKings",
-   "details": "HOU -16.5",
-   "spread": -16.5,
+   "details": "HOU -15.5",
+   "spread": -15.5,
    "over_under": 220.5
   },
   "home": {
@@ -4536,9 +4479,9 @@
     }
    },
    "vs_line": {
-    "spread": -16.5,
+    "spread": -15.5,
     "over_under": 220.5,
-    "home_cover_prob": 0.307,
+    "home_cover_prob": 0.332,
     "over_prob": 0.602,
     "provider": "DraftKings"
    }
