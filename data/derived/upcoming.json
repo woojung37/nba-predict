@@ -9,9 +9,9 @@
   "date_kst": "2027-01-02T07:00:00+09:00",
   "odds": {
    "provider": "DraftKings",
-   "details": "SA -12.5",
-   "spread": 12.5,
-   "over_under": 217.5
+   "details": "SA -11.5",
+   "spread": 11.5,
+   "over_under": 216.5
   },
   "home": {
    "id": "27",
@@ -333,6 +333,42 @@
     {
      "team_id": "24",
      "team": "San Antonio Spurs",
+     "athlete_id": "4592479",
+     "name": "Julian Champagnie",
+     "position": "F",
+     "status": "Out",
+     "injury": "Rest",
+     "return_date": "2027-01-03",
+     "updated": "2027-01-01T17:32Z",
+     "comment": "Champagnie is out for Friday's game against the Wizards due to rest."
+    },
+    {
+     "team_id": "24",
+     "team": "San Antonio Spurs",
+     "athlete_id": "4395723",
+     "name": "Keldon Johnson",
+     "position": "F",
+     "status": "Out",
+     "injury": "Right Hamstring Strain",
+     "return_date": "2027-01-06",
+     "updated": "2027-01-01T17:25Z",
+     "comment": "Johnson (hamstring) is out for Friday's game against the Wizards."
+    },
+    {
+     "team_id": "24",
+     "team": "San Antonio Spurs",
+     "athlete_id": "4845367",
+     "name": "Stephon Castle",
+     "position": "G",
+     "status": "Out",
+     "injury": "Not Specified Rest",
+     "return_date": "2027-01-03",
+     "updated": "2027-01-01T17:23Z",
+     "comment": "Castle is out for Friday's game against the Wizards due to rest."
+    },
+    {
+     "team_id": "24",
+     "team": "San Antonio Spurs",
      "athlete_id": "5101845",
      "name": "Jayden Quaintance",
      "position": "F",
@@ -345,24 +381,12 @@
     {
      "team_id": "24",
      "team": "San Antonio Spurs",
-     "athlete_id": "4395723",
-     "name": "Keldon Johnson",
-     "position": "F",
-     "status": "Out",
-     "injury": "Right Hamstring Strain",
-     "return_date": "2027-01-06",
-     "updated": "2026-12-30T23:23Z",
-     "comment": "Johnson (hamstring) won't play Thursday against the Hornets."
-    },
-    {
-     "team_id": "24",
-     "team": "San Antonio Spurs",
      "athlete_id": "5105337",
      "name": "Maliq Brown",
      "position": "F",
      "status": "Day-To-Day",
      "injury": "Left Lower Leg",
-     "return_date": "2026-12-31",
+     "return_date": "2027-01-03",
      "updated": "2026-12-22T16:11Z",
      "comment": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns."
     },
@@ -441,7 +465,7 @@
      "fg_pct": 43.1,
      "fg3_pct": 38.3,
      "ft_pct": 75.0,
-     "injury_status": null
+     "injury_status": "Out"
     },
     {
      "athlete_id": "4066259",
@@ -551,18 +575,18 @@
   },
   "prediction": {
    "home_points": 103.6,
-   "away_points": 116.1,
-   "home_margin": -12.5,
-   "home_win_prob": 0.189,
-   "away_win_prob": 0.811,
+   "away_points": 113.5,
+   "home_margin": -9.9,
+   "home_win_prob": 0.242,
+   "away_win_prob": 0.758,
    "margin_range80": [
-    -30.6,
-    5.6
+    -28.0,
+    8.2
    ],
-   "total": 219.8,
+   "total": 217.2,
    "total_range80": [
-    196.1,
-    243.5
+    193.5,
+    240.9
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -570,7 +594,7 @@
     "team_strength": -15.6,
     "home_court": 2.0,
     "rest": 3.0,
-    "injuries": -1.9
+    "injuries": 0.7
    },
    "back_to_back": {
     "home": false,
@@ -597,7 +621,20 @@
       "impact": -0.1
      }
     ],
-    "away": []
+    "away": [
+     {
+      "athlete_id": "4845367",
+      "name": "Stephon Castle",
+      "status": "Out",
+      "impact": -2.2
+     },
+     {
+      "athlete_id": "4592479",
+      "name": "Julian Champagnie",
+      "status": "Out",
+      "impact": -0.4
+     }
+    ]
    },
    "ratings": {
     "home": {
@@ -610,10 +647,10 @@
     }
    },
    "vs_line": {
-    "spread": 12.5,
-    "over_under": 217.5,
-    "home_cover_prob": 0.5,
-    "over_prob": 0.549,
+    "spread": 11.5,
+    "over_under": 216.5,
+    "home_cover_prob": 0.545,
+    "over_prob": 0.515,
     "provider": "DraftKings"
    }
   }
@@ -628,9 +665,9 @@
   "date_kst": "2027-01-02T09:30:00+09:00",
   "odds": {
    "provider": "DraftKings",
-   "details": "DET -7.5",
-   "spread": -7.5,
-   "over_under": 211.5
+   "details": "DET -6.5",
+   "spread": -6.5,
+   "over_under": 213.5
   },
   "home": {
    "id": "8",
@@ -690,7 +727,7 @@
      "position": "C",
      "status": "Day-To-Day",
      "injury": "Knee",
-     "return_date": "2026-12-31",
+     "return_date": "2027-01-02",
      "updated": "2026-12-30T15:38Z",
      "comment": "Onyenso agreed to a two-way contract with the Pistons on Thursday."
     },
@@ -1230,10 +1267,10 @@
     }
    },
    "vs_line": {
-    "spread": -7.5,
-    "over_under": 211.5,
-    "home_cover_prob": 0.557,
-    "over_prob": 0.466,
+    "spread": -6.5,
+    "over_under": 213.5,
+    "home_cover_prob": 0.585,
+    "over_prob": 0.424,
     "provider": "DraftKings"
    }
   }
@@ -1248,9 +1285,9 @@
   "date_kst": "2027-01-02T09:30:00+09:00",
   "odds": {
    "provider": "DraftKings",
-   "details": "TOR -8.5",
-   "spread": -8.5,
-   "over_under": 218.5
+   "details": "TOR -9.5",
+   "spread": -9.5,
+   "over_under": 217.5
   },
   "home": {
    "id": "28",
@@ -1527,11 +1564,23 @@
      "athlete_id": "5075626",
      "name": "Baba Miller",
      "position": "F",
-     "status": "Day-To-Day",
+     "status": "Out",
      "injury": "Foot",
-     "return_date": "2027-01-01",
-     "updated": "2026-12-31T22:32Z",
-     "comment": "Miller (right foot injury management) is out for Thursday's game against the Cavaliers, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports."
+     "return_date": "2027-01-03",
+     "updated": "2027-01-01T18:08Z",
+     "comment": "Miller (foot) is out for Friday's game against Toronto."
+    },
+    {
+     "team_id": "12",
+     "team": "LA Clippers",
+     "athlete_id": "4396907",
+     "name": "Darius Garland",
+     "position": "G",
+     "status": "Out",
+     "injury": "Ankle",
+     "return_date": "2027-01-03",
+     "updated": "2027-01-01T18:07Z",
+     "comment": "Garland has been ruled out for Friday's game against the Raptors due to a left ankle sprain, Ohm Youngmisuk of ESPN reports."
     },
     {
      "team_id": "12",
@@ -1578,7 +1627,7 @@
      "fg_pct": 47.1,
      "fg3_pct": 37.1,
      "ft_pct": 85.1,
-     "injury_status": null
+     "injury_status": "Out"
     },
     {
      "athlete_id": "3913176",
@@ -1739,18 +1788,18 @@
   },
   "prediction": {
    "home_points": 113.0,
-   "away_points": 105.5,
-   "home_margin": 7.5,
-   "home_win_prob": 0.702,
-   "away_win_prob": 0.298,
+   "away_points": 103.8,
+   "home_margin": 9.1,
+   "home_win_prob": 0.741,
+   "away_win_prob": 0.259,
    "margin_range80": [
-    -10.6,
-    25.6
+    -9.0,
+    27.3
    ],
-   "total": 218.5,
+   "total": 216.8,
    "total_range80": [
-    194.8,
-    242.2
+    193.1,
+    240.5
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -1758,7 +1807,7 @@
     "team_strength": 7.4,
     "home_court": 2.0,
     "rest": 3.0,
-    "injuries": -4.8
+    "injuries": -3.2
    },
    "back_to_back": {
     "home": false,
@@ -1787,10 +1836,16 @@
     ],
     "away": [
      {
+      "athlete_id": "4396907",
+      "name": "Darius Garland",
+      "status": "Out",
+      "impact": -1.5
+     },
+     {
       "athlete_id": "5075626",
       "name": "Baba Miller",
-      "status": "Day-To-Day",
-      "impact": -0.1
+      "status": "Out",
+      "impact": -0.2
      }
     ]
    },
@@ -1805,10 +1860,10 @@
     }
    },
    "vs_line": {
-    "spread": -8.5,
-    "over_under": 218.5,
-    "home_cover_prob": 0.472,
-    "over_prob": 0.499,
+    "spread": -9.5,
+    "over_under": 217.5,
+    "home_cover_prob": 0.49,
+    "over_prob": 0.486,
     "provider": "DraftKings"
    }
   }
@@ -1825,7 +1880,7 @@
    "provider": "DraftKings",
    "details": "PHI -12.5",
    "spread": 12.5,
-   "over_under": 228.5
+   "over_under": 229.5
   },
   "home": {
    "id": "15",
@@ -1886,8 +1941,8 @@
      "status": "Day-To-Day",
      "injury": "Back",
      "return_date": "2027-01-01",
-     "updated": "2026-12-31T22:31Z",
-     "comment": "Rollins (lumbar spine spasm) is out for Thursday's game against the Hawks."
+     "updated": "2027-01-01T19:08Z",
+     "comment": "Rollins (lumbar spine spasm) is questionable for Friday's game against the 76ers."
     },
     {
      "team_id": "15",
@@ -1897,9 +1952,9 @@
      "position": "F",
      "status": "Out",
      "injury": "Not Specified Abdomen Soreness",
-     "return_date": "2027-01-01",
-     "updated": "2026-12-30T21:51Z",
-     "comment": "Kuzma (right external oblique muscle strain) is out for Thursday's game against the Hawks."
+     "return_date": "2027-01-03",
+     "updated": "2027-01-01T19:05Z",
+     "comment": "Kuzma (right external oblique muscle strain) is out for Friday's game against the 76ers."
     },
     {
      "team_id": "15",
@@ -2396,9 +2451,9 @@
    },
    "vs_line": {
     "spread": 12.5,
-    "over_under": 228.5,
+    "over_under": 229.5,
     "home_cover_prob": 0.507,
-    "over_prob": 0.492,
+    "over_prob": 0.47,
     "provider": "DraftKings"
    }
   }
@@ -2415,7 +2470,7 @@
    "provider": "DraftKings",
    "details": "HOU -13.5",
    "spread": -13.5,
-   "over_under": 220.5
+   "over_under": 219.5
   },
   "home": {
    "id": "10",
@@ -2467,6 +2522,18 @@
    },
    "rest_days": 1,
    "injuries": [
+    {
+     "team_id": "10",
+     "team": "Houston Rockets",
+     "athlete_id": "2990992",
+     "name": "Marcus Smart",
+     "position": "G",
+     "status": "Day-To-Day",
+     "injury": "Illness",
+     "return_date": "2027-01-01",
+     "updated": "2027-01-01T17:40Z",
+     "comment": "Smart is questionable for Friday's game against the Mavericks due to an illness."
+    },
     {
      "team_id": "10",
      "team": "Houston Rockets",
@@ -3034,9 +3101,9 @@
    },
    "vs_line": {
     "spread": -13.5,
-    "over_under": 220.5,
+    "over_under": 219.5,
     "home_cover_prob": 0.384,
-    "over_prob": 0.603,
+    "over_prob": 0.624,
     "provider": "DraftKings"
    }
   }
@@ -3053,7 +3120,7 @@
    "provider": "DraftKings",
    "details": "BOS -8.5",
    "spread": 8.5,
-   "over_under": 225.5
+   "over_under": 224.5
   },
   "home": {
    "id": "26",
@@ -3351,26 +3418,26 @@
     {
      "team_id": "2",
      "team": "Boston Celtics",
-     "athlete_id": "4351852",
-     "name": "Mitchell Robinson",
-     "position": "C",
-     "status": "Day-To-Day",
-     "injury": "Rest",
-     "return_date": "2027-01-01",
-     "updated": "2027-01-01T00:18Z",
-     "comment": "Robinson (rest) is listed as questionable for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
+     "athlete_id": "4433188",
+     "name": "Devin Carter",
+     "position": "G",
+     "status": "Out",
+     "injury": "Right Wrist Sprain",
+     "return_date": "2027-01-02",
+     "updated": "2027-01-01T19:15Z",
+     "comment": "Carter (right wrist sprain) is out for Friday's game against the Jazz, Jack Simone of BostonSportsJournal.com reports."
     },
     {
      "team_id": "2",
      "team": "Boston Celtics",
-     "athlete_id": "4433188",
-     "name": "Devin Carter",
-     "position": "G",
-     "status": "Day-To-Day",
-     "injury": "Right Wrist Sprain",
-     "return_date": "2027-01-01",
-     "updated": "2027-01-01T00:16Z",
-     "comment": "Carter (wrist) is listed as doubtful for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
+     "athlete_id": "4351852",
+     "name": "Mitchell Robinson",
+     "position": "C",
+     "status": "Out",
+     "injury": "Rest",
+     "return_date": "2027-01-02",
+     "updated": "2027-01-01T19:13Z",
+     "comment": "Robinson (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
     },
     {
      "team_id": "2",
@@ -3378,11 +3445,11 @@
      "athlete_id": "4065648",
      "name": "Jayson Tatum",
      "position": "F",
-     "status": "Day-To-Day",
+     "status": "Out",
      "injury": "Rest",
-     "return_date": "2027-01-01",
-     "updated": "2027-01-01T00:13Z",
-     "comment": "Tatum (rest) is questionable for Friday's game versus Utah, Bobby Krivitsky of Forbes.com reports."
+     "return_date": "2027-01-02",
+     "updated": "2027-01-01T19:11Z",
+     "comment": "Tatum (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
     }
    ],
    "top_players": [
@@ -3405,7 +3472,7 @@
      "fg_pct": 42.4,
      "fg3_pct": 34.2,
      "ft_pct": 82.4,
-     "injury_status": "Day-To-Day"
+     "injury_status": "Out"
     },
     {
      "athlete_id": "4251",
@@ -3566,18 +3633,18 @@
   },
   "prediction": {
    "home_points": 105.9,
-   "away_points": 118.9,
-   "home_margin": -13.0,
-   "home_win_prob": 0.179,
-   "away_win_prob": 0.821,
+   "away_points": 116.4,
+   "home_margin": -10.4,
+   "home_win_prob": 0.231,
+   "away_win_prob": 0.769,
    "margin_range80": [
-    -31.1,
-    5.1
+    -28.6,
+    7.7
    ],
-   "total": 224.9,
+   "total": 222.3,
    "total_range80": [
-    201.2,
-    248.6
+    198.6,
+    246.0
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -3585,7 +3652,7 @@
     "team_strength": -11.7,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": -3.3
+    "injuries": -0.7
    },
    "back_to_back": {
     "home": false,
@@ -3622,20 +3689,20 @@
      {
       "athlete_id": "4065648",
       "name": "Jayson Tatum",
-      "status": "Day-To-Day",
-      "impact": -1.1
-     },
-     {
-      "athlete_id": "4351852",
-      "name": "Mitchell Robinson",
-      "status": "Day-To-Day",
-      "impact": -0.2
+      "status": "Out",
+      "impact": -3.0
      },
      {
       "athlete_id": "4433188",
       "name": "Devin Carter",
-      "status": "Day-To-Day",
-      "impact": -0.2
+      "status": "Out",
+      "impact": -0.5
+     },
+     {
+      "athlete_id": "4351852",
+      "name": "Mitchell Robinson",
+      "status": "Out",
+      "impact": -0.4
      }
     ]
    },
@@ -3651,9 +3718,9 @@
    },
    "vs_line": {
     "spread": 8.5,
-    "over_under": 225.5,
-    "home_cover_prob": 0.375,
-    "over_prob": 0.487,
+    "over_under": 224.5,
+    "home_cover_prob": 0.446,
+    "over_prob": 0.452,
     "provider": "DraftKings"
    }
   }
@@ -3911,6 +3978,18 @@
    },
    "rest_days": 1,
    "injuries": [
+    {
+     "team_id": "5",
+     "team": "Cleveland Cavaliers",
+     "athlete_id": "5106261",
+     "name": "Ernest Udeh Jr.",
+     "position": "C",
+     "status": "Day-To-Day",
+     "injury": "Personal",
+     "return_date": "2027-01-02",
+     "updated": "2027-01-01T15:43Z",
+     "comment": null
+    },
     {
      "team_id": "5",
      "team": "Cleveland Cavaliers",
@@ -7708,18 +7787,6 @@
     {
      "team_id": "9",
      "team": "Golden State Warriors",
-     "athlete_id": "6583",
-     "name": "Anthony Davis",
-     "position": "F",
-     "status": "Day-To-Day",
-     "injury": "Not Injury Related",
-     "return_date": "2027-01-02",
-     "updated": "2026-12-31T05:43Z",
-     "comment": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports."
-    },
-    {
-     "team_id": "9",
-     "team": "Golden State Warriors",
      "athlete_id": "3975",
      "name": "Stephen Curry",
      "position": "G",
@@ -8812,7 +8879,7 @@
      "position": "G",
      "status": "Day-To-Day",
      "injury": "Right Ankle",
-     "return_date": "2026-12-31",
+     "return_date": "2027-01-06",
      "updated": "2026-12-30T16:26Z",
      "comment": "Youngblood (heel) contributed zero points (0-2 FG, 0-2 3Pt) and two rebounds over eight minutes during Thursday's 118-109 victory over the Jazz."
     },
@@ -9002,26 +9069,26 @@
     {
      "team_id": "2",
      "team": "Boston Celtics",
-     "athlete_id": "4351852",
-     "name": "Mitchell Robinson",
-     "position": "C",
-     "status": "Day-To-Day",
-     "injury": "Rest",
-     "return_date": "2027-01-01",
-     "updated": "2027-01-01T00:18Z",
-     "comment": "Robinson (rest) is listed as questionable for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
+     "athlete_id": "4433188",
+     "name": "Devin Carter",
+     "position": "G",
+     "status": "Out",
+     "injury": "Right Wrist Sprain",
+     "return_date": "2027-01-02",
+     "updated": "2027-01-01T19:15Z",
+     "comment": "Carter (right wrist sprain) is out for Friday's game against the Jazz, Jack Simone of BostonSportsJournal.com reports."
     },
     {
      "team_id": "2",
      "team": "Boston Celtics",
-     "athlete_id": "4433188",
-     "name": "Devin Carter",
-     "position": "G",
-     "status": "Day-To-Day",
-     "injury": "Right Wrist Sprain",
-     "return_date": "2027-01-01",
-     "updated": "2027-01-01T00:16Z",
-     "comment": "Carter (wrist) is listed as doubtful for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
+     "athlete_id": "4351852",
+     "name": "Mitchell Robinson",
+     "position": "C",
+     "status": "Out",
+     "injury": "Rest",
+     "return_date": "2027-01-02",
+     "updated": "2027-01-01T19:13Z",
+     "comment": "Robinson (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
     },
     {
      "team_id": "2",
@@ -9029,11 +9096,11 @@
      "athlete_id": "4065648",
      "name": "Jayson Tatum",
      "position": "F",
-     "status": "Day-To-Day",
+     "status": "Out",
      "injury": "Rest",
-     "return_date": "2027-01-01",
-     "updated": "2027-01-01T00:13Z",
-     "comment": "Tatum (rest) is questionable for Friday's game versus Utah, Bobby Krivitsky of Forbes.com reports."
+     "return_date": "2027-01-02",
+     "updated": "2027-01-01T19:11Z",
+     "comment": "Tatum (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
     }
    ],
    "top_players": [
@@ -9056,7 +9123,7 @@
      "fg_pct": 42.4,
      "fg3_pct": 34.2,
      "ft_pct": 82.4,
-     "injury_status": "Day-To-Day"
+     "injury_status": "Out"
     },
     {
      "athlete_id": "4251",
@@ -9217,18 +9284,18 @@
   },
   "prediction": {
    "home_points": 107.4,
-   "away_points": 113.1,
-   "home_margin": -5.6,
-   "home_win_prob": 0.346,
-   "away_win_prob": 0.654,
+   "away_points": 110.5,
+   "home_margin": -3.0,
+   "home_win_prob": 0.415,
+   "away_win_prob": 0.585,
    "margin_range80": [
-    -23.7,
-    12.5
+    -21.2,
+    15.1
    ],
-   "total": 220.5,
+   "total": 217.9,
    "total_range80": [
-    196.8,
-    244.2
+    194.2,
+    241.6
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -9236,7 +9303,7 @@
     "team_strength": -9.0,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": 1.4
+    "injuries": 4.0
    },
    "back_to_back": {
     "home": false,
@@ -9248,20 +9315,20 @@
      {
       "athlete_id": "4065648",
       "name": "Jayson Tatum",
-      "status": "Day-To-Day",
-      "impact": -1.1
-     },
-     {
-      "athlete_id": "4351852",
-      "name": "Mitchell Robinson",
-      "status": "Day-To-Day",
-      "impact": -0.2
+      "status": "Out",
+      "impact": -3.0
      },
      {
       "athlete_id": "4433188",
       "name": "Devin Carter",
-      "status": "Day-To-Day",
-      "impact": -0.2
+      "status": "Out",
+      "impact": -0.5
+     },
+     {
+      "athlete_id": "4351852",
+      "name": "Mitchell Robinson",
+      "status": "Out",
+      "impact": -0.4
      }
     ]
    },
@@ -9550,7 +9617,7 @@
      "position": "C",
      "status": "Day-To-Day",
      "injury": "Knee",
-     "return_date": "2026-12-31",
+     "return_date": "2027-01-02",
      "updated": "2026-12-30T15:38Z",
      "comment": "Onyenso agreed to a two-way contract with the Pistons on Thursday."
     },
@@ -9906,8 +9973,8 @@
      "status": "Day-To-Day",
      "injury": "Back",
      "return_date": "2027-01-01",
-     "updated": "2026-12-31T22:31Z",
-     "comment": "Rollins (lumbar spine spasm) is out for Thursday's game against the Hawks."
+     "updated": "2027-01-01T19:08Z",
+     "comment": "Rollins (lumbar spine spasm) is questionable for Friday's game against the 76ers."
     },
     {
      "team_id": "15",
@@ -9917,9 +9984,9 @@
      "position": "F",
      "status": "Out",
      "injury": "Not Specified Abdomen Soreness",
-     "return_date": "2027-01-01",
-     "updated": "2026-12-30T21:51Z",
-     "comment": "Kuzma (right external oblique muscle strain) is out for Thursday's game against the Hawks."
+     "return_date": "2027-01-03",
+     "updated": "2027-01-01T19:05Z",
+     "comment": "Kuzma (right external oblique muscle strain) is out for Friday's game against the 76ers."
     },
     {
      "team_id": "15",
@@ -10785,7 +10852,7 @@
      "position": "G",
      "status": "Out",
      "injury": "Right Knee Surgery",
-     "return_date": "2027-01-18",
+     "return_date": "2027-01-02",
      "updated": "2026-11-07T17:24Z",
      "comment": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports."
     }
@@ -11904,11 +11971,23 @@
      "athlete_id": "5075626",
      "name": "Baba Miller",
      "position": "F",
-     "status": "Day-To-Day",
+     "status": "Out",
      "injury": "Foot",
-     "return_date": "2027-01-01",
-     "updated": "2026-12-31T22:32Z",
-     "comment": "Miller (right foot injury management) is out for Thursday's game against the Cavaliers, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports."
+     "return_date": "2027-01-03",
+     "updated": "2027-01-01T18:08Z",
+     "comment": "Miller (foot) is out for Friday's game against Toronto."
+    },
+    {
+     "team_id": "12",
+     "team": "LA Clippers",
+     "athlete_id": "4396907",
+     "name": "Darius Garland",
+     "position": "G",
+     "status": "Out",
+     "injury": "Ankle",
+     "return_date": "2027-01-03",
+     "updated": "2027-01-01T18:07Z",
+     "comment": "Garland has been ruled out for Friday's game against the Raptors due to a left ankle sprain, Ohm Youngmisuk of ESPN reports."
     },
     {
      "team_id": "12",
@@ -11955,7 +12034,7 @@
      "fg_pct": 47.1,
      "fg3_pct": 37.1,
      "ft_pct": 85.1,
-     "injury_status": null
+     "injury_status": "Out"
     },
     {
      "athlete_id": "3913176",
@@ -12107,18 +12186,18 @@
   },
   "prediction": {
    "home_points": 115.4,
-   "away_points": 114.5,
-   "home_margin": 0.9,
-   "home_win_prob": 0.527,
-   "away_win_prob": 0.473,
+   "away_points": 112.9,
+   "home_margin": 2.6,
+   "home_win_prob": 0.572,
+   "away_win_prob": 0.428,
    "margin_range80": [
-    -17.2,
-    19.1
+    -15.6,
+    20.7
    ],
-   "total": 229.9,
+   "total": 228.3,
    "total_range80": [
-    206.2,
-    253.6
+    204.6,
+    252.0
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -12126,7 +12205,7 @@
     "team_strength": 0.8,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": -1.9
+    "injuries": -0.2
    },
    "back_to_back": {
     "home": false,
@@ -12155,10 +12234,16 @@
     ],
     "away": [
      {
+      "athlete_id": "4396907",
+      "name": "Darius Garland",
+      "status": "Out",
+      "impact": -1.5
+     },
+     {
       "athlete_id": "5075626",
       "name": "Baba Miller",
-      "status": "Day-To-Day",
-      "impact": -0.1
+      "status": "Out",
+      "impact": -0.2
      }
     ]
    },
@@ -12232,6 +12317,18 @@
    },
    "rest_days": 1,
    "injuries": [
+    {
+     "team_id": "10",
+     "team": "Houston Rockets",
+     "athlete_id": "2990992",
+     "name": "Marcus Smart",
+     "position": "G",
+     "status": "Day-To-Day",
+     "injury": "Illness",
+     "return_date": "2027-01-01",
+     "updated": "2027-01-01T17:40Z",
+     "comment": "Smart is questionable for Friday's game against the Mavericks due to an illness."
+    },
     {
      "team_id": "10",
      "team": "Houston Rockets",
@@ -12415,6 +12512,18 @@
    },
    "rest_days": 0,
    "injuries": [
+    {
+     "team_id": "5",
+     "team": "Cleveland Cavaliers",
+     "athlete_id": "5106261",
+     "name": "Ernest Udeh Jr.",
+     "position": "C",
+     "status": "Day-To-Day",
+     "injury": "Personal",
+     "return_date": "2027-01-02",
+     "updated": "2027-01-01T15:43Z",
+     "comment": null
+    },
     {
      "team_id": "5",
      "team": "Cleveland Cavaliers",
@@ -12952,6 +13061,42 @@
     {
      "team_id": "24",
      "team": "San Antonio Spurs",
+     "athlete_id": "4592479",
+     "name": "Julian Champagnie",
+     "position": "F",
+     "status": "Out",
+     "injury": "Rest",
+     "return_date": "2027-01-03",
+     "updated": "2027-01-01T17:32Z",
+     "comment": "Champagnie is out for Friday's game against the Wizards due to rest."
+    },
+    {
+     "team_id": "24",
+     "team": "San Antonio Spurs",
+     "athlete_id": "4395723",
+     "name": "Keldon Johnson",
+     "position": "F",
+     "status": "Out",
+     "injury": "Right Hamstring Strain",
+     "return_date": "2027-01-06",
+     "updated": "2027-01-01T17:25Z",
+     "comment": "Johnson (hamstring) is out for Friday's game against the Wizards."
+    },
+    {
+     "team_id": "24",
+     "team": "San Antonio Spurs",
+     "athlete_id": "4845367",
+     "name": "Stephon Castle",
+     "position": "G",
+     "status": "Out",
+     "injury": "Not Specified Rest",
+     "return_date": "2027-01-03",
+     "updated": "2027-01-01T17:23Z",
+     "comment": "Castle is out for Friday's game against the Wizards due to rest."
+    },
+    {
+     "team_id": "24",
+     "team": "San Antonio Spurs",
      "athlete_id": "5101845",
      "name": "Jayden Quaintance",
      "position": "F",
@@ -12964,24 +13109,12 @@
     {
      "team_id": "24",
      "team": "San Antonio Spurs",
-     "athlete_id": "4395723",
-     "name": "Keldon Johnson",
-     "position": "F",
-     "status": "Out",
-     "injury": "Right Hamstring Strain",
-     "return_date": "2027-01-06",
-     "updated": "2026-12-30T23:23Z",
-     "comment": "Johnson (hamstring) won't play Thursday against the Hornets."
-    },
-    {
-     "team_id": "24",
-     "team": "San Antonio Spurs",
      "athlete_id": "5105337",
      "name": "Maliq Brown",
      "position": "F",
      "status": "Day-To-Day",
      "injury": "Left Lower Leg",
-     "return_date": "2026-12-31",
+     "return_date": "2027-01-03",
      "updated": "2026-12-22T16:11Z",
      "comment": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns."
     },
@@ -13060,7 +13193,7 @@
      "fg_pct": 43.1,
      "fg3_pct": 38.3,
      "ft_pct": 75.0,
-     "injury_status": null
+     "injury_status": "Out"
     },
     {
      "athlete_id": "4066259",
@@ -13206,18 +13339,18 @@
   },
   "prediction": {
    "home_points": 103.8,
-   "away_points": 112.6,
-   "home_margin": -8.8,
-   "home_win_prob": 0.267,
-   "away_win_prob": 0.733,
+   "away_points": 110.0,
+   "home_margin": -6.2,
+   "home_win_prob": 0.33,
+   "away_win_prob": 0.67,
    "margin_range80": [
-    -26.9,
-    9.3
+    -24.3,
+    11.9
    ],
-   "total": 216.4,
+   "total": 213.8,
    "total_range80": [
-    192.7,
-    240.1
+    190.1,
+    237.5
    ],
    "sigma": 14.15,
    "total_sigma": 18.49,
@@ -13225,7 +13358,7 @@
     "team_strength": -6.7,
     "home_court": 2.0,
     "rest": -0.0,
-    "injuries": -4.1
+    "injuries": -1.5
    },
    "back_to_back": {
     "home": false,
@@ -13258,7 +13391,20 @@
       "impact": -0.5
      }
     ],
-    "away": []
+    "away": [
+     {
+      "athlete_id": "4845367",
+      "name": "Stephon Castle",
+      "status": "Out",
+      "impact": -2.2
+     },
+     {
+      "athlete_id": "4592479",
+      "name": "Julian Champagnie",
+      "status": "Out",
+      "impact": -0.4
+     }
+    ]
    },
    "ratings": {
     "home": {
