@@ -90,5 +90,97 @@
    "away": 17
   },
   "low_confidence": false
+ },
+ {
+  "id": "512167",
+  "date": "2027-01-02T05:00:00+00:00",
+  "status": "NS",
+  "home": {
+   "id": 1103,
+   "name": "Goyang Sono",
+   "ko": "소노"
+  },
+  "away": {
+   "id": 1105,
+   "name": "KCC Egis",
+   "ko": "KCC"
+  },
+  "prediction": {
+   "home_points": 87.3,
+   "away_points": 84.4,
+   "home_margin": 2.9,
+   "home_win_prob": 0.587,
+   "total": 171.8,
+   "margin_range80": [
+    -14.0,
+    19.7
+   ],
+   "total_range80": [
+    151.3,
+    192.2
+   ],
+   "sigma": 13.15,
+   "total_sigma": 15.99,
+   "factors": {
+    "team_strength": 1.9,
+    "home_court": 1.0,
+    "rest": -0.0
+   },
+   "back_to_back": {
+    "home": false,
+    "away": false
+   }
+  },
+  "data_games": {
+   "home": 14,
+   "away": 15
+  },
+  "low_confidence": false
+ },
+ {
+  "id": "512168",
+  "date": "2027-01-02T05:00:00+00:00",
+  "status": "NS",
+  "home": {
+   "id": 3081,
+   "name": "KoGas",
+   "ko": "가스공사"
+  },
+  "away": {
+   "id": 3173,
+   "name": "Suwon KT",
+   "ko": "KT"
+  },
+  "prediction": {
+   "home_points": 84.7,
+   "away_points": 81.7,
+   "home_margin": 2.9,
+   "home_win_prob": 0.588,
+   "total": 166.4,
+   "margin_range80": [
+    -13.9,
+    19.8
+   ],
+   "total_range80": [
+    145.9,
+    186.9
+   ],
+   "sigma": 13.15,
+   "total_sigma": 15.99,
+   "factors": {
+    "team_strength": 1.9,
+    "home_court": 1.0,
+    "rest": -0.0
+   },
+   "back_to_back": {
+    "home": false,
+    "away": false
+   }
+  },
+  "data_games": {
+   "home": 14,
+   "away": 15
+  },
+  "low_confidence": false
  }
 ]

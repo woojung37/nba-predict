@@ -2891,7 +2891,7 @@
   "date": "2027-01-01T05:00:00+00:00",
   "home": "DB",
   "away": "LG",
-  "predicted_at": "2026-12-31T21:03:27+00:00",
+  "predicted_at": "2027-01-01T01:39:01+00:00",
   "prediction": {
    "home_points": 77.9,
    "away_points": 81.4,
@@ -2923,7 +2923,7 @@
   "date": "2027-01-01T07:30:00+00:00",
   "home": "현대모비스",
   "away": "SK",
-  "predicted_at": "2026-12-31T21:03:27+00:00",
+  "predicted_at": "2027-01-01T01:39:01+00:00",
   "prediction": {
    "home_points": 81.2,
    "away_points": 80.5,
@@ -2942,6 +2942,70 @@
    "total_sigma": 15.99,
    "factors": {
     "team_strength": -0.2,
+    "home_court": 1.0,
+    "rest": -0.0
+   },
+   "back_to_back": {
+    "home": false,
+    "away": false
+   }
+  }
+ },
+ "512167": {
+  "date": "2027-01-02T05:00:00+00:00",
+  "home": "소노",
+  "away": "KCC",
+  "predicted_at": "2027-01-01T01:39:01+00:00",
+  "prediction": {
+   "home_points": 87.3,
+   "away_points": 84.4,
+   "home_margin": 2.9,
+   "home_win_prob": 0.587,
+   "total": 171.8,
+   "margin_range80": [
+    -14.0,
+    19.7
+   ],
+   "total_range80": [
+    151.3,
+    192.2
+   ],
+   "sigma": 13.15,
+   "total_sigma": 15.99,
+   "factors": {
+    "team_strength": 1.9,
+    "home_court": 1.0,
+    "rest": -0.0
+   },
+   "back_to_back": {
+    "home": false,
+    "away": false
+   }
+  }
+ },
+ "512168": {
+  "date": "2027-01-02T05:00:00+00:00",
+  "home": "가스공사",
+  "away": "KT",
+  "predicted_at": "2027-01-01T01:39:01+00:00",
+  "prediction": {
+   "home_points": 84.7,
+   "away_points": 81.7,
+   "home_margin": 2.9,
+   "home_win_prob": 0.588,
+   "total": 166.4,
+   "margin_range80": [
+    -13.9,
+    19.8
+   ],
+   "total_range80": [
+    145.9,
+    186.9
+   ],
+   "sigma": 13.15,
+   "total_sigma": 15.99,
+   "factors": {
+    "team_strength": 1.9,
     "home_court": 1.0,
     "rest": -0.0
    },
