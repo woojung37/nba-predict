@@ -1,5 +1,66 @@
 [
  {
+  "id": "213449",
+  "date": "2027-01-01T07:00:00+00:00",
+  "home": {
+   "id": 1179,
+   "name": "GS Caltex W",
+   "ko": "GS칼텍스"
+  },
+  "away": {
+   "id": 4452,
+   "name": "SOOP SOOPers W",
+   "ko": "SOOP SOOPers W"
+  },
+  "home_score": 2,
+  "away_score": 3,
+  "sets": [
+   [
+    19,
+    25
+   ],
+   [
+    25,
+    12
+   ],
+   [
+    23,
+    25
+   ],
+   [
+    25,
+    12
+   ],
+   [
+    13,
+    15
+   ]
+  ],
+  "pre_game_prediction": {
+   "home_win_prob": 0.831,
+   "scores": {
+    "3-0": 0.346,
+    "0-3": 0.026,
+    "3-1": 0.309,
+    "1-3": 0.056,
+    "3-2": 0.175,
+    "2-3": 0.087
+   },
+   "set_win_prob": 0.702,
+   "expected_sets": 3.89,
+   "total": 165.3,
+   "total_range80": [
+    126.4,
+    204.1
+   ],
+   "total_sigma": 30.34,
+   "home_minus_1_5": 0.656,
+   "away_minus_1_5": 0.082,
+   "full_five_sets": 0.262,
+   "edge": 0.167
+  }
+ },
+ {
   "id": "213448",
   "date": "2026-12-31T10:00:00+00:00",
   "home": {
@@ -1630,63 +1691,6 @@
    "away_minus_1_5": 0.449,
    "full_five_sets": 0.354,
    "edge": -0.069
-  }
- },
- {
-  "id": "213418",
-  "date": "2026-11-26T10:00:00+00:00",
-  "home": {
-   "id": 1181,
-   "name": "Hyundai E&C Hillstate W",
-   "ko": "현대건설"
-  },
-  "away": {
-   "id": 4452,
-   "name": "SOOP SOOPers W",
-   "ko": "SOOP SOOPers W"
-  },
-  "home_score": 3,
-  "away_score": 1,
-  "sets": [
-   [
-    21,
-    25
-   ],
-   [
-    25,
-    21
-   ],
-   [
-    25,
-    23
-   ],
-   [
-    25,
-    23
-   ]
-  ],
-  "pre_game_prediction": {
-   "home_win_prob": 0.715,
-   "scores": {
-    "3-0": 0.242,
-    "0-3": 0.053,
-    "3-1": 0.274,
-    "1-3": 0.1,
-    "3-2": 0.199,
-    "2-3": 0.132
-   },
-   "set_win_prob": 0.624,
-   "expected_sets": 4.03,
-   "total": 171.9,
-   "total_range80": [
-    133.0,
-    210.7
-   ],
-   "total_sigma": 30.34,
-   "home_minus_1_5": 0.516,
-   "away_minus_1_5": 0.153,
-   "full_five_sets": 0.331,
-   "edge": 0.1
   }
  }
 ]
