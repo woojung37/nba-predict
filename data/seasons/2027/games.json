@@ -10651,9 +10651,9 @@
   "date": "2027-01-02T00:30Z",
   "season": 2027,
   "season_type": 2,
-  "state": "in",
-  "completed": false,
-  "status": "STATUS_END_PERIOD",
+  "state": "post",
+  "completed": true,
+  "status": "STATUS_FINAL",
   "neutral": false,
   "venue": "Little Caesars Arena",
   "home": {
@@ -10693,20 +10693,20 @@
   "date": "2027-01-02T01:00Z",
   "season": 2027,
   "season_type": 2,
-  "state": "in",
-  "completed": false,
-  "status": "STATUS_IN_PROGRESS",
+  "state": "post",
+  "completed": true,
+  "status": "STATUS_FINAL",
   "neutral": false,
   "venue": "Fiserv Forum",
   "home": {
    "id": "15",
    "abbr": "MIL",
-   "score": 87
+   "score": 101
   },
   "away": {
    "id": "20",
    "abbr": "PHI",
-   "score": 96
+   "score": 113
   }
  },
  {
@@ -10714,20 +10714,20 @@
   "date": "2027-01-02T01:30Z",
   "season": 2027,
   "season_type": 2,
-  "state": "in",
-  "completed": false,
-  "status": "STATUS_IN_PROGRESS",
+  "state": "post",
+  "completed": true,
+  "status": "STATUS_FINAL",
   "neutral": false,
   "venue": "Toyota Center (Houston)",
   "home": {
    "id": "10",
    "abbr": "HOU",
-   "score": 61
+   "score": 104
   },
   "away": {
    "id": "6",
    "abbr": "DAL",
-   "score": 74
+   "score": 114
   }
  },
  {
@@ -10735,20 +10735,20 @@
   "date": "2027-01-02T02:30Z",
   "season": 2027,
   "season_type": 2,
-  "state": "in",
-  "completed": false,
-  "status": "STATUS_IN_PROGRESS",
+  "state": "post",
+  "completed": true,
+  "status": "STATUS_FINAL",
   "neutral": false,
   "venue": "Delta Center",
   "home": {
    "id": "26",
    "abbr": "UTAH",
-   "score": 25
+   "score": 107
   },
   "away": {
    "id": "2",
    "abbr": "BOS",
-   "score": 29
+   "score": 121
   }
  },
  {
@@ -10772,10 +10772,10 @@
    "score": null
   },
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "CLE -2.5",
    "spread": 2.5,
-   "over_under": 218.5
+   "over_under": 217.5
   }
  },
  {
@@ -10799,7 +10799,7 @@
    "score": null
   },
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "DEN -4.5",
    "spread": -4.5,
    "over_under": 225.5
@@ -10826,9 +10826,9 @@
    "score": null
   },
   "odds": {
-   "provider": "Draft Kings",
-   "details": "MIN -2.5",
-   "spread": 2.5,
+   "provider": "DraftKings",
+   "details": "MIN -3.5",
+   "spread": 3.5,
    "over_under": 226.5
   }
  },
@@ -10853,10 +10853,10 @@
    "score": null
   },
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "MIA -6.5",
    "spread": 6.5,
-   "over_under": 231.5
+   "over_under": 230.5
   }
  },
  {
@@ -10878,6 +10878,12 @@
    "id": "6",
    "abbr": "DAL",
    "score": null
+  },
+  "odds": {
+   "provider": "DraftKings",
+   "details": "ATL -6.5",
+   "spread": -6.5,
+   "over_under": 225.5
   }
  },
  {
@@ -10901,10 +10907,10 @@
    "score": null
   },
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "LAL -7.5",
    "spread": 7.5,
-   "over_under": 232.5
+   "over_under": 233.5
   }
  },
  {
@@ -10926,6 +10932,12 @@
    "id": "26",
    "abbr": "UTAH",
    "score": null
+  },
+  "odds": {
+   "provider": "DraftKings",
+   "details": "OKC -11.5",
+   "spread": -11.5,
+   "over_under": 231.5
   }
  },
  {
@@ -10949,7 +10961,7 @@
    "score": null
   },
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "GS -8.5",
    "spread": -8.5,
    "over_under": 226.5
@@ -10976,7 +10988,7 @@
    "score": null
   },
   "odds": {
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "details": "PHX -13.5",
    "spread": -13.5,
    "over_under": 225.5
@@ -11001,6 +11013,12 @@
    "id": "2",
    "abbr": "BOS",
    "score": null
+  },
+  "odds": {
+   "provider": "DraftKings",
+   "details": "BOS -1.5",
+   "spread": 1.5,
+   "over_under": 220.5
   }
  },
  {
