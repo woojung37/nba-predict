@@ -1,87 +1,5 @@
 [
  {
-  "id": "512167",
-  "date": "2027-01-02T05:00:00+00:00",
-  "status": "Q3",
-  "home": {
-   "id": 1103,
-   "name": "Goyang Sono",
-   "ko": "소노"
-  },
-  "away": {
-   "id": 1105,
-   "name": "KCC Egis",
-   "ko": "KCC"
-  },
-  "prediction": {
-   "home_points": 87.5,
-   "away_points": 84.6,
-   "home_margin": 2.9,
-   "home_win_prob": 0.587,
-   "total": 172.1,
-   "margin_range80": [
-    -14.0,
-    19.7
-   ],
-   "total_range80": [
-    151.6,
-    192.6
-   ],
-   "sigma": 13.15,
-   "total_sigma": 15.99,
-   "factors": {
-    "team_strength": 1.9,
-    "home_court": 1.0,
-    "rest": -0.0
-   },
-   "back_to_back": {
-    "home": false,
-    "away": false
-   }
-  }
- },
- {
-  "id": "512168",
-  "date": "2027-01-02T05:00:00+00:00",
-  "status": "HT",
-  "home": {
-   "id": 3081,
-   "name": "KoGas",
-   "ko": "가스공사"
-  },
-  "away": {
-   "id": 3173,
-   "name": "Suwon KT",
-   "ko": "KT"
-  },
-  "prediction": {
-   "home_points": 84.8,
-   "away_points": 81.9,
-   "home_margin": 2.9,
-   "home_win_prob": 0.588,
-   "total": 166.7,
-   "margin_range80": [
-    -13.9,
-    19.8
-   ],
-   "total_range80": [
-    146.2,
-    187.2
-   ],
-   "sigma": 13.15,
-   "total_sigma": 15.99,
-   "factors": {
-    "team_strength": 1.9,
-    "home_court": 1.0,
-    "rest": -0.0
-   },
-   "back_to_back": {
-    "home": false,
-    "away": false
-   }
-  }
- },
- {
   "id": "512169",
   "date": "2027-01-03T05:00:00+00:00",
   "status": "NS",
@@ -96,33 +14,33 @@
    "ko": "SK"
   },
   "prediction": {
-   "home_points": 83.6,
+   "home_points": 80.5,
    "away_points": 76.8,
-   "home_margin": 6.8,
-   "home_win_prob": 0.697,
-   "total": 160.3,
+   "home_margin": 3.7,
+   "home_win_prob": 0.612,
+   "total": 157.3,
    "margin_range80": [
-    -10.1,
-    23.6
+    -13.1,
+    20.6
    ],
    "total_range80": [
-    139.9,
-    180.8
+    136.8,
+    177.8
    ],
    "sigma": 13.15,
    "total_sigma": 15.99,
    "factors": {
-    "team_strength": 5.8,
+    "team_strength": 5.7,
     "home_court": 1.0,
-    "rest": -0.0
+    "rest": -3.0
    },
    "back_to_back": {
-    "home": false,
+    "home": true,
     "away": false
    }
   },
   "data_games": {
-   "home": 14,
+   "home": 15,
    "away": 18
   },
   "low_confidence": false
@@ -142,34 +60,34 @@
    "ko": "소노"
   },
   "prediction": {
-   "home_points": 81.6,
-   "away_points": 83.9,
-   "home_margin": -2.3,
-   "home_win_prob": 0.431,
-   "total": 165.5,
+   "home_points": 81.1,
+   "away_points": 81.3,
+   "home_margin": -0.2,
+   "home_win_prob": 0.495,
+   "total": 162.4,
    "margin_range80": [
-    -19.2,
-    14.6
+    -17.0,
+    16.7
    ],
    "total_range80": [
-    145.0,
-    186.0
+    141.9,
+    182.8
    ],
    "sigma": 13.15,
    "total_sigma": 15.99,
    "factors": {
-    "team_strength": -3.3,
+    "team_strength": -4.2,
     "home_court": 1.0,
-    "rest": -0.0
+    "rest": 3.0
    },
    "back_to_back": {
     "home": false,
-    "away": false
+    "away": true
    }
   },
   "data_games": {
    "home": 15,
-   "away": 14
+   "away": 15
   },
   "low_confidence": false
  },
@@ -189,7 +107,7 @@
   },
   "prediction": {
    "home_points": 81.7,
-   "away_points": 82.5,
+   "away_points": 82.4,
    "home_margin": -0.8,
    "home_win_prob": 0.477,
    "total": 164.1,

@@ -1,5 +1,91 @@
 [
  {
+  "id": "512168",
+  "date": "2027-01-02T05:00:00+00:00",
+  "home": {
+   "id": 3081,
+   "name": "KoGas",
+   "ko": "가스공사"
+  },
+  "away": {
+   "id": 3173,
+   "name": "Suwon KT",
+   "ko": "KT"
+  },
+  "home_score": 84,
+  "away_score": 82,
+  "sets": null,
+  "pre_game_prediction": {
+   "home_points": 84.8,
+   "away_points": 81.9,
+   "home_margin": 2.9,
+   "home_win_prob": 0.588,
+   "total": 166.7,
+   "margin_range80": [
+    -13.9,
+    19.8
+   ],
+   "total_range80": [
+    146.2,
+    187.2
+   ],
+   "sigma": 13.15,
+   "total_sigma": 15.99,
+   "factors": {
+    "team_strength": 1.9,
+    "home_court": 1.0,
+    "rest": -0.0
+   },
+   "back_to_back": {
+    "home": false,
+    "away": false
+   }
+  }
+ },
+ {
+  "id": "512167",
+  "date": "2027-01-02T05:00:00+00:00",
+  "home": {
+   "id": 1103,
+   "name": "Goyang Sono",
+   "ko": "소노"
+  },
+  "away": {
+   "id": 1105,
+   "name": "KCC Egis",
+   "ko": "KCC"
+  },
+  "home_score": 95,
+  "away_score": 75,
+  "sets": null,
+  "pre_game_prediction": {
+   "home_points": 87.5,
+   "away_points": 84.6,
+   "home_margin": 2.9,
+   "home_win_prob": 0.587,
+   "total": 172.1,
+   "margin_range80": [
+    -14.0,
+    19.7
+   ],
+   "total_range80": [
+    151.6,
+    192.6
+   ],
+   "sigma": 13.15,
+   "total_sigma": 15.99,
+   "factors": {
+    "team_strength": 1.9,
+    "home_court": 1.0,
+    "rest": -0.0
+   },
+   "back_to_back": {
+    "home": false,
+    "away": false
+   }
+  }
+ },
+ {
   "id": "512166",
   "date": "2027-01-01T07:30:00+00:00",
   "home": {
@@ -1194,92 +1280,6 @@
    "total_sigma": 15.99,
    "factors": {
     "team_strength": -1.8,
-    "home_court": 1.0,
-    "rest": -0.0
-   },
-   "back_to_back": {
-    "home": false,
-    "away": false
-   }
-  }
- },
- {
-  "id": "512138",
-  "date": "2026-12-16T10:00:00+00:00",
-  "home": {
-   "id": 1105,
-   "name": "KCC Egis",
-   "ko": "KCC"
-  },
-  "away": {
-   "id": 1102,
-   "name": "Anyang JungKwanJang",
-   "ko": "정관장"
-  },
-  "home_score": 90,
-  "away_score": 80,
-  "sets": null,
-  "pre_game_prediction": {
-   "home_points": 81.1,
-   "away_points": 84.1,
-   "home_margin": -3.0,
-   "home_win_prob": 0.409,
-   "total": 165.2,
-   "margin_range80": [
-    -19.9,
-    13.8
-   ],
-   "total_range80": [
-    144.7,
-    185.7
-   ],
-   "sigma": 13.15,
-   "total_sigma": 15.99,
-   "factors": {
-    "team_strength": -4.0,
-    "home_court": 1.0,
-    "rest": -0.0
-   },
-   "back_to_back": {
-    "home": false,
-    "away": false
-   }
-  }
- },
- {
-  "id": "512137",
-  "date": "2026-12-15T10:00:00+00:00",
-  "home": {
-   "id": 1108,
-   "name": "Seoul Knights",
-   "ko": "SK"
-  },
-  "away": {
-   "id": 3173,
-   "name": "Suwon KT",
-   "ko": "KT"
-  },
-  "home_score": 75,
-  "away_score": 92,
-  "sets": null,
-  "pre_game_prediction": {
-   "home_points": 79.3,
-   "away_points": 78.6,
-   "home_margin": 0.7,
-   "home_win_prob": 0.52,
-   "total": 157.9,
-   "margin_range80": [
-    -16.2,
-    17.5
-   ],
-   "total_range80": [
-    137.4,
-    178.4
-   ],
-   "sigma": 13.15,
-   "total_sigma": 15.99,
-   "factors": {
-    "team_strength": -0.3,
     "home_court": 1.0,
     "rest": -0.0
    },
