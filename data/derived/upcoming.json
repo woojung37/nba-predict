@@ -577,7 +577,7 @@
    "provider": "DraftKings",
    "details": "DEN -4.5",
    "spread": -4.5,
-   "over_under": 225.5
+   "over_under": 226.5
   },
   "home": {
    "id": "7",
@@ -1148,9 +1148,9 @@
    },
    "vs_line": {
     "spread": -4.5,
-    "over_under": 225.5,
+    "over_under": 226.5,
     "home_cover_prob": 0.452,
-    "over_prob": 0.429,
+    "over_prob": 0.408,
     "provider": "DraftKings"
    }
   }
@@ -1165,8 +1165,8 @@
   "date_kst": "2027-01-03T09:00:00+09:00",
   "odds": {
    "provider": "DraftKings",
-   "details": "MIN -3.5",
-   "spread": 3.5,
+   "details": "MIN -2.5",
+   "spread": 2.5,
    "over_under": 227.5
   },
   "home": {
@@ -1731,9 +1731,9 @@
     }
    },
    "vs_line": {
-    "spread": 3.5,
+    "spread": 2.5,
     "over_under": 227.5,
-    "home_cover_prob": 0.641,
+    "home_cover_prob": 0.615,
     "over_prob": 0.469,
     "provider": "DraftKings"
    }
@@ -1749,9 +1749,9 @@
   "date_kst": "2027-01-03T09:00:00+09:00",
   "odds": {
    "provider": "DraftKings",
-   "details": "MIA -6.5",
-   "spread": 6.5,
-   "over_under": 230.5
+   "details": "MIA -7.5",
+   "spread": 7.5,
+   "over_under": 231.5
   },
   "home": {
    "id": "3",
@@ -2273,10 +2273,10 @@
     }
    },
    "vs_line": {
-    "spread": 6.5,
-    "over_under": 230.5,
-    "home_cover_prob": 0.607,
-    "over_prob": 0.614,
+    "spread": 7.5,
+    "over_under": 231.5,
+    "home_cover_prob": 0.633,
+    "over_prob": 0.593,
     "provider": "DraftKings"
    }
   }
@@ -2955,7 +2955,7 @@
    "provider": "DraftKings",
    "details": "LAL -7.5",
    "spread": 7.5,
-   "over_under": 233.5
+   "over_under": 232.5
   },
   "home": {
    "id": "4",
@@ -3460,9 +3460,9 @@
    },
    "vs_line": {
     "spread": 7.5,
-    "over_under": 233.5,
+    "over_under": 232.5,
     "home_cover_prob": 0.649,
-    "over_prob": 0.512,
+    "over_prob": 0.533,
     "provider": "DraftKings"
    }
   }
@@ -3479,7 +3479,7 @@
    "provider": "DraftKings",
    "details": "OKC -11.5",
    "spread": -11.5,
-   "over_under": 230.5
+   "over_under": 229.5
   },
   "home": {
    "id": "25",
@@ -4116,9 +4116,9 @@
    },
    "vs_line": {
     "spread": -11.5,
-    "over_under": 230.5,
+    "over_under": 229.5,
     "home_cover_prob": 0.541,
-    "over_prob": 0.47,
+    "over_prob": 0.492,
     "provider": "DraftKings"
    }
   }
@@ -11600,6 +11600,667 @@
     "away": {
      "offense": 1.2,
      "defense": 0.6
+    }
+   }
+  }
+ },
+ {
+  "id": "401910261",
+  "date": "2027-01-05T01:00Z",
+  "season_type": 2,
+  "state": "pre",
+  "neutral": false,
+  "venue": "Smoothie King Center",
+  "date_kst": "2027-01-05T10:00:00+09:00",
+  "home": {
+   "id": "3",
+   "abbr": "NO",
+   "name": "New Orleans Pelicans",
+   "standing": {
+    "team_id": "3",
+    "abbr": "NO",
+    "conference": "Western Conference",
+    "seed": 13,
+    "wins": 8,
+    "losses": 28,
+    "win_pct": 0.22222222,
+    "games_behind": "22.5",
+    "home": "4-16",
+    "road": "4-12",
+    "last10": "0-10",
+    "streak": "L10",
+    "ppg": 111.333336,
+    "opp_ppg": 118.0
+   },
+   "stats": {
+    "gp": 36,
+    "record": [
+     8,
+     28
+    ],
+    "home_record": [
+     4,
+     16
+    ],
+    "away_record": [
+     4,
+     12
+    ],
+    "ppg": 111.3,
+    "opp_ppg": 118.0,
+    "avg_margin": -6.7,
+    "last10_record": [
+     0,
+     10
+    ],
+    "last10_margin": -9.4,
+    "last_game": "2027-01-01T01:00Z",
+    "pace": 103.5,
+    "ortg": 107.6,
+    "drtg": 114.0,
+    "net_rtg": -6.4
+   },
+   "rest_days": 1,
+   "injuries": [
+    {
+     "team_id": "3",
+     "team": "New Orleans Pelicans",
+     "athlete_id": "4277813",
+     "name": "Herbert Jones",
+     "position": "F",
+     "status": "Day-To-Day",
+     "injury": "Right Ankle Sprain",
+     "return_date": "2027-01-02",
+     "updated": "2027-01-01T23:02Z",
+     "comment": "Jones (ankle) is listed as questionable for Saturday's game against the Heat."
+    },
+    {
+     "team_id": "3",
+     "team": "New Orleans Pelicans",
+     "athlete_id": "4397136",
+     "name": "Saddiq Bey",
+     "position": "F",
+     "status": "Day-To-Day",
+     "injury": "Illness",
+     "return_date": "2027-01-02",
+     "updated": "2027-01-01T22:59Z",
+     "comment": "Bey (illness) is listed as probable for Saturday's game versus Miami."
+    },
+    {
+     "team_id": "3",
+     "team": "New Orleans Pelicans",
+     "athlete_id": "4395628",
+     "name": "Zion Williamson",
+     "position": "F",
+     "status": "Day-To-Day",
+     "injury": "Back",
+     "return_date": "2027-01-02",
+     "updated": "2027-01-01T22:55Z",
+     "comment": "Williamson (back) is listed as probable for Saturday's game against the Heat."
+    },
+    {
+     "team_id": "3",
+     "team": "New Orleans Pelicans",
+     "athlete_id": "4278104",
+     "name": "Michael Porter Jr.",
+     "position": "F",
+     "status": "Day-To-Day",
+     "injury": "Illness",
+     "return_date": "2027-01-02",
+     "updated": "2027-01-01T22:50Z",
+     "comment": "Porter (illness) is listed as questionable for Saturday's game against Miami."
+    }
+   ],
+   "top_players": [
+    {
+     "athlete_id": "4395628",
+     "name": "Zion Williamson",
+     "position": "F",
+     "team_id": "3",
+     "gp": 31,
+     "gs": 31,
+     "last_game": "2026-12-31",
+     "min": 33.7,
+     "pts": 22.2,
+     "reb": 5.4,
+     "ast": 2.9,
+     "stl": 1.5,
+     "blk": 0.8,
+     "tov": 2.4,
+     "plus_minus": -2.8,
+     "fg_pct": 56.6,
+     "fg3_pct": 45.5,
+     "ft_pct": 73.7,
+     "injury_status": "Day-To-Day"
+    },
+    {
+     "athlete_id": "4278104",
+     "name": "Michael Porter Jr.",
+     "position": "F",
+     "team_id": "3",
+     "gp": 31,
+     "gs": 31,
+     "last_game": "2026-12-29",
+     "min": 32.9,
+     "pts": 19.0,
+     "reb": 6.9,
+     "ast": 1.9,
+     "stl": 1.0,
+     "blk": 0.3,
+     "tov": 1.9,
+     "plus_minus": -2.8,
+     "fg_pct": 44.6,
+     "fg3_pct": 37.2,
+     "ft_pct": 79.2,
+     "injury_status": "Day-To-Day"
+    },
+    {
+     "athlete_id": "5144091",
+     "name": "Jeremiah Fears",
+     "position": "G",
+     "team_id": "3",
+     "gp": 36,
+     "gs": 36,
+     "last_game": "2027-01-01",
+     "min": 31.3,
+     "pts": 15.3,
+     "reb": 4.5,
+     "ast": 5.2,
+     "stl": 1.3,
+     "blk": 0.5,
+     "tov": 2.6,
+     "plus_minus": -5.2,
+     "fg_pct": 41.3,
+     "fg3_pct": 25.9,
+     "ft_pct": 81.1,
+     "injury_status": null
+    },
+    {
+     "athlete_id": "4437244",
+     "name": "Jalen Green",
+     "position": "G",
+     "team_id": "3",
+     "gp": 33,
+     "gs": 31,
+     "last_game": "2027-01-01",
+     "min": 28.5,
+     "pts": 14.4,
+     "reb": 3.3,
+     "ast": 2.8,
+     "stl": 0.9,
+     "blk": 0.4,
+     "tov": 2.1,
+     "plus_minus": -6.3,
+     "fg_pct": 42.2,
+     "fg3_pct": 31.8,
+     "ft_pct": 75.9,
+     "injury_status": null
+    },
+    {
+     "athlete_id": "4397136",
+     "name": "Saddiq Bey",
+     "position": "F",
+     "team_id": "3",
+     "gp": 35,
+     "gs": 8,
+     "last_game": "2027-01-01",
+     "min": 28.5,
+     "pts": 14.2,
+     "reb": 4.5,
+     "ast": 2.3,
+     "stl": 1.0,
+     "blk": 0.3,
+     "tov": 0.8,
+     "plus_minus": -2.1,
+     "fg_pct": 42.1,
+     "fg3_pct": 33.7,
+     "ft_pct": 86.1,
+     "injury_status": "Day-To-Day"
+    }
+   ]
+  },
+  "away": {
+   "id": "6",
+   "abbr": "DAL",
+   "name": "Dallas Mavericks",
+   "standing": {
+    "team_id": "6",
+    "abbr": "DAL",
+    "conference": "Western Conference",
+    "seed": 3,
+    "wins": 21,
+    "losses": 11,
+    "win_pct": 0.65625,
+    "games_behind": "7.5",
+    "home": "12-5",
+    "road": "9-6",
+    "last10": "9-1",
+    "streak": "W6",
+    "ppg": 114.4375,
+    "opp_ppg": 111.125
+   },
+   "stats": {
+    "gp": 32,
+    "record": [
+     21,
+     11
+    ],
+    "home_record": [
+     12,
+     5
+    ],
+    "away_record": [
+     9,
+     6
+    ],
+    "ppg": 114.4,
+    "opp_ppg": 111.1,
+    "avg_margin": 3.3,
+    "last10_record": [
+     9,
+     1
+    ],
+    "last10_margin": 12.3,
+    "last_game": "2027-01-02T01:30Z",
+    "pace": 100.2,
+    "ortg": 114.2,
+    "drtg": 110.9,
+    "net_rtg": 3.3
+   },
+   "rest_days": 1,
+   "injuries": [
+    {
+     "team_id": "6",
+     "team": "Dallas Mavericks",
+     "athlete_id": "4278049",
+     "name": "Daniel Gafford",
+     "position": "F",
+     "status": "Day-To-Day",
+     "injury": "Knee",
+     "return_date": "2027-01-02",
+     "updated": "2027-01-02T05:24Z",
+     "comment": "Gafford (knee) is listed as out for Friday's game against the Rockets."
+    },
+    {
+     "team_id": "6",
+     "team": "Dallas Mavericks",
+     "athlete_id": "3138160",
+     "name": "Caleb Martin",
+     "position": "F",
+     "status": "Day-To-Day",
+     "injury": "Left Ankle Bruise",
+     "return_date": "2027-01-02",
+     "updated": "2027-01-02T05:23Z",
+     "comment": "Martin (ankle) has been ruled out for Friday's game against Houston."
+    },
+    {
+     "team_id": "6",
+     "team": "Dallas Mavericks",
+     "athlete_id": "5041939",
+     "name": "Cooper Flagg",
+     "position": "F",
+     "status": "Day-To-Day",
+     "injury": "Right Arm Strain",
+     "return_date": "2027-01-02",
+     "updated": "2027-01-02T05:23Z",
+     "comment": "Flagg (arm) won't play in Friday's game against Houston."
+    },
+    {
+     "team_id": "6",
+     "team": "Dallas Mavericks",
+     "athlete_id": "5106040",
+     "name": "Tobi Lawal",
+     "position": "F",
+     "status": "Out",
+     "injury": "Right Ankle Pinched Nerve",
+     "return_date": "2027-01-02",
+     "updated": "2026-12-31T22:56Z",
+     "comment": "Lawal (ankle) has been ruled out for Friday's game against the Rockets."
+    },
+    {
+     "team_id": "6",
+     "team": "Dallas Mavericks",
+     "athlete_id": "6442",
+     "name": "Kyrie Irving",
+     "position": "G",
+     "status": "Out",
+     "injury": "Left Knee Not Specified",
+     "return_date": "2027-01-02",
+     "updated": "2026-12-31T18:28Z",
+     "comment": "Irving (knee) has been ruled out for Friday's game at Houston, Mike Curtis of The Dallas Morning News reports."
+    },
+    {
+     "team_id": "6",
+     "team": "Dallas Mavericks",
+     "athlete_id": "4683688",
+     "name": "Dereck Lively II",
+     "position": "C",
+     "status": "Out",
+     "injury": "Right Foot Surgery",
+     "return_date": "2027-01-04",
+     "updated": "2026-12-31T15:43Z",
+     "comment": "Dallas recalled Lively (foot) from the G League's Texas Legends on Wednesday."
+    },
+    {
+     "team_id": "6",
+     "team": "Dallas Mavericks",
+     "athlete_id": "4278078",
+     "name": "P.J. Washington",
+     "position": "F",
+     "status": "Out",
+     "injury": "Left Finger Sprain",
+     "return_date": "2027-01-04",
+     "updated": "2026-12-28T22:51Z",
+     "comment": "Washington (finger) will remain on the inactive list for Tuesday's game against the Heat."
+    },
+    {
+     "team_id": "6",
+     "team": "Dallas Mavericks",
+     "athlete_id": "5105806",
+     "name": "Jett Howard",
+     "position": "G",
+     "status": "Out",
+     "injury": "Right Knee Sprain",
+     "return_date": "2027-01-04",
+     "updated": "2026-12-23T21:07Z",
+     "comment": "Howard (knee) has been ruled out for Wednesday's game against the Kings."
+    }
+   ],
+   "top_players": [
+    {
+     "athlete_id": "5041939",
+     "name": "Cooper Flagg",
+     "position": "F",
+     "team_id": "6",
+     "gp": 30,
+     "gs": 30,
+     "last_game": "2026-12-30",
+     "min": 35.3,
+     "pts": 28.0,
+     "reb": 7.0,
+     "ast": 8.2,
+     "stl": 2.1,
+     "blk": 1.1,
+     "tov": 3.5,
+     "plus_minus": 5.8,
+     "fg_pct": 49.0,
+     "fg3_pct": 31.6,
+     "ft_pct": 88.1,
+     "injury_status": "Day-To-Day"
+    },
+    {
+     "athlete_id": "6442",
+     "name": "Kyrie Irving",
+     "position": "G",
+     "team_id": "6",
+     "gp": 20,
+     "gs": 20,
+     "last_game": "2026-12-17",
+     "min": 30.8,
+     "pts": 19.4,
+     "reb": 3.6,
+     "ast": 5.0,
+     "stl": 1.1,
+     "blk": 0.5,
+     "tov": 1.4,
+     "plus_minus": 3.1,
+     "fg_pct": 41.9,
+     "fg3_pct": 32.1,
+     "ft_pct": 88.2,
+     "injury_status": "Out"
+    },
+    {
+     "athlete_id": "4278078",
+     "name": "P.J. Washington",
+     "position": "F",
+     "team_id": "6",
+     "gp": 22,
+     "gs": 20,
+     "last_game": "2026-12-15",
+     "min": 30.6,
+     "pts": 14.0,
+     "reb": 6.7,
+     "ast": 1.2,
+     "stl": 0.8,
+     "blk": 0.9,
+     "tov": 1.5,
+     "plus_minus": -0.0,
+     "fg_pct": 44.1,
+     "fg3_pct": 36.2,
+     "ft_pct": 76.2,
+     "injury_status": "Out"
+    },
+    {
+     "athlete_id": "4278594",
+     "name": "Naji Marshall",
+     "position": "F",
+     "team_id": "6",
+     "gp": 28,
+     "gs": 3,
+     "last_game": "2027-01-02",
+     "min": 22.5,
+     "pts": 10.5,
+     "reb": 2.4,
+     "ast": 2.8,
+     "stl": 1.5,
+     "blk": 0.1,
+     "tov": 1.6,
+     "plus_minus": -0.8,
+     "fg_pct": 45.9,
+     "fg3_pct": 29.9,
+     "ft_pct": 76.8,
+     "injury_status": null
+    },
+    {
+     "athlete_id": "4278049",
+     "name": "Daniel Gafford",
+     "position": "F",
+     "team_id": "6",
+     "gp": 31,
+     "gs": 31,
+     "last_game": "2026-12-30",
+     "min": 25.2,
+     "pts": 10.3,
+     "reb": 6.3,
+     "ast": 2.1,
+     "stl": 0.9,
+     "blk": 1.5,
+     "tov": 1.5,
+     "plus_minus": 1.8,
+     "fg_pct": 67.2,
+     "fg3_pct": 66.7,
+     "ft_pct": 61.2,
+     "injury_status": "Day-To-Day"
+    }
+   ]
+  },
+  "head_to_head": {
+   "games": 12,
+   "wins": 6,
+   "losses": 6,
+   "avg_margin": -0.8,
+   "recent": [
+    {
+     "id": "401810843",
+     "date": "2026-03-17T00:00Z",
+     "season": 2026,
+     "home": "NO",
+     "away": "DAL",
+     "home_score": 129,
+     "away_score": 111
+    },
+    {
+     "id": "401810259",
+     "date": "2025-12-23T01:00Z",
+     "season": 2026,
+     "home": "NO",
+     "away": "DAL",
+     "home_score": 119,
+     "away_score": 113
+    },
+    {
+     "id": "401809794",
+     "date": "2025-11-22T01:30Z",
+     "season": 2026,
+     "home": "DAL",
+     "away": "NO",
+     "home_score": 118,
+     "away_score": 115
+    },
+    {
+     "id": "401810032",
+     "date": "2025-11-06T01:30Z",
+     "season": 2026,
+     "home": "DAL",
+     "away": "NO",
+     "home_score": 99,
+     "away_score": 101
+    },
+    {
+     "id": "401705369",
+     "date": "2025-02-22T01:30Z",
+     "season": 2025,
+     "home": "DAL",
+     "away": "NO",
+     "home_score": 111,
+     "away_score": 103
+    },
+    {
+     "id": "401705236",
+     "date": "2025-01-30T01:00Z",
+     "season": 2025,
+     "home": "NO",
+     "away": "DAL",
+     "home_score": 136,
+     "away_score": 137
+    },
+    {
+     "id": "401705132",
+     "date": "2025-01-16T01:00Z",
+     "season": 2025,
+     "home": "NO",
+     "away": "DAL",
+     "home_score": 119,
+     "away_score": 116
+    },
+    {
+     "id": "401703393",
+     "date": "2024-11-20T01:30Z",
+     "season": 2025,
+     "home": "DAL",
+     "away": "NO",
+     "home_score": 132,
+     "away_score": 91
+    },
+    {
+     "id": "401585184",
+     "date": "2024-01-15T19:30Z",
+     "season": 2024,
+     "home": "DAL",
+     "away": "NO",
+     "home_score": 125,
+     "away_score": 120
+    },
+    {
+     "id": "401585175",
+     "date": "2024-01-14T01:30Z",
+     "season": 2024,
+     "home": "DAL",
+     "away": "NO",
+     "home_score": 108,
+     "away_score": 118
+    }
+   ]
+  },
+  "prediction": {
+   "home_points": 111.3,
+   "away_points": 114.6,
+   "home_margin": -3.3,
+   "home_win_prob": 0.409,
+   "away_win_prob": 0.591,
+   "margin_range80": [
+    -21.4,
+    14.9
+   ],
+   "total": 226.0,
+   "total_range80": [
+    202.3,
+    249.7
+   ],
+   "sigma": 14.15,
+   "total_sigma": 18.49,
+   "factors": {
+    "team_strength": -9.0,
+    "home_court": 2.0,
+    "rest": -0.0,
+    "injuries": 3.7
+   },
+   "back_to_back": {
+    "home": false,
+    "away": false
+   },
+   "injury_impact": {
+    "home": [
+     {
+      "athlete_id": "4395628",
+      "name": "Zion Williamson",
+      "status": "Day-To-Day",
+      "impact": -0.8
+     },
+     {
+      "athlete_id": "4278104",
+      "name": "Michael Porter Jr.",
+      "status": "Day-To-Day",
+      "impact": -0.6
+     },
+     {
+      "athlete_id": "4397136",
+      "name": "Saddiq Bey",
+      "status": "Day-To-Day",
+      "impact": -0.3
+     }
+    ],
+    "away": [
+     {
+      "athlete_id": "6442",
+      "name": "Kyrie Irving",
+      "status": "Out",
+      "impact": -1.8
+     },
+     {
+      "athlete_id": "5041939",
+      "name": "Cooper Flagg",
+      "status": "Day-To-Day",
+      "impact": -1.7
+     },
+     {
+      "athlete_id": "4278078",
+      "name": "P.J. Washington",
+      "status": "Out",
+      "impact": -1.2
+     },
+     {
+      "athlete_id": "4278049",
+      "name": "Daniel Gafford",
+      "status": "Day-To-Day",
+      "impact": -0.5
+     },
+     {
+      "athlete_id": "3138160",
+      "name": "Caleb Martin",
+      "status": "Day-To-Day",
+      "impact": -0.3
+     }
+    ]
+   },
+   "ratings": {
+    "home": {
+     "offense": -2.0,
+     "defense": 3.8
+    },
+    "away": {
+     "offense": 2.5,
+     "defense": -0.7
     }
    }
   }
